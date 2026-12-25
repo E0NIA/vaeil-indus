@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VAEIL Indus: testing voice agents built on Sarvam</title>
+<meta name="description" content="Twelve computer-made Indian callers phone three voice agents built on Sarvam. Hear every call.">
+<meta property="og:title" content="VAEIL Indus: testing voice agents built on Sarvam">
+<meta property="og:description" content="Twelve computer-made Indian callers phone three voice agents built on Sarvam. Hear every call.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;600&family=Anek+Latin:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='3' width='9' height='4' rx='2' fill='%231a7a4c'/><rect x='6' y='9' width='9' height='4' rx='2' fill='%23c0762a'/></svg>">
+</head>
+<body>
+<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
+<main>
+<section class="hero">
+<h1>Can a voice agent handle a real Indian phone call?</h1>
+<p>Twelve computer-made callers speak Hindi, Hinglish and English. They pause, change their mind, cut in and go quiet. Here they phone three voice agents built on Sarvam. Built on <a href="https://e0nia.github.io/vaeil/">VAEIL</a>, which tests four other agents with the same calls.</p>
+</section>
+
+<section class="player" aria-label="Listen to the calls">
+<div class="pick"><label for="scene">Caller</label><select id="scene"></select><div id="agents" class="tabs" role="group" aria-label="Agent"></div></div>
+<div class="bar"><button id="play" aria-label="Play">▶</button><div class="lanes"><svg id="lanes" role="img" aria-label="Who is speaking when"></svg></div><span id="time" class="num"></span></div>
+<audio id="audio" preload="none"></audio>
+<p id="hint" hidden></p>
+<div class="key"><span><i class="k c"></i>Caller, left ear</span><span><i class="k a"></i>Agent, right ear</span><span><i class="k w"></i>Nobody speaks for 5 seconds or more</span></div>
+<div class="under"><div><div class="th"><h2>Transcript</h2><label class="sw"><input type="checkbox" id="en" checked> English</label></div><ol id="talk"></ol></div><div id="score"></div></div>
+</section>
+
+<section id="results"><h2>Results</h2><p class="note">Prices are before tax. Every result is a majority of three judgings, except for seven Samvaad calls that were judged once: their saved forms were already wrong.</p>
+<div class="scroll"><table id="main"></table></div>
+<h3>How long callers waited</h3><p class="note">Each dot is one reply: the time from the caller's last word to the agent's first sound. The line marks the median.</p>
+<div id="dots"></div>
+<h3>Every call</h3><p class="note">Pass or fail, with the median reply time in that call. Pick one to hear it.</p>
+<div class="scroll"><table id="grid"></table></div>
+</section>
+
+<section id="found"><h2>What we found</h2><div class="finds" id="finds"></div></section>
+
+<section><h2>By setting</h2><p class="note">Calls passed and median reply time. Most boxes hold one to seven calls, so read them as hints.</p><div class="scroll"><table id="split"></table></div></section>
+
+<section id="how"><h2>How the test works</h2>
+<div class="cols">
+<div><h3>The caller</h3><p>Recorded lines, played in real time. While the agent talks, an AI picks which recorded line comes next. It never writes new words. The caller always speaks first and answers after a short, human wait.</p></div>
+<div><h3>The agents</h3><p><b>Our full-duplex agent</b> joins four Sarvam APIs: Saaras v4 listens all the time, Prism decides when to speak, 105B thinks, and Sarvam's latest TTS model speaks. <b>The LiveKit recipe</b> is the example from Sarvam's own guide. <b>Samvaad</b> is Sarvam's hosted voice agent. All get the same instructions and one tool to save the details. None sees the right answers.</p></div>
+<div><h3>The score</h3><p>A call passes when every saved detail and every rule is right. Code measures reply times, pauses, cut-ins and silences. Claude Sonnet 5.6 judges the details and rules without knowing which agent it is reading.</p></div>
+<div><h3>The voices</h3><p>All callers are computer-made. The voices are cloned with Maya 2 from open recordings in AI4Bharat's IndicVoices-R, then given moods, hesitations and the pronunciation slips people really make.</p></div>
+</div>
+<details><summary>Read the instructions for the selected call</summary><pre id="prompt"></pre></details>
+</section>
+
+<section><h2>What comes next</h2>
+<p>Today's callers come from VAEIL and speak with Maya 2 voices. Next we make a new set of callers with Sarvam's own models: six situations in 10 Indian languages and English, 66 callers in all. 105B helps write them, Sarvam's latest TTS model speaks them, and Saaras checks that every line can be understood.</p></section>
+
+<section><h2>Limits</h2><ul class="limits">
+<li>Each call was run once, on 25 December 2026. Small gaps between agents may not repeat.</li>
+<li>Our agent was recorded before its empty replies were fixed. The fixed version has not taken these calls yet. We also used lines from some of these callers while looking for bugs in it.</li>
+<li>Samvaad is set up a little differently. It says “नमस्ते?” before the caller speaks, which is left out here. It saves all details through one text field, which may cost it some saves.</li>
+<li>No person has checked the judge or the Hindi scripts yet. English lines for the agents are machine translated.</li>
+<li>Reply times include the internet trip from India. These calls have no background noise.</li>
+<li>Some instructions gave too much away. The bus and flight facts listed only one route, so an agent could guess it.</li>
+<li>The caller can only use recorded lines, so it sometimes repeats itself.</li>
+<li>Business facts, prices, medicine and farming advice are made up for the test. Do not follow them.</li>
+</ul></section>
+</main>
+<footer><p>Voices based on IndicVoices-R by AI4Bharat, CC BY 4.0. No recording is of a real caller. Product names belong to their owners. This is an independent project and Sarvam did not check these results. If a voice should be taken down, open an issue on <a href="https://github.com/E0NIA/vaeil-indus/issues">GitHub</a>.</p></footer>
+<div id="tip" hidden></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
