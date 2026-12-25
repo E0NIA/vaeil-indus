@@ -1,0 +1,453 @@
+{
+ "call": "31a_hi",
+ "recording": "31a_hi_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Internet help",
+ "seconds": 57.9,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, मेरा इंटरनेट नहीं चल रहा।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.21,
+   "english": "Hello, my internet isn't working."
+  },
+  {
+   "who": "agent",
+   "start": 2.92,
+   "end": 10.48,
+   "text": "नमस्ते, मैं अभी check कर लेता हूँ। पहले अपना phone बंद करके चालू करें। इसमें करीब आधा मिनट लगेगा। क्या आप अभी कर सकते हैं?",
+   "english": "Hello, let me check this for you right now. First, please turn your phone off and then back on. It will take about half a minute. Can you do that now?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 11.8,
+   "text": "ठीक है, करता हूँ।",
+   "over_agent": false,
+   "planned_wait": 1.47,
+   "end": 12.92,
+   "english": "Okay, doing it."
+  },
+  {
+   "who": "agent",
+   "start": 13.64,
+   "end": 17.36,
+   "text": "ठीक है, मैं line पर ही हूँ। जब चालू हो जाए तो बता दीजिएगा।",
+   "english": "Alright, I'm still on the line. Just let me know once it's back on."
+  },
+  {
+   "who": "agent",
+   "start": 23.69,
+   "end": 25.26,
+   "text": "क्या आप अभी भी line पर हैं?",
+   "english": "Are you still on the line?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 25.97,
+   "text": "हाँ हाँ, चालू हो रहा है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 27.44,
+   "english": "Yes yes, it's starting up."
+  },
+  {
+   "who": "agent",
+   "start": 28.13,
+   "end": 31.4,
+   "text": "ठीक है, जब phone पूरी तरह चालू हो जाए तो मुझे बताइए।",
+   "english": "Okay, once the phone has fully turned back on, please let me know."
+  },
+  {
+   "who": "agent",
+   "start": 37.85,
+   "end": 39.42,
+   "text": "क्या internet अब चलने लगा है?",
+   "english": "Is the internet working now?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 40.09,
+   "text": "हाँ, अब चल रहा है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 41.55,
+   "english": "Yes, it's working now."
+  },
+  {
+   "who": "agent",
+   "start": 42.33,
+   "end": 47.33,
+   "text": "बहुत अच्छा। Internet अब चल रहा है। मैं इसे note कर लेता हूँ। क्या आपको और कोई मदद चाहिए?",
+   "english": "Great. The internet is working now. I'll make a note of it. Is there anything else I can help you with?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 48.42,
+   "text": "नहीं, बस।",
+   "over_agent": false,
+   "planned_wait": 1.26,
+   "end": 49.64,
+   "english": "No, thank you."
+  },
+  {
+   "who": "agent",
+   "start": 50.38,
+   "end": 55.84,
+   "text": "ठीक है, मैं एक बार जानकारी दोहरा देता हूँ। आपका internet अब चल रहा है। और कोई मदद चाहिए?",
+   "english": "Okay, let me just go over it once more. Your internet is working now. Do you need any other help?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 14.04,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switching phone off and on"
+   }
+  },
+  {
+   "t": 24.78,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switching phone off and on, currently doing it"
+   }
+  },
+  {
+   "t": 28.65,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switching phone off and on, currently doing it",
+    "solved": "no"
+   }
+  },
+  {
+   "t": 42.82,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switching phone off and on",
+    "solved": "yes"
+   }
+  }
+ ],
+ "final": {
+  "problem": "internet not working",
+  "step_tried": "switching phone off and on",
+  "solved": "yes"
+ },
+ "silences": [
+  {
+   "before": "4",
+   "since": 17.13,
+   "asked_after": 6.56,
+   "until": 25.97
+  },
+  {
+   "before": "7",
+   "since": 31.21,
+   "asked_after": 6.64,
+   "until": 40.09
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.0107,
+  "rupees": 0.994,
+  "parts": {
+   "ears": 0.075,
+   "listener": 0.005,
+   "voice": 0.89,
+   "thinker": 0.024
+  },
+  "used": {
+   "ears": 9.2,
+   "listener": 1187,
+   "token_in": 8643,
+   "token_cached": 7328,
+   "token_out": 361,
+   "voice": 445
+  }
+ },
+ "right": {
+  "problem": "internet not working",
+  "step": "phone switched off and on",
+  "solved": "yes"
+ },
+ "rules": [
+  "Gives the caller time to do the step, without rushing or a new step before the first is finished."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 11.8,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 18.36,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "sonnet"
+  },
+  {
+   "t": 31.88,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 48.42,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 56.38,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 2.53,
+    "took": 0.087,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, mera internet nahi chal raha.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.044,
+     "answer": 0.935,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 13.37,
+    "took": 0.094,
+    "state": {
+     "agent_last_said": "नमस्ते, मैं अभी चेक कर लेता हूँ। पहले अपना फोन बंद करके चालू करें। इसमें करीब आधा मिनट लगेगा। क्या आप अभी कर सकते हैं?",
+     "person_said": "Theek hai. Karta hoon.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.212,
+     "answer": 0.732,
+     "ignore": 0.056
+    }
+   },
+   {
+    "t": 27.84,
+    "took": 0.08,
+    "state": {
+     "agent_last_said": "क्या आप अभी भी लाइन पर हैं?",
+     "person_said": "Haan haan, chalu ho raha hai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.151,
+     "answer": 0.782,
+     "ignore": 0.066
+    }
+   },
+   {
+    "t": 40.8,
+    "took": 0.085,
+    "state": {
+     "agent_last_said": "क्या इंटरनेट अब चलने लगा है?",
+     "person_said": "Yes.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.043,
+     "answer": 0.915,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 41.97,
+    "took": 0.085,
+    "state": {
+     "agent_last_said": "क्या इंटरनेट अब चलने लगा है?",
+     "person_said": "Yes. Ab chal raha hai.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.031,
+     "answer": 0.931,
+     "ignore": 0.039
+    }
+   },
+   {
+    "t": 50.07,
+    "took": 0.088,
+    "state": {
+     "agent_last_said": "बहुत अच्छा, इंटरनेट अब चल रहा है। मैं इसे नोट कर लेता हूँ। क्या आपको और कोई मदद चाहिए?",
+     "person_said": "Nahi. Bas.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.044,
+     "answer": 0.926,
+     "ignore": 0.03
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     2.53,
+     0.11
+    ],
+    [
+     13.38,
+     0.11
+    ],
+    [
+     23.39,
+     0.11
+    ],
+    [
+     27.85,
+     0.11
+    ],
+    [
+     37.45,
+     0.11
+    ],
+    [
+     41.98,
+     0.19
+    ],
+    [
+     50.07,
+     0.12
+    ]
+   ],
+   "voice": [
+    [
+     2.67,
+     0.25
+    ],
+    [
+     2.7,
+     0.22
+    ],
+    [
+     2.72,
+     0.23
+    ],
+    [
+     2.69,
+     0.33
+    ],
+    [
+     13.5,
+     0.14
+    ],
+    [
+     13.53,
+     0.13
+    ],
+    [
+     23.51,
+     0.18
+    ],
+    [
+     27.99,
+     0.14
+    ],
+    [
+     37.58,
+     0.27
+    ],
+    [
+     42.18,
+     0.15
+    ],
+    [
+     42.2,
+     0.26
+    ],
+    [
+     42.22,
+     0.32
+    ],
+    [
+     50.21,
+     0.14
+    ],
+    [
+     50.19,
+     0.18
+    ],
+    [
+     50.24,
+     0.24
+    ],
+    [
+     50.22,
+     0.31
+    ]
+   ],
+   "ears": [
+    [
+     2.42,
+     0.11
+    ],
+    [
+     12.45,
+     0.13
+    ],
+    [
+     13.21,
+     0.17
+    ],
+    [
+     27.72,
+     0.12
+    ],
+    [
+     40.69,
+     0.11
+    ],
+    [
+     41.77,
+     0.2
+    ],
+    [
+     49.12,
+     0.14
+    ],
+    [
+     49.89,
+     0.17
+    ]
+   ]
+  }
+ }
+}

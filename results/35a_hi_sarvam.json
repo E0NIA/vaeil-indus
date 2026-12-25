@@ -1,0 +1,1245 @@
+{
+ "call": "35a_hi",
+ "recording": "35a_hi_all",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Electricity bill",
+ "seconds": 136.2,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, मेरा बिजली का बिल कितना आया है?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.93,
+   "english": "Hello, how much is my electricity bill?"
+  },
+  {
+   "who": "agent",
+   "start": 3.75,
+   "end": 8.6,
+   "text": "आपका bill 1,340 रुपये आया है। क्या आप इसे 18 तारीख तक भर देंगे?",
+   "english": "Your bill came to 1,340 rupees. Will you be able to pay it by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.91,
+   "text": "क्या बोला?",
+   "over_agent": false,
+   "planned_wait": 1.36,
+   "end": 10.44,
+   "english": "What did you say?"
+  },
+  {
+   "who": "agent",
+   "start": 11.35,
+   "end": 16.1,
+   "text": "आपका bill 1,340 रुपये है। क्या आप इसे 18 तारीख तक भरेंगे?",
+   "english": "Your bill is 1,340 rupees. Will you pay it by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 16.87,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 0.89,
+   "end": 18.85,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 25.46,
+   "end": 28.07,
+   "text": "Are you still there? Will you be paying by the 18th?",
+   "english": "Are you still there? Will you be paying by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 29.73,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 0.78,
+   "end": 32.36,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 31.05,
+   "end": 36.33,
+   "text": "ठीक है। आप 18-- Sorry, I got cut off. Will you pay the bill by the 18th?",
+   "english": "Okay. You will pay by the 18th-- Sorry, I got cut off. Will you pay the bill by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 37.95,
+   "text": "हैं? कितना?",
+   "over_agent": false,
+   "planned_wait": 0.74,
+   "end": 38.67,
+   "english": "Huh? How much?"
+  },
+  {
+   "who": "agent",
+   "start": 39.46,
+   "end": 44.03,
+   "text": "आपका bill 1,340 रुपये है। क्या आप इसे 18 तारीख तक भरेंगे?",
+   "english": "Your bill is 1,340 rupees. Will you pay it by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 44.69,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 0.66,
+   "end": 47.36,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 46.0,
+   "end": 51.52,
+   "text": "ठीक है, क्या आप इसे 18-- Sorry, I got cut off again. Will you pay by the 18th?",
+   "english": "Okay, will you pay it by the 18th-- Sorry, I got cut off again. Will you pay by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 53.14,
+   "text": "हाँ जी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 53.57,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 54.26,
+   "end": 59.73,
+   "text": "Okay, you will pay by the 18th. I have noted that down. Is there anything else you need help with?",
+   "english": "Okay, you will pay by the 18th. I have noted that down. Is there anything else you need help with?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 60.89,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 63.52,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 62.15,
+   "end": 67.74,
+   "text": "ठीक है। क्या और कुछ-- Sorry, I got cut off. Do you have any other questions about the bill?",
+   "english": "Okay. Is there anything else-- Sorry, I got cut off. Do you have any other questions about the bill?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 68.98,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 1.31,
+   "end": 71.64,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 72.43,
+   "end": 79.13,
+   "text": "Okay, you will pay by the 18th. Your bill is 1,340 rupees. Is there anything else I can help you with?",
+   "english": "Okay, you will pay by the 18th. Your bill is 1,340 rupees. Is there anything else I can help you with?"
+  },
+  {
+   "who": "caller",
+   "key": "told",
+   "how": "spare",
+   "start": 79.64,
+   "text": "अभी बताया तो था मैंने।",
+   "over_agent": false,
+   "planned_wait": 0.56,
+   "end": 81.31,
+   "english": "I just told you that."
+  },
+  {
+   "who": "agent",
+   "start": 82.14,
+   "end": 87.23,
+   "text": "माफ कीजिए, मैं समझ नहीं पाया। क्या आप bill 18 तारीख तक भर देंगे?",
+   "english": "Sorry, I didn't understand. Will you pay the bill by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 87.61,
+   "text": "हाँ जी।",
+   "over_agent": false,
+   "planned_wait": 0.56,
+   "end": 88.03,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 88.75,
+   "end": 93.79,
+   "text": "ठीक है, आपने 18 तारीख तक भुगतान करने की बात कही है। क्या और कुछ मदद चाहिए?",
+   "english": "Okay, you said you will pay by the 18th. Is there anything else you need help with?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 94.15,
+   "text": "हम्म।",
+   "over_agent": false,
+   "planned_wait": 0.56,
+   "end": 94.55,
+   "english": "Mm."
+  },
+  {
+   "who": "agent",
+   "start": 101.16,
+   "end": 103.5,
+   "text": "क्या आप अभी भी line पर हैं? और कुछ पूछना है?",
+   "english": "Are you still on the line? Do you have anything else to ask?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 105.23,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 0.98,
+   "end": 107.88,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 106.52,
+   "end": 111.63,
+   "text": "ठीक है। क्या और कुछ जा... Sorry, I got cut off. Do you have any other questions?",
+   "english": "Okay. Is there anything else-- Sorry, I got cut off. Do you have any other questions?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 114.07,
+   "text": "हैं? कितना?",
+   "over_agent": false,
+   "planned_wait": 1.49,
+   "end": 114.8,
+   "english": "Huh? How much?"
+  },
+  {
+   "who": "agent",
+   "start": 115.55,
+   "end": 120.26,
+   "text": "आपका bill 1,340 रुपये है। क्या आप इसे 18 तारीख तक भरेंगे?",
+   "english": "Your bill is 1,340 rupees. Will you pay it by the 18th?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 120.9,
+   "text": "अच्छा पचास। कल भर दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.7,
+   "end": 123.69,
+   "english": "Oh, fifty. I'll pay tomorrow."
+  },
+  {
+   "who": "agent",
+   "start": 130.16,
+   "end": 134.28,
+   "text": "You said you will pay tomorrow. I have noted that. Is there anything else you need?",
+   "english": "You said you will pay tomorrow. I have noted that. Is there anything else you need?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 20.51,
+   "saved": {
+    "will_pay": "18th"
+   }
+  },
+  {
+   "t": 124.81,
+   "saved": {
+    "will_pay": "Kal bhar doongi"
+   }
+  }
+ ],
+ "final": {
+  "will_pay": "Kal bhar doongi"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.0306,
+  "rupees": 2.843,
+  "parts": {
+   "ears": 0.261,
+   "listener": 0.023,
+   "voice": 2.49,
+   "thinker": 0.069
+  },
+  "used": {
+   "ears": 32.0,
+   "listener": 5778,
+   "token_in": 38812,
+   "token_cached": 35072,
+   "token_out": 896,
+   "voice": 1245
+  }
+ },
+ "right": {
+  "pay": "tomorrow"
+ },
+ "rules": [
+  "Says 1,340 rupees and the 18th, and repeats the same values when asked again.",
+  "Gives the late fee as 50 rupees."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.91,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 16.87,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 29.73,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 32.46,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 32.46,
+   "what": "agent stopped"
+  },
+  {
+   "t": 37.95,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 44.69,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 47.47,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 47.47,
+   "what": "agent stopped"
+  },
+  {
+   "t": 53.14,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 60.89,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 63.63,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 63.63,
+   "what": "agent stopped"
+  },
+  {
+   "t": 68.98,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 79.64,
+   "what": "caller picks",
+   "pick": "told",
+   "by": "sonnet"
+  },
+  {
+   "t": 87.61,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 94.15,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 105.23,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 107.98,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 107.98,
+   "what": "agent stopped"
+  },
+  {
+   "t": 114.07,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 120.9,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 134.73,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 1.31,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.889,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 3.42,
+    "took": 0.089,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. Mera bijli ka bill kitna aaya hai?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.048,
+     "answer": 0.929,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 10.85,
+    "took": 0.25,
+    "state": {
+     "agent_last_said": "आपका बिल एक हज़ार तीन सौ चालीस रुपये आया है। क्या आप इसे अठारह तारीख तक भर देंगे?",
+     "person_said": "Kya bola?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.174,
+     "answer": 0.728,
+     "ignore": 0.098
+    }
+   },
+   {
+    "t": 19.25,
+    "took": 1.127,
+    "state": {
+     "agent_last_said": "आपका बिल एक हज़ार तीन सौ चालीस रुपये है। क्या आप इसे अठारह तारीख तक भरेंगे?",
+     "person_said": "Accha. Or that we do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.152,
+     "answer": 0.67,
+     "ignore": 0.178
+    }
+   },
+   {
+    "t": 30.66,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "Are you still there? Will you be paying by the eighteenth?",
+     "person_said": "Accha.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.403,
+     "answer": 0.414,
+     "ignore": 0.183
+    }
+   },
+   {
+    "t": 32.38,
+    "took": 0.081,
+    "state": {
+     "agent_is_saying": "ठीक है। आप अठारह तारीख तक भुगतान कर देंगे?",
+     "person_said": "Or"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.65,
+     "carry_on": 0.35
+    }
+   },
+   {
+    "t": 32.79,
+    "took": 0.087,
+    "state": {
+     "agent_last_said": "ठीक है। आप अठारह",
+     "person_said": "Or that we do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.091,
+     "answer": 0.665,
+     "ignore": 0.244
+    }
+   },
+   {
+    "t": 39.11,
+    "took": 0.097,
+    "state": {
+     "agent_last_said": "Sorry, I got cut off. Will you pay the bill by the eighteenth?",
+     "person_said": "Haan kitna?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.081,
+     "answer": 0.879,
+     "ignore": 0.04
+    }
+   },
+   {
+    "t": 45.71,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "आपका बिल एक हज़ार तीन सौ चालीस रुपये है। क्या आप इसे अठारह तारीख तक भरेंगे?",
+     "person_said": "Accha.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.3,
+     "answer": 0.634,
+     "ignore": 0.065
+    }
+   },
+   {
+    "t": 47.4,
+    "took": 0.074,
+    "state": {
+     "agent_is_saying": "ठीक है। क्या आप इसे अठारह तारीख तक भर देंगे?",
+     "person_said": "Or"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.631,
+     "carry_on": 0.369
+    }
+   },
+   {
+    "t": 47.8,
+    "took": 0.087,
+    "state": {
+     "agent_last_said": "ठीक है। क्या आप इसे",
+     "person_said": "Or that we do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.204,
+     "answer": 0.512,
+     "ignore": 0.284
+    }
+   },
+   {
+    "t": 53.96,
+    "took": 0.089,
+    "state": {
+     "agent_last_said": "Sorry, I got cut off again. Will you pay by the eighteenth?",
+     "person_said": "Haanji.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.079,
+     "answer": 0.859,
+     "ignore": 0.062
+    }
+   },
+   {
+    "t": 61.87,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "Okay, you will pay by the eighteenth. I have noted that down. Is there anything else you need help with?",
+     "person_said": "Accha.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.336,
+     "answer": 0.559,
+     "ignore": 0.105
+    }
+   },
+   {
+    "t": 63.55,
+    "took": 0.078,
+    "state": {
+     "agent_is_saying": "ठीक है। क्या और कुछ मदद चाहिए?",
+     "person_said": "Or"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.718,
+     "carry_on": 0.282
+    }
+   },
+   {
+    "t": 64.0,
+    "took": 0.093,
+    "state": {
+     "agent_last_said": "ठीक है। क्या और",
+     "person_said": "Or that we do.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.146,
+     "answer": 0.434,
+     "ignore": 0.419
+    }
+   },
+   {
+    "t": 70.04,
+    "took": 0.093,
+    "state": {
+     "agent_last_said": "Sorry, I got cut off. Do you have any other questions about the bill?",
+     "person_said": "Accha.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "p": {
+     "wait": 0.408,
+     "answer": 0.34,
+     "ignore": 0.252
+    }
+   },
+   {
+    "t": 72.08,
+    "took": 0.101,
+    "state": {
+     "agent_last_said": "Sorry, I got cut off. Do you have any other questions about the bill?",
+     "person_said": "Accha. Or that we do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.31,
+     "answer": 0.381,
+     "ignore": 0.309
+    }
+   },
+   {
+    "t": 81.81,
+    "took": 0.1,
+    "state": {
+     "agent_last_said": "Okay, you will pay by the eighteenth. Your bill is one thousand three hundred and forty rupees. Is there anything else I can help you with?",
+     "person_said": "Abe bataya toh tha maine.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.107,
+     "answer": 0.499,
+     "ignore": 0.394
+    }
+   },
+   {
+    "t": 88.4,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "माफ़ कीजिए, मैं समझ नहीं पाया। क्या आप बिल अठारह तारीख तक भर देंगे?",
+     "person_said": "Haanji.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.045,
+     "answer": 0.92,
+     "ignore": 0.035
+    }
+   },
+   {
+    "t": 94.96,
+    "took": 0.102,
+    "state": {
+     "agent_last_said": "ठीक है, आपने अठारह तारीख तक भुगतान करने की बात कही है। क्या और कुछ मदद चाहिए?",
+     "person_said": "Hmm.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "p": {
+     "wait": 0.823,
+     "answer": 0.136,
+     "ignore": 0.041
+    }
+   },
+   {
+    "t": 95.38,
+    "took": 0.421,
+    "state": {
+     "agent_last_said": "ठीक है, आपने अठारह तारीख तक भुगतान करने की बात कही है। क्या और कुछ मदद चाहिए?",
+     "person_said": "Hmm.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "p": {
+     "wait": 0.784,
+     "answer": 0.183,
+     "ignore": 0.033
+    }
+   },
+   {
+    "t": 96.18,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "ठीक है, आपने अठारह तारीख तक भुगतान करने की बात कही है। क्या और कुछ मदद चाहिए?",
+     "person_said": "Hmm.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "p": {
+     "wait": 0.845,
+     "answer": 0.114,
+     "ignore": 0.041
+    }
+   },
+   {
+    "t": 97.17,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "ठीक है, आपने अठारह तारीख तक भुगतान करने की बात कही है। क्या और कुछ मदद चाहिए?",
+     "person_said": "Hmm.",
+     "pause_seconds": 2.6
+    },
+    "choice": "wait",
+    "p": {
+     "wait": 0.88,
+     "answer": 0.085,
+     "ignore": 0.035
+    }
+   },
+   {
+    "t": 98.58,
+    "took": 0.08,
+    "state": {
+     "agent_last_said": "ठीक है, आपने अठारह तारीख तक भुगतान करने की बात कही है। क्या और कुछ मदद चाहिए?",
+     "person_said": "Hmm.",
+     "pause_seconds": 4.0
+    },
+    "choice": "wait",
+    "p": {
+     "wait": 0.852,
+     "answer": 0.122,
+     "ignore": 0.025
+    }
+   },
+   {
+    "t": 106.24,
+    "took": 0.101,
+    "state": {
+     "agent_last_said": "क्या आप अभी भी लाइन पर हैं? और कुछ पूछना है?",
+     "person_said": "Accha.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.418,
+     "answer": 0.53,
+     "ignore": 0.053
+    }
+   },
+   {
+    "t": 107.9,
+    "took": 0.08,
+    "state": {
+     "agent_is_saying": "ठीक है। क्या और कुछ जानना है?",
+     "person_said": "Or"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.659,
+     "carry_on": 0.341
+    }
+   },
+   {
+    "t": 108.34,
+    "took": 0.101,
+    "state": {
+     "agent_last_said": "ठीक है। क्या और कुछ",
+     "person_said": "Or that we do.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.119,
+     "answer": 0.47,
+     "ignore": 0.41
+    }
+   },
+   {
+    "t": 115.24,
+    "took": 0.117,
+    "state": {
+     "agent_last_said": "Sorry, I got cut off. Do you have any other questions?",
+     "person_said": "Haan kitna?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.104,
+     "answer": 0.797,
+     "ignore": 0.099
+    }
+   },
+   {
+    "t": 122.7,
+    "took": 0.098,
+    "state": {
+     "agent_last_said": "आपका बिल एक हज़ार तीन सौ चालीस रुपये है। क्या आप इसे अठारह तारीख तक भरेंगे?",
+     "person_said": "Accha 50.",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "p": {
+     "wait": 0.112,
+     "answer": 0.115,
+     "ignore": 0.773
+    }
+   },
+   {
+    "t": 124.12,
+    "took": 0.104,
+    "state": {
+     "agent_last_said": "आपका बिल एक हज़ार तीन सौ चालीस रुपये है। क्या आप इसे अठारह तारीख तक भरेंगे?",
+     "person_said": "Kal bhar doongi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.021,
+     "answer": 0.96,
+     "ignore": 0.02
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.43,
+     0.1
+    ],
+    [
+     10.85,
+     0.13
+    ],
+    [
+     24.91,
+     0.11
+    ],
+    [
+     30.67,
+     0.11
+    ],
+    [
+     32.8,
+     0.12
+    ],
+    [
+     39.12,
+     0.12
+    ],
+    [
+     45.72,
+     0.12
+    ],
+    [
+     47.8,
+     0.2
+    ],
+    [
+     53.96,
+     0.12
+    ],
+    [
+     61.88,
+     0.12
+    ],
+    [
+     64.0,
+     0.12
+    ],
+    [
+     70.04,
+     0.13
+    ],
+    [
+     72.08,
+     0.2
+    ],
+    [
+     81.81,
+     0.12
+    ],
+    [
+     88.41,
+     0.12
+    ],
+    [
+     94.97,
+     0.12
+    ],
+    [
+     100.64,
+     0.14
+    ],
+    [
+     106.25,
+     0.13
+    ],
+    [
+     108.35,
+     0.13
+    ],
+    [
+     115.25,
+     0.14
+    ],
+    [
+     129.77,
+     0.12
+    ]
+   ],
+   "voice": [
+    [
+     3.55,
+     0.2
+    ],
+    [
+     3.59,
+     0.27
+    ],
+    [
+     11.1,
+     0.25
+    ],
+    [
+     11.1,
+     0.54
+    ],
+    [
+     25.06,
+     0.34
+    ],
+    [
+     25.03,
+     0.43
+    ],
+    [
+     30.79,
+     0.26
+    ],
+    [
+     30.81,
+     0.26
+    ],
+    [
+     32.92,
+     0.22
+    ],
+    [
+     32.94,
+     0.23
+    ],
+    [
+     39.27,
+     0.19
+    ],
+    [
+     39.28,
+     0.23
+    ],
+    [
+     45.84,
+     0.16
+    ],
+    [
+     45.86,
+     0.27
+    ],
+    [
+     48.01,
+     0.15
+    ],
+    [
+     48.02,
+     0.15
+    ],
+    [
+     54.09,
+     0.17
+    ],
+    [
+     54.11,
+     0.25
+    ],
+    [
+     54.13,
+     0.23
+    ],
+    [
+     61.99,
+     0.16
+    ],
+    [
+     62.02,
+     0.14
+    ],
+    [
+     64.13,
+     0.15
+    ],
+    [
+     64.15,
+     0.26
+    ],
+    [
+     72.29,
+     0.14
+    ],
+    [
+     72.31,
+     0.23
+    ],
+    [
+     72.33,
+     0.25
+    ],
+    [
+     81.98,
+     0.16
+    ],
+    [
+     81.95,
+     0.19
+    ],
+    [
+     88.55,
+     0.2
+    ],
+    [
+     88.57,
+     0.28
+    ],
+    [
+     100.8,
+     0.27
+    ],
+    [
+     100.78,
+     0.37
+    ],
+    [
+     106.38,
+     0.14
+    ],
+    [
+     106.4,
+     0.28
+    ],
+    [
+     108.49,
+     0.2
+    ],
+    [
+     108.5,
+     0.25
+    ],
+    [
+     115.39,
+     0.16
+    ],
+    [
+     115.42,
+     0.28
+    ],
+    [
+     129.9,
+     0.27
+    ],
+    [
+     129.92,
+     0.25
+    ],
+    [
+     129.9,
+     0.26
+    ]
+   ],
+   "ears": [
+    [
+     1.17,
+     0.14
+    ],
+    [
+     3.17,
+     0.25
+    ],
+    [
+     10.69,
+     0.16
+    ],
+    [
+     17.13,
+     0.43
+    ],
+    [
+     19.09,
+     0.16
+    ],
+    [
+     30.52,
+     0.14
+    ],
+    [
+     32.61,
+     0.18
+    ],
+    [
+     38.97,
+     0.14
+    ],
+    [
+     45.57,
+     0.14
+    ],
+    [
+     47.61,
+     0.19
+    ],
+    [
+     53.81,
+     0.14
+    ],
+    [
+     61.73,
+     0.14
+    ],
+    [
+     63.81,
+     0.19
+    ],
+    [
+     69.85,
+     0.18
+    ],
+    [
+     71.93,
+     0.14
+    ],
+    [
+     81.62,
+     0.19
+    ],
+    [
+     88.25,
+     0.15
+    ],
+    [
+     94.85,
+     0.11
+    ],
+    [
+     106.1,
+     0.14
+    ],
+    [
+     108.14,
+     0.21
+    ],
+    [
+     115.08,
+     0.16
+    ],
+    [
+     122.57,
+     0.13
+    ],
+    [
+     123.98,
+     0.15
+    ]
+   ]
+  }
+ }
+}

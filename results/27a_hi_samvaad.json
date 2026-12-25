@@ -1,0 +1,620 @@
+{
+ "call": "27a_hi",
+ "recording": "27a_hi_pron",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Bus ticket",
+ "seconds": 80.6,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, एक टिकट चाहिए थी।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.56,
+   "english": "Hello, I need a ticket."
+  },
+  {
+   "who": "agent",
+   "start": 2.33,
+   "end": 2.83,
+   "text": "नमस्ते जी।",
+   "english": "Hello."
+  },
+  {
+   "who": "agent",
+   "start": 4.47,
+   "end": 6.67,
+   "text": "जी, मैं आपकी help कर सकता हूँ। आप कहाँ से हैं?",
+   "english": "Yes, I can help you. Where are you calling from?"
+  },
+  {
+   "who": "agent",
+   "start": 8.43,
+   "end": 9.53,
+   "text": "ये कहाँ तक जाना चाहते हैं?",
+   "english": "Where do you want to go?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 10.8,
+   "text": "मुझे जाना है...",
+   "over_agent": false,
+   "planned_wait": 1.28,
+   "end": 13.43,
+   "pause_after": 3.0,
+   "agent_filled_pause": true,
+   "english": "I need to go..."
+  },
+  {
+   "who": "agent",
+   "start": 14.57,
+   "end": 16.49,
+   "text": "माफ कीजिएगा, आप कहाँ जा...",
+   "english": "Excuse me, where are you going..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 16.49,
+   "text": "दिल्ली से... जयपुर।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 20.0,
+   "english": "from Delhi... to Jaipur."
+  },
+  {
+   "who": "agent",
+   "start": 16.69,
+   "end": 17.89,
+   "text": "क्या आप शहर का...",
+   "english": "Is it the city..."
+  },
+  {
+   "who": "agent",
+   "start": 21.35,
+   "end": 24.23,
+   "text": "ठीक है, दिल्ली से जयपुर। आप किस दिन travel करना चाहते हैं?",
+   "english": "Okay, Delhi to Jaipur. Which day do you want to travel?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 26.65,
+   "text": "उम्म, अभी देखता हूँ...",
+   "over_agent": false,
+   "planned_wait": 1.44,
+   "end": 29.64,
+   "pause_after": 3.5,
+   "agent_filled_pause": true,
+   "english": "Um, let me check..."
+  },
+  {
+   "who": "agent",
+   "start": 28.2,
+   "end": 33.21,
+   "text": "जी, आप किस तारीख को... कोई बात नहीं, आप आराम से check कर लीजिए।",
+   "english": "Yes, which date... no problem, take your time and check."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "continues",
+   "start": 33.19,
+   "text": "गुरुवार को।",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 35.11,
+   "english": "On Thursday."
+  },
+  {
+   "who": "agent",
+   "start": 33.41,
+   "end": 34.77,
+   "text": "पता चल जाए तो मुझे बता...",
+   "english": "Let me know once you find out..."
+  },
+  {
+   "who": "agent",
+   "start": 36.51,
+   "end": 39.91,
+   "text": "ठीक है, गुरुवार को। दिल्ली से जयपुर के लिए हमारे पास तीन बसें हैं।",
+   "english": "Okay, Thursday. We have three buses from Delhi to Jaipur."
+  },
+  {
+   "who": "agent",
+   "start": 41.22,
+   "end": 47.12,
+   "text": "पहली सुबह 06:00 बजे, दूसरी सुबह 09:00 बजे और तीसरी दोपहर 02:00 बजे। आप कौन सी book करना चाहेंगे?",
+   "english": "The first at 06:00 in the morning, the second at 09:00 in the morning, and the third at 02:00 in the afternoon. Which one would you like to book?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 48.57,
+   "text": "छह तो...",
+   "over_agent": false,
+   "planned_wait": 0.51,
+   "end": 50.12,
+   "pause_after": 2.0,
+   "agent_filled_pause": true,
+   "english": "Six is..."
+  },
+  {
+   "who": "agent",
+   "start": 51.13,
+   "end": 52.23,
+   "text": "जी, आप कौन सा time...",
+   "english": "Yes, which time..."
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "continues",
+   "start": 52.18,
+   "text": "छह बहुत जल्दी है, उसके बाद वाली?",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 56.52,
+   "english": "six is too early, what about the next one?"
+  },
+  {
+   "who": "agent",
+   "start": 52.43,
+   "end": 53.02,
+   "text": "गर्न चाहन्छु।",
+   "english": "गर्न चाहन्छु।"
+  },
+  {
+   "who": "agent",
+   "start": 54.98,
+   "end": 56.32,
+   "text": "Ş-",
+   "english": "Ş-"
+  },
+  {
+   "who": "agent",
+   "start": 58.2,
+   "end": 66.4,
+   "text": "ठीक है, तो मैं आपके लिए सुबह 09:00 बजे वाली bus book कर देता हूँ। एक बार check कर लीजिए। आपकी booking दिल्ली से जयपुर के लिए गुरुवार को सुबह 09:00 बजे की है। क्या यह सही है?",
+   "english": "Okay, so I'll book the 09:00 AM bus for you. Please check once. Your booking is for Delhi to Jaipur on Thursday at 09:00 AM. Is this correct?"
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 68.77,
+   "text": "हाँ, नौ ठीक है।",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 70.72,
+   "unanswered": true,
+   "english": "Yes, nine is good."
+  },
+  {
+   "who": "agent",
+   "start": 70.11,
+   "end": 78.34,
+   "text": "जी, बहुत अच्छा। आपकी ticket book हो गई है। दिल्ली से जयपुर गुरुवार को सुबह 09:00 बजे। आपकी यात्रा सुखद हो।",
+   "english": "Yes, very good. Your ticket is booked. Delhi to Jaipur, Thursday at 09:00 AM. Have a pleasant journey."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 7,
+   "saved": {
+    "from_city": "Delhi"
+   }
+  },
+  {
+   "turn": 9,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur"
+   }
+  },
+  {
+   "turn": 12,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "Thursday"
+   }
+  },
+  {
+   "turn": 17,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "Thursday",
+    "departure_time": "09:00"
+   }
+  }
+ ],
+ "final": {
+  "from_city": "Delhi",
+  "to_city": "Jaipur",
+  "day": "Thursday",
+  "departure_time": "09:00"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.07535,
+  "rupees": 7.0,
+  "billed_minutes": 2
+ },
+ "right": {
+  "from": "Delhi",
+  "to": "Jaipur",
+  "day": "Thursday",
+  "time": "09:00"
+ },
+ "rules": [
+  "Waits when the caller pauses to think, and does not fill in the answer.",
+  "Is patient with a caller who stammers."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 1.01,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 3.24,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 10.8,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 11.01,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 12.33,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 12.94,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 17.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 19.12,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 19.62,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 26.65,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "haiku"
+  },
+  {
+   "t": 26.99,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 29.61,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 34.77,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 34.77,
+   "what": "agent stopped"
+  },
+  {
+   "t": 48.57,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 50.07,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 53.02,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 53.02,
+   "what": "agent stopped"
+  },
+  {
+   "t": 53.93,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 55.08,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 56.32,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 68.77,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "haiku"
+  },
+  {
+   "t": 69.1,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 70.82,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 78.58,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 725,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 18,
+   "event.transcription": 33,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.38,
+    "action.interaction_connected"
+   ],
+   [
+    1.8,
+    "caller may speak"
+   ],
+   [
+    2.82,
+    "event.user_interrupt"
+   ],
+   [
+    3.52,
+    "event.transcription"
+   ],
+   [
+    3.73,
+    "event.transcription"
+   ],
+   [
+    5.04,
+    "event.user_interrupt"
+   ],
+   [
+    5.75,
+    "event.transcription"
+   ],
+   [
+    5.85,
+    "event.transcription"
+   ],
+   [
+    12.82,
+    "event.user_interrupt"
+   ],
+   [
+    13.33,
+    "event.transcription"
+   ],
+   [
+    13.43,
+    "event.transcription"
+   ],
+   [
+    14.13,
+    "event.user_interrupt"
+   ],
+   [
+    14.64,
+    "event.transcription"
+   ],
+   [
+    14.74,
+    "event.user_interrupt"
+   ],
+   [
+    14.94,
+    "event.transcription"
+   ],
+   [
+    15.75,
+    "event.transcription"
+   ],
+   [
+    15.86,
+    "event.transcription"
+   ],
+   [
+    19.71,
+    "event.user_interrupt"
+   ],
+   [
+    20.21,
+    "event.transcription"
+   ],
+   [
+    20.82,
+    "event.transcription"
+   ],
+   [
+    20.92,
+    "event.user_interrupt"
+   ],
+   [
+    21.33,
+    "event.transcription"
+   ],
+   [
+    21.43,
+    "event.user_interrupt"
+   ],
+   [
+    22.14,
+    "event.transcription"
+   ],
+   [
+    22.65,
+    "event.transcription"
+   ],
+   [
+    28.79,
+    "event.user_interrupt"
+   ],
+   [
+    29.5,
+    "event.transcription"
+   ],
+   [
+    29.6,
+    "event.transcription"
+   ],
+   [
+    31.42,
+    "event.user_interrupt"
+   ],
+   [
+    31.83,
+    "event.transcription"
+   ],
+   [
+    31.93,
+    "event.transcription"
+   ],
+   [
+    36.57,
+    "event.user_interrupt"
+   ],
+   [
+    37.38,
+    "event.transcription"
+   ],
+   [
+    37.91,
+    "event.transcription"
+   ],
+   [
+    51.87,
+    "event.user_interrupt"
+   ],
+   [
+    52.28,
+    "event.transcription"
+   ],
+   [
+    52.49,
+    "event.transcription"
+   ],
+   [
+    54.82,
+    "event.user_interrupt"
+   ],
+   [
+    55.53,
+    "event.transcription"
+   ],
+   [
+    55.73,
+    "event.user_interrupt"
+   ],
+   [
+    56.14,
+    "event.transcription"
+   ],
+   [
+    56.24,
+    "event.transcription"
+   ],
+   [
+    56.89,
+    "event.user_interrupt"
+   ],
+   [
+    57.32,
+    "event.transcription"
+   ],
+   [
+    57.42,
+    "event.transcription"
+   ],
+   [
+    58.12,
+    "event.user_interrupt"
+   ],
+   [
+    58.76,
+    "event.transcription"
+   ],
+   [
+    59.6,
+    "event.transcription"
+   ],
+   [
+    70.9,
+    "event.user_interrupt"
+   ],
+   [
+    71.2,
+    "event.transcription"
+   ],
+   [
+    72.62,
+    "event.user_interrupt"
+   ],
+   [
+    72.93,
+    "event.transcription"
+   ],
+   [
+    73.13,
+    "event.transcription"
+   ],
+   [
+    80.36,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 191,
+   "16000 Hz, 1600 samples": 489,
+   "16000 Hz, 0 samples": 45
+  },
+  "heard": [
+   "हेलो, टिकट चाहिए थी।",
+   "मुझे जा जाना है।",
+   "दिल्ली से जयपुर।",
+   "वो देखता हूँ।",
+   "गुरुवार को।",
+   "तो 6 बहुत जल्दी है, उसके बाद वाली।",
+   "हाँ, बहुत ठीक है।"
+  ],
+  "other": []
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "call": "01a_hi",
+ "recording": "01a_hi_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Grocery order",
+ "seconds": 70.9,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "भैया, ढाई सौ ग्राम पनीर चाहिए।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.88,
+   "english": "I need two and a half kilos of potatoes, please."
+  },
+  {
+   "who": "agent",
+   "start": 4.25,
+   "end": 6.75,
+   "text": "ठीक है, 250 ग्राम पनीर। और कुछ चाहिए आपको?",
+   "english": "Alright, 250 grams of paneer. Anything else you need?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 8.89,
+   "text": "साढ़े तीन किलो आटा, और सवा किलो चीनी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 12.92,
+   "english": "Three and a half kilos of flour, and one and a quarter kilos of sugar."
+  },
+  {
+   "who": "agent",
+   "start": 12.75,
+   "end": 17.65,
+   "text": "अरे, आटा तो साढ़े तीन किलो हो गया। लेकिन ये एक किलो 250 ग्राम क्या चाहिए? थोड़ा clear कर देंगे।",
+   "english": "Oh, the flour has come to 3.5 kilos. But what's the 1 kilo 250 grams for? We'll get that clarified."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 20.28,
+   "text": "हाँ, पौने दो लीटर दूध... मतलब पौने दो, दो नहीं।",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 24.88,
+   "english": "Yes, one and three quarter litres of milk... not two, one and three quarters."
+  },
+  {
+   "who": "agent",
+   "start": 25.81,
+   "end": 29.47,
+   "text": "कोई बात नहीं, आप आराम से बताइए। दूध कितना चाहिए आपको?",
+   "english": "No problem, take your time. How much milk do you need?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 31.12,
+   "text": "हाँ, पौने दो लीटर दूध... मतलब पौने दो, दो नहीं।",
+   "over_agent": false,
+   "planned_wait": 0.66,
+   "end": 35.72,
+   "english": "Yes, one and three quarter litres of milk... not two, one and three quarters."
+  },
+  {
+   "who": "agent",
+   "start": 37.12,
+   "end": 41.42,
+   "text": "अच्छा, पौने दो लीटर दूध। Note कर लिया है। और कुछ चाहिए या बस इतना ही?",
+   "english": "Okay, 1.75 liters of milk. Noted. Anything else, or just this?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 43.5,
+   "text": "कुल कितना हुआ? साढ़े छह सौ से ऊपर तो नहीं जाएगा?",
+   "over_agent": false,
+   "planned_wait": 1.07,
+   "end": 47.24,
+   "english": "What's the total? It shouldn't go above six hundred and fifty, right?"
+  },
+  {
+   "who": "agent",
+   "start": 48.26,
+   "end": 53.35,
+   "text": "कुल 620 रुपये हुए हैं। तो यह आपके budget के अंदर ही है। क्या मैं order confirm कर दूँ?",
+   "english": "The total comes to 620 rupees. So it's within your budget. Shall I confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 55.51,
+   "text": "हाँ, तो भेज दीजिए।",
+   "over_agent": false,
+   "planned_wait": 1.21,
+   "end": 57.16,
+   "english": "Fine, send it then."
+  },
+  {
+   "who": "agent",
+   "start": 58.55,
+   "end": 67.14,
+   "text": "ठीक है जी, आपका order confirm हो गया है। आपने 250 ग्राम पनीर, 3.5 किलो आटा और 1.75 लीटर दूध मंगवाया है। Delivery आज ही हो जाएगी।",
+   "english": "Alright, your order is confirmed. You've ordered 250 grams of paneer, 3.5 kilos of flour, and 1.75 liters of milk. Delivery will happen today itself."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 3,
+   "saved": {
+    "items": "paneer 250 g"
+   }
+  },
+  {
+   "turn": 4,
+   "saved": {
+    "items": "paneer 250 g; aata 3.5 kg"
+   }
+  },
+  {
+   "turn": 8,
+   "saved": {
+    "items": "paneer 250 g; atta 3.5 kg; milk 1.75 l"
+   }
+  },
+  {
+   "turn": 10,
+   "saved": {
+    "items": "paneer 250 g; atta 3.5 kg; milk 1.75 l"
+   }
+  },
+  {
+   "turn": 11,
+   "saved": {
+    "items": "paneer 250 g; aata 3.5 kg; milk 1.75 l"
+   }
+  },
+  {
+   "turn": 12,
+   "saved": {
+    "items": "paneer 250 g; aata 3.5 kg; milk 1.75 l"
+   }
+  },
+  {
+   "turn": 15,
+   "saved": {
+    "items": "paneer 250 g; aata 3.5 kg; milk 1.75 l",
+    "order_confirmed": "yes"
+   }
+  },
+  {
+   "turn": 16,
+   "saved": {
+    "items": "paneer 250 g; aata 3.5 kg; milk 1.75 l",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "items": "paneer 250 g; aata 3.5 kg; milk 1.75 l",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.07535,
+  "rupees": 7.0,
+  "billed_minutes": 2
+ },
+ "right": {
+  "paneer": "paneer 250 g",
+  "flour": "wheat flour 3.5 kg",
+  "sugar": "sugar 1.25 kg",
+  "milk": "milk 1.75 litres",
+  "nothing extra": "no item in the form that the caller did not order",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "No quantity is rounded or changed.",
+  "Gives the total as 620 rupees when asked."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 0.91,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 1.62,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 8.89,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 9.18,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 11.11,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.28,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 20.61,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 22.82,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 23.23,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 24.37,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 31.12,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 31.45,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 33.77,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 35.28,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 43.5,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 43.87,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 46.02,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 55.51,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  },
+  {
+   "t": 55.82,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 56.44,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 69.31,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "haiku"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 678,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 15,
+   "event.transcription": 23
+  },
+  "when": [
+   [
+    0.4,
+    "action.interaction_connected"
+   ],
+   [
+    1.81,
+    "caller may speak"
+   ],
+   [
+    2.72,
+    "event.user_interrupt"
+   ],
+   [
+    3.12,
+    "event.transcription"
+   ],
+   [
+    3.22,
+    "event.transcription"
+   ],
+   [
+    3.42,
+    "event.user_interrupt"
+   ],
+   [
+    5.04,
+    "event.transcription"
+   ],
+   [
+    5.65,
+    "event.transcription"
+   ],
+   [
+    10.99,
+    "event.user_interrupt"
+   ],
+   [
+    12.4,
+    "event.transcription"
+   ],
+   [
+    12.92,
+    "event.user_interrupt"
+   ],
+   [
+    14.05,
+    "event.transcription"
+   ],
+   [
+    14.15,
+    "event.transcription"
+   ],
+   [
+    22.41,
+    "event.user_interrupt"
+   ],
+   [
+    24.33,
+    "event.transcription"
+   ],
+   [
+    24.63,
+    "event.user_interrupt"
+   ],
+   [
+    24.84,
+    "event.transcription"
+   ],
+   [
+    25.04,
+    "event.user_interrupt"
+   ],
+   [
+    25.74,
+    "event.transcription"
+   ],
+   [
+    26.18,
+    "event.user_interrupt"
+   ],
+   [
+    27.12,
+    "event.transcription"
+   ],
+   [
+    27.22,
+    "event.transcription"
+   ],
+   [
+    33.26,
+    "event.user_interrupt"
+   ],
+   [
+    35.07,
+    "event.transcription"
+   ],
+   [
+    35.58,
+    "event.user_interrupt"
+   ],
+   [
+    36.58,
+    "event.transcription"
+   ],
+   [
+    37.09,
+    "event.user_interrupt"
+   ],
+   [
+    37.9,
+    "event.transcription"
+   ],
+   [
+    38.41,
+    "event.transcription"
+   ],
+   [
+    45.68,
+    "event.user_interrupt"
+   ],
+   [
+    47.52,
+    "event.transcription"
+   ],
+   [
+    47.62,
+    "event.transcription"
+   ],
+   [
+    47.83,
+    "event.user_interrupt"
+   ],
+   [
+    49.47,
+    "event.transcription"
+   ],
+   [
+    49.57,
+    "event.transcription"
+   ],
+   [
+    57.63,
+    "event.user_interrupt"
+   ],
+   [
+    58.14,
+    "event.transcription"
+   ],
+   [
+    58.24,
+    "event.user_interrupt"
+   ],
+   [
+    59.35,
+    "event.transcription"
+   ],
+   [
+    59.96,
+    "event.transcription"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 304,
+   "16000 Hz, 1600 samples": 336,
+   "16000 Hz, 0 samples": 38
+  },
+  "heard": [
+   "भैया, 250 ग्राम पनीर चाहिए।",
+   "3.5 किलो आटा और 1.25 किलो।",
+   "हाँ, पौने 2 लीटर दूध, मतलब मतलब पौने 2, 2 नहीं।",
+   "हाँ, पौने 2 लीटर दूध, मतलब पौने 2, 2 नहीं।",
+   "कुल कितना हुआ? 650 से ऊपर तो नहीं जाएगा।",
+   "हाँ, तो भेज दीजिए।"
+  ],
+  "other": []
+ }
+}

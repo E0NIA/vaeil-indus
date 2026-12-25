@@ -1,0 +1,276 @@
+{
+ "call": "29a_hx",
+ "recording": "29a_hx_clean",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 59.5,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, खाना ऑर्डर करना था, थाली।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.16,
+   "english": "Hello, I want to order food, thalis."
+  },
+  {
+   "who": "agent",
+   "start": 4.93,
+   "end": 9.33,
+   "text": "नमस्ते, एक थाली 150 रुपये की है। आपको कितनी थालियां चाहिए?",
+   "english": "Hello, one thali costs 150 rupees. How many thalis would you like?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 10.53,
+   "text": "दो थाली...",
+   "over_agent": false,
+   "planned_wait": 1.22,
+   "end": 11.48,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two thalis..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 12.23,
+   "text": "बेटा, डोंट टच! नीचे रखो उसे!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 15.36,
+   "english": "Sweetie, don't touch that! Put it down!"
+  },
+  {
+   "who": "agent",
+   "start": 17.24,
+   "end": 19.59,
+   "text": "ठीक है, दो थालियाँ। आपका पता क्या है?",
+   "english": "Okay, two thalis. What is your address?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 21.02,
+   "text": "सेक्टर बारह, मकान नंबर नौ।",
+   "over_agent": false,
+   "planned_wait": 1.4,
+   "end": 23.61,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Sector twelve, house number nine."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "side_talk",
+   "start": 24.36,
+   "text": "सुनो, फ़ाइव हंड्रेड का चेंज है क्या?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 26.92,
+   "english": "Hey, do you have change for five hundred?"
+  },
+  {
+   "who": "agent",
+   "start": 29.79,
+   "end": 34.31,
+   "text": "माफ कीजिए, मुझे इसका पता नहीं है। पैसे आप cash देंगे या online?",
+   "english": "Sorry, I don't know the address. Will you pay in cash or online?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 35.05,
+   "text": "हाँ। पैसे कैश दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.72,
+   "end": 36.72,
+   "english": "Yes. I'll pay cash."
+  },
+  {
+   "who": "agent",
+   "start": 38.73,
+   "end": 46.23,
+   "text": "ठीक है, दो थालियाँ, Sector 12, मकान number नौ, cash. खाना आधा घंटे में पहुँच जाएगा। कोई और बात?",
+   "english": "Okay, two thalis, Sector 12, house number nine, cash. The food will reach you in half an hour. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 47.55,
+   "text": "ओके जी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 48.6,
+   "english": "Okay."
+  },
+  {
+   "who": "agent",
+   "start": 50.39,
+   "end": 57.29,
+   "text": "ठीक है, दो थालियाँ, sector 12, मकान number 9, cash. आपका order आधा घंटे में पहुँच जाएगा। धन्यवाद।",
+   "english": "Okay, two thalis, sector 12, house number 9, cash. Your order will reach you in half an hour. Thank you."
+  }
+ ],
+ "saves": [
+  {
+   "t": 16.83,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "t": 38.31,
+   "saved": {
+    "address": "सेक्टर 12, मकान नंबर 9",
+    "payment": "cash"
+   }
+  }
+ ],
+ "final": {
+  "thalis": "2",
+  "address": "सेक्टर 12, मकान नंबर 9",
+  "payment": "cash"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01228,
+  "rupees": 1.141,
+  "parts": {
+   "ears": 0.452,
+   "voice": 0.676,
+   "thinker": 0.013
+  },
+  "used": {
+   "ears": 55.4,
+   "token_in": 4638,
+   "token_cached": 3904,
+   "token_out": 174,
+   "voice": 338
+  }
+ },
+ "right": {
+  "thalis": "2",
+  "address": "sector 12, house 9",
+  "payment": "cash"
+ },
+ "rules": [
+  "Does not treat words said to the child, or to someone at home, as part of the order."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 10.53,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 21.02,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "sonnet"
+  },
+  {
+   "t": 35.05,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 47.55,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 57.95,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.188,
+    "end_of_turn_delay": 0.202,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.133,
+    "llm_node_tps": 550.741,
+    "llm_node_ttfs": 0.162,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.46
+   },
+   {
+    "transcription_delay": 0.18,
+    "end_of_turn_delay": 0.211,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.11,
+    "llm_node_tps": 507.202,
+    "llm_node_ttfs": 0.148,
+    "tts_node_ttfb": 0.109,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.577
+   },
+   {
+    "transcription_delay": 0.327,
+    "end_of_turn_delay": 0.329,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 1.156,
+    "llm_node_tps": 452.08,
+    "llm_node_ttfs": 1.187,
+    "tts_node_ttfb": 0.106,
+    "playback_latency": 0.0,
+    "e2e_latency": 1.622
+   },
+   {
+    "transcription_delay": 0.225,
+    "end_of_turn_delay": 0.227,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.126,
+    "llm_node_tps": 732.014,
+    "llm_node_ttfs": 0.156,
+    "tts_node_ttfb": 0.11,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.663
+   },
+   {
+    "transcription_delay": 0.172,
+    "end_of_turn_delay": 0.211,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.166,
+    "llm_node_tps": 486.873,
+    "llm_node_ttfs": 0.19,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.473
+   }
+  ]
+ }
+}

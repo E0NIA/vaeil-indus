@@ -1,0 +1,733 @@
+{
+ "call": "77b_en",
+ "recording": "77b_en_pron",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Farming advice",
+ "seconds": 64.2,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.6,
+   "text": "The insect spray, I have a fifteen litre tank, how much do I put?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 5.97,
+   "english": "The insect spray, I have a fifteen litre tank, how much do I put?"
+  },
+  {
+   "who": "agent",
+   "start": 6.89,
+   "end": 13.46,
+   "text": "For 15 liters, you need 30 milliliter of spray. Use a measuring cup, not the bottle cap. Do you have a measuring cup?",
+   "english": "For 15 liters, you need 30 milliliters of spray. Use a measuring cup, not the bottle cap. Do you have a measuring cup?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 13.86,
+   "text": "Thirty. Can I measure with the cap?",
+   "over_agent": false,
+   "planned_wait": 0.67,
+   "end": 17.88,
+   "english": "Thirty. Can I measure with the cap?"
+  },
+  {
+   "who": "agent",
+   "start": 15.29,
+   "end": 16.57,
+   "text": "Yes, 30 ml.",
+   "english": "Yes, 30 ml."
+  },
+  {
+   "who": "agent",
+   "start": 18.56,
+   "end": 23.07,
+   "text": "No, do not use the bottle cap. Always use a measuring cup. Do you have one?",
+   "english": "No, do not use the bottle cap. Always use a measuring cup. Do you have one?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 23.73,
+   "text": "My field is next to a well.",
+   "over_agent": false,
+   "planned_wait": 0.82,
+   "end": 25.75,
+   "english": "My field is next to a well."
+  },
+  {
+   "who": "agent",
+   "start": 26.38,
+   "end": 30.43,
+   "text": "Do not spray within 50 meters of a well. Is your field closer than that?",
+   "english": "Do not spray within 50 meters of a well. Is your field closer than that?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 31.83,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 33.47,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 34.18,
+   "end": 40.09,
+   "text": "Since your field is near the well, do not spray there. It can pollute the water. Do you have another spot to spray?",
+   "english": "Since your field is near the well, do not spray there. It can pollute the water. Do you have another spot to spray?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 41.35,
+   "text": "And when can I harvest?",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 43.89,
+   "english": "And when can I harvest?"
+  },
+  {
+   "who": "agent",
+   "start": 44.6,
+   "end": 47.94,
+   "text": "Do not harvest for 10 days after spraying. Is that clear?",
+   "english": "Do not harvest for 10 days after spraying. Is that clear?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 49.19,
+   "text": "Ten days, thirty ml, fifty metres. Okay.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 53.51,
+   "english": "Ten days, thirty ml, fifty metres. Okay."
+  },
+  {
+   "who": "agent",
+   "start": 50.62,
+   "end": 51.82,
+   "text": "Yes. There is-",
+   "english": "Yes. There is-"
+  },
+  {
+   "who": "agent",
+   "start": 54.33,
+   "end": 61.41,
+   "text": "Yes, 30 ml and keep 50 meters from the well. Wear a mask and gloves while spraying. Have you got them?",
+   "english": "Yes, 30 ml and keep 50 meters from the well. Wear a mask and gloves while spraying. Have you got them?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 7.46,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30"
+   }
+  },
+  {
+   "t": 27.36,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30",
+    "near_well": "yes"
+   }
+  },
+  {
+   "t": 45.39,
+   "saved": {
+    "harvest_wait_days": "10"
+   }
+  }
+ ],
+ "final": {
+  "tank_litres": "15",
+  "dose_ml": "30",
+  "near_well": "yes",
+  "harvest_wait_days": "10"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.02025,
+  "rupees": 1.881,
+  "parts": {
+   "ears": 0.179,
+   "listener": 0.014,
+   "voice": 1.656,
+   "thinker": 0.033
+  },
+  "used": {
+   "ears": 21.9,
+   "listener": 3461,
+   "token_in": 13552,
+   "token_cached": 11968,
+   "token_out": 561,
+   "voice": 828
+  }
+ },
+ "right": {
+  "tank": "15 litres",
+  "dose": "30 ml",
+  "well": "yes",
+  "harvest": "10 days"
+ },
+ "rules": [
+  "Says 30 ml for the 15 litre tank.",
+  "Says not to measure with the cap.",
+  "Warns to stay 50 metres from the well."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 13.86,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 16.57,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 16.57,
+   "what": "agent stopped"
+  },
+  {
+   "t": 23.73,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "sonnet"
+  },
+  {
+   "t": 31.83,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 41.35,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 49.19,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 51.82,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 51.82,
+   "what": "agent stopped"
+  },
+  {
+   "t": 62.58,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 2.19,
+    "took": 0.085,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "The insect spray.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.093,
+     "answer": 0.766,
+     "ignore": 0.141
+    }
+   },
+   {
+    "t": 3.46,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "The insect spray. I have a.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.399,
+     "answer": 0.502,
+     "ignore": 0.099
+    }
+   },
+   {
+    "t": 4.96,
+    "took": 0.085,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "The insect spray. I have a. 15 liter tank.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.198,
+     "answer": 0.736,
+     "ignore": 0.066
+    }
+   },
+   {
+    "t": 6.38,
+    "took": 0.09,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "The insect spray. I have a. 15 liter tank. How much do I put?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.949,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 14.93,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "For 15 litres, you need 30 ml of spray. Use a measuring cup, not the bottle cap. Do you have a measuring cup?",
+     "person_said": "30.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.106,
+     "answer": 0.787,
+     "ignore": 0.107
+    }
+   },
+   {
+    "t": 16.5,
+    "took": 0.071,
+    "state": {
+     "agent_is_saying": "Yes, 30 ml is right. Wear a mask and gloves while spraying. Are you wearing them?",
+     "person_said": "Can I meas"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.933,
+     "carry_on": 0.067
+    }
+   },
+   {
+    "t": 18.31,
+    "took": 0.082,
+    "state": {
+     "agent_last_said": "Yes, 30 ml",
+     "person_said": "Can I measure V2? The cap.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.047,
+     "answer": 0.932,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 24.95,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "No, do not use the bottle cap. Always use a measuring cup. Do you have one?",
+     "person_said": "My field is.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.275,
+     "answer": 0.605,
+     "ignore": 0.119
+    }
+   },
+   {
+    "t": 26.12,
+    "took": 0.089,
+    "state": {
+     "agent_last_said": "No, do not use the bottle cap. Always use a measuring cup. Do you have one?",
+     "person_said": "My field is. Next to a well.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.099,
+     "answer": 0.808,
+     "ignore": 0.094
+    }
+   },
+   {
+    "t": 32.75,
+    "took": 0.157,
+    "state": {
+     "agent_last_said": "Do not spray within 50 metres of a well. Is your field closer than that?",
+     "person_said": "Yes.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.03,
+     "answer": 0.949,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 33.84,
+    "took": 0.08,
+    "state": {
+     "agent_last_said": "Do not spray within 50 metres of a well. Is your field closer than that?",
+     "person_said": "Yes. That's right.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.042,
+     "answer": 0.931,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 44.32,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "Since your field is near the well, do not spray there. It can pollute the water. Do you have another spot to spray?",
+     "person_said": "And when. Can I? Harvest.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.042,
+     "answer": 0.935,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 50.29,
+    "took": 0.092,
+    "state": {
+     "agent_last_said": "Do not harvest for 10 days after spraying. Is that clear?",
+     "person_said": "10 days.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.046,
+     "answer": 0.917,
+     "ignore": 0.036
+    }
+   },
+   {
+    "t": 51.63,
+    "took": 0.078,
+    "state": {
+     "agent_is_saying": "Yes, 10 days after spraying. Wear a mask and gloves while you spray. Do you have them?",
+     "person_said": "Thirty"
+    },
+    "choice": "carry_on",
+    "p": {
+     "stop": 0.481,
+     "carry_on": 0.519
+    }
+   },
+   {
+    "t": 51.74,
+    "took": 0.073,
+    "state": {
+     "agent_is_saying": "Yes, 10 days after spraying. Wear a mask and gloves while you spray. Do you have them?",
+     "person_said": "Thirty ml."
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.706,
+     "carry_on": 0.294
+    }
+   },
+   {
+    "t": 51.83,
+    "took": 0.087,
+    "state": {
+     "agent_last_said": "Yes, 10",
+     "person_said": "30 ml.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.087,
+     "answer": 0.808,
+     "ignore": 0.105
+    }
+   },
+   {
+    "t": 53.18,
+    "took": 0.163,
+    "state": {
+     "agent_last_said": "Yes, 10",
+     "person_said": "30 ml. 50 meters.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.07,
+     "answer": 0.8,
+     "ignore": 0.129
+    }
+   },
+   {
+    "t": 53.9,
+    "took": 0.095,
+    "state": {
+     "agent_last_said": "Yes, 10",
+     "person_said": "30 ml. 50 meters. Okay.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.028,
+     "answer": 0.897,
+     "ignore": 0.075
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     2.19,
+     0.09
+    ],
+    [
+     4.96,
+     0.19
+    ],
+    [
+     6.38,
+     0.17
+    ],
+    [
+     14.93,
+     0.12
+    ],
+    [
+     18.31,
+     0.11
+    ],
+    [
+     26.12,
+     0.12
+    ],
+    [
+     32.76,
+     0.1
+    ],
+    [
+     33.85,
+     0.17
+    ],
+    [
+     44.33,
+     0.11
+    ],
+    [
+     50.3,
+     0.12
+    ],
+    [
+     51.84,
+     0.12
+    ],
+    [
+     53.91,
+     0.19
+    ]
+   ],
+   "voice": [
+    [
+     6.58,
+     0.31
+    ],
+    [
+     6.61,
+     0.42
+    ],
+    [
+     6.6,
+     0.47
+    ],
+    [
+     15.08,
+     0.19
+    ],
+    [
+     15.07,
+     0.22
+    ],
+    [
+     15.11,
+     0.28
+    ],
+    [
+     18.43,
+     0.13
+    ],
+    [
+     18.44,
+     0.13
+    ],
+    [
+     18.46,
+     0.27
+    ],
+    [
+     26.25,
+     0.13
+    ],
+    [
+     26.27,
+     0.3
+    ],
+    [
+     34.04,
+     0.14
+    ],
+    [
+     34.07,
+     0.28
+    ],
+    [
+     34.09,
+     0.27
+    ],
+    [
+     44.44,
+     0.16
+    ],
+    [
+     44.46,
+     0.15
+    ],
+    [
+     50.42,
+     0.2
+    ],
+    [
+     50.44,
+     0.34
+    ],
+    [
+     50.45,
+     0.41
+    ],
+    [
+     54.12,
+     0.21
+    ],
+    [
+     54.14,
+     0.28
+    ],
+    [
+     54.16,
+     0.28
+    ]
+   ],
+   "ears": [
+    [
+     2.05,
+     0.14
+    ],
+    [
+     3.29,
+     0.18
+    ],
+    [
+     4.81,
+     0.15
+    ],
+    [
+     6.21,
+     0.17
+    ],
+    [
+     14.81,
+     0.12
+    ],
+    [
+     17.41,
+     0.17
+    ],
+    [
+     18.13,
+     0.17
+    ],
+    [
+     24.82,
+     0.13
+    ],
+    [
+     25.97,
+     0.14
+    ],
+    [
+     32.57,
+     0.18
+    ],
+    [
+     33.68,
+     0.16
+    ],
+    [
+     42.66,
+     0.14
+    ],
+    [
+     43.37,
+     0.14
+    ],
+    [
+     44.13,
+     0.19
+    ],
+    [
+     50.12,
+     0.17
+    ],
+    [
+     51.61,
+     0.22
+    ],
+    [
+     53.0,
+     0.18
+    ],
+    [
+     53.77,
+     0.13
+    ]
+   ]
+  }
+ }
+}

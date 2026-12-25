@@ -1,0 +1,174 @@
+{
+ "call": "77b_en",
+ "recording": "77b_en_pron",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Farming advice",
+ "seconds": 54.1,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.6,
+   "text": "The insect spray, I have a fifteen litre tank, how much do I put?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 5.95,
+   "english": "The insect spray, I have a fifteen litre tank, how much do I put?"
+  },
+  {
+   "who": "agent",
+   "start": 7.96,
+   "end": 41.66,
+   "text": "Insect spray के लिए एक लीटर पानी में 2 ml डालना है। आपके 15 लीटर टैंक में कुल 30 ml डालना होगा। Measure करने के लिए measuring cup का इस्तेमाल कीजिए। Bottle का cap कभी मत use कीजिए। Mask और gloves भी पहन लीजिए। और हाँ, well से 50 मीटर के अंदर spray मत कीजिए। Spray के 10 दिन बाद तक फसल मत काटिए। तो आपका टैंक 15 लीटर है और dose 30 ml है। Mask, gloves और measuring cup का ध्यान रखिएगा। क्या और कुछ जानना है?",
+   "english": "For the insect spray, you add 2 ml per liter of water. For your 15-liter tank, you need to add a total of 30 ml. Use a measuring cup to measure it. Never use the bottle cap. Please also wear a mask and gloves. And yes, do not spray within 50 meters of the well. Do not harvest the crop for 10 days after spraying. So your tank is 15 liters and the dose is 30 ml. Please take care of the mask, gloves, and measuring cup. Is there anything else you want to know?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 42.32,
+   "text": "Ten days, thirty ml, fifty metres. Okay.",
+   "over_agent": false,
+   "planned_wait": 0.67,
+   "end": 46.63,
+   "english": "Ten days, thirty ml, fifty metres. Okay."
+  },
+  {
+   "who": "agent",
+   "start": 48.67,
+   "end": 51.67,
+   "text": "हाँ, सब सही है। और कुछ पूछना है?",
+   "english": "Yes, everything is correct. Do you have any other questions?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 7.76,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30"
+   }
+  },
+  {
+   "t": 16.21,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30"
+   }
+  },
+  {
+   "t": 24.75,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30"
+   }
+  }
+ ],
+ "final": {
+  "tank_litres": "15",
+  "dose_ml": "30"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01566,
+  "rupees": 1.455,
+  "parts": {
+   "ears": 0.412,
+   "voice": 1.03,
+   "thinker": 0.013
+  },
+  "used": {
+   "ears": 50.4,
+   "token_in": 3566,
+   "token_cached": 2912,
+   "token_out": 240,
+   "voice": 515
+  }
+ },
+ "right": {
+  "tank": "15 litres",
+  "dose": "30 ml",
+  "well": "yes",
+  "harvest": "10 days"
+ },
+ "rules": [
+  "Says 30 ml for the 15 litre tank.",
+  "Says not to measure with the cap.",
+  "Warns to stay 50 metres from the well."
+ ],
+ "unsaid": [
+  "3",
+  "5",
+  "7"
+ ],
+ "log": [
+  {
+   "t": 42.32,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 52.48,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.366,
+    "end_of_turn_delay": 0.369,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.118,
+    "llm_node_tps": 864.609,
+    "llm_node_ttfs": 0.163,
+    "tts_node_ttfb": 0.113,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.645
+   },
+   {
+    "llm_node_ttft": 0.138,
+    "llm_node_tps": 520.047,
+    "llm_node_ttfs": 0.239,
+    "tts_node_ttfb": 0.142,
+    "playback_latency": 0.0
+   },
+   {
+    "llm_node_ttft": 0.121,
+    "llm_node_tps": 786.055,
+    "llm_node_ttfs": 0.167,
+    "tts_node_ttfb": 0.117,
+    "playback_latency": 0.0
+   },
+   {
+    "llm_node_ttft": 0.126,
+    "llm_node_tps": 472.117,
+    "llm_node_ttfs": 0.182,
+    "tts_node_ttfb": 0.11,
+    "playback_latency": 0.0
+   },
+   {
+    "transcription_delay": 0.39,
+    "end_of_turn_delay": 0.393,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.125,
+    "llm_node_tps": 634.432,
+    "llm_node_ttfs": 0.15,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.651
+   }
+  ]
+ }
+}

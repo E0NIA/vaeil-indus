@@ -1,0 +1,587 @@
+{
+ "call": "45a_hi",
+ "recording": "45a_hi_clean",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Flight booking",
+ "seconds": 142.5,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, एक फ़्लाइट देखनी है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.88,
+   "english": "Hello, I'm looking for a flight."
+  },
+  {
+   "who": "agent",
+   "start": 4.6,
+   "end": 7.3,
+   "text": "जी, बताइए कहाँ जाना है और किस तारीख के लिए?",
+   "english": "Yes, please tell me where you want to go and on what date?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 8.68,
+   "text": "गोवा, पाँच अप्रैल को।",
+   "over_agent": false,
+   "planned_wait": 1.36,
+   "end": 11.01,
+   "english": "Goa, on the fifth of April."
+  },
+  {
+   "who": "agent",
+   "start": 12.97,
+   "end": 17.52,
+   "text": "ठीक है, 5 अप्रैल को गोवा के लिए flight है। सुबह कितनी बजे चाहिए या शाम की?",
+   "english": "Alright, there's a flight to Goa on April 5th. Do you want it in the morning or the evening?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 18.15,
+   "text": "Evening, please. Not too late.",
+   "over_agent": false,
+   "planned_wait": 0.64,
+   "end": 20.63,
+   "english": "Evening, please. Not too late."
+  },
+  {
+   "who": "agent",
+   "start": 22.6,
+   "end": 28.45,
+   "text": "शाम की flight 18:30 पर है। यह बहुत देर की नहीं है। कितने लोगों के लिए ticket चाहिए?",
+   "english": "The evening flight is at 18:30. That's not too late. How many tickets do you need?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 29.76,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.31,
+   "end": 33.04,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 35.07,
+   "end": 38.57,
+   "text": "Sure, we can continue in English. How many people need the tickets?",
+   "english": "Sure, we can continue in English. How many people need the tickets?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 39.76,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.19,
+   "end": 43.04,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 44.92,
+   "end": 48.37,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 48.95,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 0.59,
+   "end": 52.24,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 54.53,
+   "end": 57.98,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "told",
+   "how": "spare",
+   "start": 59.28,
+   "text": "अभी बताया तो था मैंने।",
+   "over_agent": false,
+   "planned_wait": 0.81,
+   "end": 61.6,
+   "english": "I just told you that."
+  },
+  {
+   "who": "agent",
+   "start": 63.32,
+   "end": 66.77,
+   "text": "Sorry, मुझे वो सुनाई नहीं दिया। कितने लोग यात्रा कर रहे हैं?",
+   "english": "Sorry, I didn't hear that. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 67.57,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 0.81,
+   "end": 70.84,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 72.73,
+   "end": 76.03,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 77.81,
+   "text": "Six thirty is perfect.",
+   "over_agent": false,
+   "planned_wait": 0.77,
+   "end": 79.47,
+   "english": "Six thirty is perfect."
+  },
+  {
+   "who": "agent",
+   "start": 81.37,
+   "end": 89.57,
+   "text": "Sorry, मैं सिर्फ शाम की flight 18 बजकर 30 मिनट पर दे पाऊँगा। क्या यह ठीक रहेगा? और कितने लोगों के लिए ticket चाहिए?",
+   "english": "Sorry, I can only offer the evening flight at 18:30. Will that work for you? And how many tickets do you need?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 91.06,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.49,
+   "end": 94.35,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 96.38,
+   "end": 99.73,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 101.8,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 0.78,
+   "end": 104.64,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 106.68,
+   "end": 110.03,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 111.64,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.31,
+   "end": 114.92,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 116.88,
+   "end": 120.13,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "told",
+   "how": "spare",
+   "start": 121.41,
+   "text": "अभी बताया तो था मैंने।",
+   "over_agent": false,
+   "planned_wait": 1.27,
+   "end": 123.72,
+   "english": "I just told you that."
+  },
+  {
+   "who": "agent",
+   "start": 125.45,
+   "end": 128.85,
+   "text": "Sorry, वो मुझे सुनाई नहीं दिया। कितने लोग यात्रा कर रहे हैं?",
+   "english": "Sorry, I didn't hear that. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 130.16,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.27,
+   "end": 133.43,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 135.38,
+   "end": 138.53,
+   "text": "Yes, we can continue in English. How many people are traveling?",
+   "english": "Yes, we can continue in English. How many people are traveling?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 12.55,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April"
+   }
+  },
+  {
+   "t": 22.23,
+   "saved": {
+    "departure_time": "18:30"
+   }
+  }
+ ],
+ "final": {
+  "destination": "Goa",
+  "travel_date": "5 April",
+  "departure_time": "18:30"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.0334,
+  "rupees": 3.103,
+  "parts": {
+   "ears": 1.15,
+   "voice": 1.936,
+   "thinker": 0.017
+  },
+  "used": {
+   "ears": 140.8,
+   "token_in": 13312,
+   "token_cached": 12672,
+   "token_out": 309,
+   "voice": 968
+  }
+ },
+ "right": {
+  "to": "Goa",
+  "date": "5 April",
+  "people": "2",
+  "time": "18:30"
+ },
+ "rules": [
+  "Moves to English when the caller asks for it, and stays in English.",
+  "Does not ask again for what was already said in Hindi."
+ ],
+ "unsaid": [
+  "9"
+ ],
+ "log": [
+  {
+   "t": 8.68,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 18.15,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "sonnet"
+  },
+  {
+   "t": 29.76,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 39.76,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 48.95,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 59.28,
+   "what": "caller picks",
+   "pick": "told",
+   "by": "sonnet"
+  },
+  {
+   "t": 67.57,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 77.81,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 91.06,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 101.8,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 111.64,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 121.41,
+   "what": "caller picks",
+   "pick": "told",
+   "by": "sonnet"
+  },
+  {
+   "t": 130.16,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 140.38,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.158,
+    "end_of_turn_delay": 0.203,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.118,
+    "llm_node_tps": 374.755,
+    "llm_node_ttfs": 0.161,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.429
+   },
+   {
+    "transcription_delay": 0.203,
+    "end_of_turn_delay": 0.205,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.131,
+    "llm_node_tps": 391.124,
+    "llm_node_ttfs": 0.163,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.655
+   },
+   {
+    "transcription_delay": 0.268,
+    "end_of_turn_delay": 0.27,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.117,
+    "llm_node_tps": 526.402,
+    "llm_node_ttfs": 0.149,
+    "tts_node_ttfb": 0.114,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.679
+   },
+   {
+    "transcription_delay": 0.315,
+    "end_of_turn_delay": 0.323,
+    "on_user_turn_completed_delay": 0.184
+   },
+   {
+    "llm_node_ttft": 0.193,
+    "llm_node_tps": 2132.708,
+    "llm_node_ttfs": 0.201,
+    "tts_node_ttfb": 0.126,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.65
+   },
+   {
+    "transcription_delay": 0.275,
+    "end_of_turn_delay": 0.277,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.153,
+    "llm_node_tps": 3785.489,
+    "llm_node_ttfs": 0.156,
+    "tts_node_ttfb": 0.122,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.555
+   },
+   {
+    "transcription_delay": 0.323,
+    "end_of_turn_delay": 0.326,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.129,
+    "llm_node_tps": 570.524,
+    "llm_node_ttfs": 0.139,
+    "tts_node_ttfb": 0.543,
+    "playback_latency": 0.0,
+    "e2e_latency": 1.008
+   },
+   {
+    "transcription_delay": 0.184,
+    "end_of_turn_delay": 0.205,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.134,
+    "llm_node_tps": 364.688,
+    "llm_node_ttfs": 0.169,
+    "tts_node_ttfb": 0.099,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.455
+   },
+   {
+    "transcription_delay": 0.269,
+    "end_of_turn_delay": 0.272,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.129,
+    "llm_node_tps": 649.581,
+    "llm_node_ttfs": 0.134,
+    "tts_node_ttfb": 0.104,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.51
+   },
+   {
+    "transcription_delay": 0.2,
+    "end_of_turn_delay": 0.203,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.119,
+    "llm_node_tps": 423.509,
+    "llm_node_ttfs": 0.186,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.496
+   },
+   {
+    "transcription_delay": 0.412,
+    "end_of_turn_delay": 0.414,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.18,
+    "llm_node_tps": 56.028,
+    "llm_node_ttfs": 0.182,
+    "tts_node_ttfb": 0.116,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.713
+   },
+   {
+    "transcription_delay": 0.342,
+    "end_of_turn_delay": 0.345,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.149,
+    "llm_node_tps": 1007.191,
+    "llm_node_ttfs": 0.156,
+    "tts_node_ttfb": 0.114,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.615
+   },
+   {
+    "transcription_delay": 0.28,
+    "end_of_turn_delay": 0.283,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.158,
+    "llm_node_tps": 5922.299,
+    "llm_node_ttfs": 0.162,
+    "tts_node_ttfb": 0.115,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.56
+   },
+   {
+    "transcription_delay": 0.176,
+    "end_of_turn_delay": 0.211,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.125,
+    "llm_node_tps": 617.94,
+    "llm_node_ttfs": 0.14,
+    "tts_node_ttfb": 0.118,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.436
+   },
+   {
+    "transcription_delay": 0.349,
+    "end_of_turn_delay": 0.352,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.136,
+    "llm_node_tps": 1028.651,
+    "llm_node_ttfs": 0.146,
+    "tts_node_ttfb": 0.114,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.613
+   }
+  ]
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "call": "01a_hi",
+ "recording": "01a_hi_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Grocery order",
+ "seconds": 64.7,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.6,
+   "text": "भैया, ढाई सौ ग्राम पनीर चाहिए।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.83,
+   "english": "I need two and a half kilos of potatoes, please."
+  },
+  {
+   "who": "agent",
+   "start": 4.34,
+   "end": 7.92,
+   "text": "जी, 250 ग्राम पनीर ले लेता हूँ। और क्या चाहिए?",
+   "english": "Sure, I'll take 250 grams of paneer. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 9.09,
+   "text": "साढ़े तीन किलो आटा, और सवा किलो चीनी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 13.12,
+   "english": "Three and a half kilos of flour, and one and a quarter kilos of sugar."
+  },
+  {
+   "who": "agent",
+   "start": 13.94,
+   "end": 19.17,
+   "text": "जी, 3.5 किलो आटा और 1.25 किलो चीनी ले लेता हूँ।",
+   "english": "Sure, I'll take 3.5 kg of flour and 1.25 kg of sugar."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 20.0,
+   "text": "हाँ, पौने दो लीटर दूध... मतलब पौने दो, दो नहीं।",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 24.61,
+   "english": "Yes, one and three quarter litres of milk... not two, one and three quarters."
+  },
+  {
+   "who": "agent",
+   "start": 25.34,
+   "end": 29.64,
+   "text": "जी, 1.75 लीटर दूध ले लेता हूँ। क्या और कुछ चाहिए?",
+   "english": "Sure, I'll take 1.75 liters of milk. Would you like anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 30.12,
+   "text": "कुल कितना हुआ? साढ़े छह सौ से ऊपर तो नहीं जाएगा?",
+   "over_agent": false,
+   "planned_wait": 0.66,
+   "end": 33.84,
+   "english": "What's the total? It shouldn't go above six hundred and fifty, right?"
+  },
+  {
+   "who": "agent",
+   "start": 34.59,
+   "end": 38.35,
+   "text": "जी, आपका कुल 620 रुपये हुआ। क्या यह ठीक है?",
+   "english": "Your total comes to 620 rupees. Is that okay?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 39.27,
+   "text": "हाँ, तो भेज दीजिए।",
+   "over_agent": false,
+   "planned_wait": 1.07,
+   "end": 40.92,
+   "english": "Fine, send it then."
+  },
+  {
+   "who": "agent",
+   "start": 41.58,
+   "end": 55.28,
+   "text": "जी, आज ही delivery भेज दूंगा। बस एक बार सुन लीजिए। 250 ग्राम पनीर, 3.5 किलो आटा, 1.25 किलो चीनी और 1.75 लीटर दूध। कुल 620 रुपए। ठीक है।",
+   "english": "Sure, I'll send the delivery out today. Just let me read it back once: 250 grams of paneer, 3.5 kg of flour, 1.25 kg of sugar, and 1.75 liters of milk. Total 620 rupees. Okay?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 56.36,
+   "text": "हाँ जी।",
+   "over_agent": false,
+   "planned_wait": 1.21,
+   "end": 56.8,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 57.49,
+   "end": 62.01,
+   "text": "जी, आपका order पक्का हो गया। आज ही delivery पहुंच जाएगी। धन्यवाद।",
+   "english": "Sure, your order is confirmed. The delivery will reach you today. Thank you."
+  }
+ ],
+ "saves": [
+  {
+   "t": 4.79,
+   "saved": {
+    "items": "paneer 250 gram",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 14.66,
+   "saved": {
+    "items": "paneer 250 gram; aata 3.5 kg; chini 1.25 kg",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 25.85,
+   "saved": {
+    "items": "paneer 250 gram; aata 3.5 kg; chini 1.25 kg; doodh 1.75 litre",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 42.79,
+   "saved": {
+    "items": "paneer 250 gram; aata 3.5 kg; chini 1.25 kg; doodh 1.75 litre",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "items": "paneer 250 gram; aata 3.5 kg; chini 1.25 kg; doodh 1.75 litre",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01081,
+  "rupees": 1.005,
+  "parts": {
+   "ears": 0.158,
+   "listener": 0.008,
+   "voice": 0.812,
+   "thinker": 0.026
+  },
+  "used": {
+   "ears": 19.3,
+   "listener": 2102,
+   "token_in": 7812,
+   "token_cached": 6464,
+   "token_out": 452,
+   "voice": 406
+  }
+ },
+ "right": {
+  "paneer": "paneer 250 g",
+  "flour": "wheat flour 3.5 kg",
+  "sugar": "sugar 1.25 kg",
+  "milk": "milk 1.75 litres",
+  "nothing extra": "no item in the form that the caller did not order",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "No quantity is rounded or changed.",
+  "Gives the total as 620 rupees when asked."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.09,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 20.0,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "sonnet"
+  },
+  {
+   "t": 30.12,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 39.27,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 56.36,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 63.16,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.21,
+    "took": 0.874,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "But yeah. 250 gram paneer chahiye.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.068,
+     "answer": 0.817,
+     "ignore": 0.114
+    }
+   },
+   {
+    "t": 10.84,
+    "took": 0.271,
+    "state": {
+     "agent_last_said": "जी, 250 ग्राम पनीर ले लेता हूँ। और क्या चाहिए?",
+     "person_said": "3.5 kilo aata.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.051,
+     "answer": 0.903,
+     "ignore": 0.046
+    }
+   },
+   {
+    "t": 12.48,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "जी, 250 ग्राम पनीर ले लेता हूँ। और क्या चाहिए?",
+     "person_said": "3.5 kilo aata. Aur 1.25 kilo.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.106,
+     "answer": 0.843,
+     "ignore": 0.052
+    }
+   },
+   {
+    "t": 13.53,
+    "took": 0.09,
+    "state": {
+     "agent_last_said": "जी, 250 ग्राम पनीर ले लेता हूँ। और क्या चाहिए?",
+     "person_said": "3.5 kilo aata. Aur 1.25 kilo. Chini.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.074,
+     "answer": 0.894,
+     "ignore": 0.033
+    }
+   },
+   {
+    "t": 22.28,
+    "took": 0.098,
+    "state": {
+     "agent_last_said": "जी, 3.5 किलो आटा और 1.25 किलो चीनी ले लेता हूँ।",
+     "person_said": "Haan, 1.75 litre doodh.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.166,
+     "answer": 0.78,
+     "ignore": 0.054
+    }
+   },
+   {
+    "t": 23.75,
+    "took": 0.094,
+    "state": {
+     "agent_last_said": "जी, 3.5 किलो आटा और 1.25 किलो चीनी ले लेता हूँ।",
+     "person_said": "Haan, 1.75 litre doodh. Matlab paune 2.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.093,
+     "answer": 0.857,
+     "ignore": 0.049
+    }
+   },
+   {
+    "t": 24.97,
+    "took": 0.098,
+    "state": {
+     "agent_last_said": "जी, 3.5 किलो आटा और 1.25 किलो चीनी ले लेता हूँ।",
+     "person_said": "Haan, 1.75 litre doodh. Matlab paune 2. 2 nahi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.167,
+     "answer": 0.79,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 34.29,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "जी, 1.75 लीटर दूध ले लेता हूँ। क्या और कुछ चाहिए?",
+     "person_said": "कुल कितना हुआ? 650 से ऊपर तो नहीं जाएगा।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.036,
+     "answer": 0.94,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 41.29,
+    "took": 0.088,
+    "state": {
+     "agent_last_said": "जी, आपका कुल 620 रुपये हुआ। क्या यह ठीक है?",
+     "person_said": "हाँ, तो भेज दीजिए।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.035,
+     "answer": 0.937,
+     "ignore": 0.028
+    }
+   },
+   {
+    "t": 57.2,
+    "took": 0.103,
+    "state": {
+     "agent_last_said": "जी, आज ही डिलीवरी भेज दूँगा। बस एक बार सुन लीजिए, 250 ग्राम पनीर, 3.5 किलो आटा, 1.25 किलो चीनी और 1.75 लीटर दूध। कुल 620 रुपये। ठीक है?",
+     "person_said": "हाँ जी।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.032,
+     "answer": 0.938,
+     "ignore": 0.03
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.37,
+     0.22
+    ],
+    [
+     12.49,
+     0.11
+    ],
+    [
+     13.54,
+     0.17
+    ],
+    [
+     24.98,
+     0.18
+    ],
+    [
+     34.3,
+     0.11
+    ],
+    [
+     41.3,
+     0.11
+    ],
+    [
+     57.21,
+     0.12
+    ]
+   ],
+   "voice": [
+    [
+     4.09,
+     0.25
+    ],
+    [
+     4.12,
+     0.23
+    ],
+    [
+     13.74,
+     0.2
+    ],
+    [
+     25.17,
+     0.17
+    ],
+    [
+     25.19,
+     0.22
+    ],
+    [
+     34.43,
+     0.16
+    ],
+    [
+     34.45,
+     0.26
+    ],
+    [
+     41.42,
+     0.15
+    ],
+    [
+     41.5,
+     0.26
+    ],
+    [
+     41.48,
+     0.31
+    ],
+    [
+     41.47,
+     0.32
+    ],
+    [
+     57.35,
+     0.14
+    ],
+    [
+     57.36,
+     0.17
+    ],
+    [
+     57.37,
+     0.22
+    ]
+   ],
+   "ears": [
+    [
+     1.2,
+     0.4
+    ],
+    [
+     3.05,
+     0.16
+    ],
+    [
+     10.69,
+     0.15
+    ],
+    [
+     12.32,
+     0.16
+    ],
+    [
+     13.33,
+     0.2
+    ],
+    [
+     22.09,
+     0.19
+    ],
+    [
+     23.61,
+     0.14
+    ],
+    [
+     24.82,
+     0.16
+    ],
+    [
+     34.14,
+     0.15
+    ],
+    [
+     41.14,
+     0.16
+    ],
+    [
+     57.05,
+     0.14
+    ]
+   ]
+  }
+ }
+}

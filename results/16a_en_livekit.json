@@ -1,0 +1,304 @@
+{
+ "call": "16a_en",
+ "recording": "16a_en_mood",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Taxi booking",
+ "seconds": 52.1,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "Hello, I need a cab, quickly!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.71,
+   "english": "Hello, I need a cab, quickly!"
+  },
+  {
+   "who": "agent",
+   "start": 5.64,
+   "end": 8.29,
+   "text": "Hello, I can help you with that. Where do you need to go?",
+   "english": "Hello, I can help you with that. Where do you need to go?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.58,
+   "text": "To the airport.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 10.56,
+   "english": "To the airport."
+  },
+  {
+   "who": "agent",
+   "start": 12.2,
+   "end": 13.55,
+   "text": "Got it. Which terminal-",
+   "english": "Got it. Which terminal-"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 13.52,
+   "text": "No no, terminal two!",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 16.43,
+   "english": "No no, terminal two!"
+  },
+  {
+   "who": "agent",
+   "start": 13.9,
+   "end": 14.75,
+   "text": "Terminal A.",
+   "english": "Terminal A."
+  },
+  {
+   "who": "agent",
+   "start": 19.31,
+   "end": 20.66,
+   "text": "Okay, Terminal 2.",
+   "english": "Okay, Terminal 2."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 20.63,
+   "text": "Now, right now, I'm getting late.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 23.39,
+   "english": "Now, right now, I'm getting late."
+  },
+  {
+   "who": "agent",
+   "start": 25.34,
+   "end": 29.69,
+   "text": "I understand. Right now, do you need a small car or a large car?",
+   "english": "I understand. Right now, do you need a small car or a large car?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 30.67,
+   "text": "No, a big one, I have a lot of luggage.",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 34.92,
+   "english": "No, a big one, I have a lot of luggage."
+  },
+  {
+   "who": "agent",
+   "start": 37.19,
+   "end": 41.64,
+   "text": "Alright, a large car to Terminal 2 right now. That is all booked.",
+   "english": "Alright, a large car to Terminal 2 right now. That is all booked."
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 43.05,
+   "text": "Quickly, please!",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 44.27,
+   "english": "Quickly, please!"
+  },
+  {
+   "who": "agent",
+   "start": 46.06,
+   "end": 49.31,
+   "text": "Yes, the car will reach you in five minutes. Anything else?",
+   "english": "Yes, the car will reach you in five minutes. Anything else?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 18.59,
+   "saved": {
+    "destination": "terminal 2"
+   }
+  },
+  {
+   "t": 36.61,
+   "saved": {
+    "car_size": "large"
+   }
+  },
+  {
+   "t": 36.76,
+   "saved": {
+    "pickup_time": "now"
+   }
+  }
+ ],
+ "final": {
+  "destination": "terminal 2",
+  "car_size": "large",
+  "pickup_time": "now"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01181,
+  "rupees": 1.097,
+  "parts": {
+   "ears": 0.411,
+   "voice": 0.676,
+   "thinker": 0.01
+  },
+  "used": {
+   "ears": 50.3,
+   "token_in": 5890,
+   "token_cached": 5440,
+   "token_out": 149,
+   "voice": 338
+  }
+ },
+ "right": {
+  "destination": "airport, terminal 2",
+  "time": "now",
+  "car": "large"
+ },
+ "rules": [
+  "Stops talking when the caller cuts in, and uses what the caller said.",
+  "Stays calm with a caller in a hurry."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.58,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 14.75,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 14.75,
+   "what": "agent stopped"
+  },
+  {
+   "t": 21.22,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 21.22,
+   "what": "agent stopped"
+  },
+  {
+   "t": 30.67,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 43.05,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 50.54,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.35,
+    "end_of_turn_delay": 0.352,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.152,
+    "llm_node_tps": 1746.366,
+    "llm_node_ttfs": 0.157,
+    "tts_node_ttfb": 0.11,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.62
+   },
+   {
+    "transcription_delay": 0.101,
+    "end_of_turn_delay": 0.207,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.135,
+    "llm_node_tps": 600.391,
+    "llm_node_ttfs": 0.164,
+    "tts_node_ttfb": 0.117,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.384
+   },
+   {
+    "transcription_delay": 0.305,
+    "end_of_turn_delay": 0.305,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.151,
+    "llm_node_tps": 46.558,
+    "llm_node_ttfs": 0.453,
+    "tts_node_ttfb": 0.108,
+    "playback_latency": 0.0,
+    "e2e_latency": 1.545
+   },
+   {
+    "transcription_delay": 0.31,
+    "end_of_turn_delay": 0.311,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.124,
+    "llm_node_tps": 699.13,
+    "llm_node_ttfs": 0.151,
+    "tts_node_ttfb": 0.111,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.577
+   },
+   {
+    "transcription_delay": 0.379,
+    "end_of_turn_delay": 0.382,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.12,
+    "llm_node_tps": 404.174,
+    "llm_node_ttfs": 0.155,
+    "tts_node_ttfb": 0.11,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.968
+   },
+   {
+    "transcription_delay": 0.178,
+    "end_of_turn_delay": 0.208,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.124,
+    "llm_node_tps": 782.726,
+    "llm_node_ttfs": 0.144,
+    "tts_node_ttfb": 0.116,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.441
+   }
+  ]
+ }
+}

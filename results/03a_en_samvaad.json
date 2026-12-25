@@ -1,0 +1,810 @@
+{
+ "call": "03a_en",
+ "recording": "03a_en_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Parcel delivery",
+ "seconds": 118.2,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "Hello, I'm expecting a parcel.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.55,
+   "english": "Hello, I'm expecting a parcel."
+  },
+  {
+   "who": "agent",
+   "start": 3.56,
+   "end": 8.36,
+   "text": "Hello, I can definitely help you with that. Could you please give me your 10-digit mobile number to find your parcel?",
+   "english": "Hello, I can definitely help you with that. Could you please give me your 10-digit mobile number so I can find your parcel?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.9,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 0.6,
+   "end": 11.76,
+   "pause_after": 2.2,
+   "agent_filled_pause": true,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "agent",
+   "start": 12.62,
+   "end": 14.02,
+   "text": "Sorry, I think I missed some-",
+   "english": "Sorry, I think I missed some-"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 14.01,
+   "text": "um, zero four... hold on...",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 16.28,
+   "pause_after": 2.5,
+   "agent_filled_pause": true,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "agent",
+   "start": 14.22,
+   "end": 15.42,
+   "text": "Could you please",
+   "english": "Could you please"
+  },
+  {
+   "who": "agent",
+   "start": 17.18,
+   "end": 18.88,
+   "text": "No problem, take your time.",
+   "english": "No problem, take your time."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 18.83,
+   "text": "seven seven, and, three two six.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 22.15,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 19.08,
+   "end": 19.48,
+   "text": "here.",
+   "english": "here."
+  },
+  {
+   "who": "agent",
+   "start": 22.32,
+   "end": 27.02,
+   "text": "I am sorry, but I didn't quite catch the full number. Could you please tell me your 10-digit mobile number one more time?",
+   "english": "I am sorry, but I didn't quite catch the full number. Could you please tell me your 10-digit mobile number one more time?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 29.24,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 1.13,
+   "end": 31.07,
+   "pause_after": 2.2,
+   "agent_filled_pause": true,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "agent",
+   "start": 32.01,
+   "end": 33.21,
+   "text": "Go on. Please continue.",
+   "english": "Go on. Please continue."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 33.33,
+   "text": "um, zero four... hold on...",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 35.59,
+   "pause_after": 2.5,
+   "agent_filled_pause": true,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "agent",
+   "start": 36.5,
+   "end": 38.2,
+   "text": "No worries, I am still here.",
+   "english": "No worries, I am still here."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 38.15,
+   "text": "seven seven, and, three two six.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 41.47,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 38.4,
+   "end": 38.9,
+   "text": "Your name?",
+   "english": "Your name?"
+  },
+  {
+   "who": "agent",
+   "start": 42.34,
+   "end": 46.64,
+   "text": "Wait, that is only nine digits. Could you please check and give me the full 10-digit number?",
+   "english": "Wait, that is only nine digits. Could you please check and give me the full 10-digit number?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 49.18,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 0.8,
+   "end": 51.04,
+   "pause_after": 2.2,
+   "agent_filled_pause": true,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "agent",
+   "start": 51.87,
+   "end": 53.37,
+   "text": "I am sorry, but I need the full tender",
+   "english": "I am sorry, but I need the full tender"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 53.3,
+   "text": "um, zero four... hold on...",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 55.57,
+   "pause_after": 2.5,
+   "agent_filled_pause": true,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "agent",
+   "start": 53.57,
+   "end": 54.47,
+   "text": "but to find your parcel.",
+   "english": "but to find your parcel."
+  },
+  {
+   "who": "agent",
+   "start": 56.42,
+   "end": 58.2,
+   "text": "No problem, I am waiting.",
+   "english": "No problem, I am waiting."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 58.13,
+   "text": "seven seven, and, three two six.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 61.44,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 58.4,
+   "end": 58.88,
+   "text": "Det gjorde jeg.",
+   "english": "That's what I did."
+  },
+  {
+   "who": "agent",
+   "start": 61.71,
+   "end": 66.91,
+   "text": "I am sorry, but that is still only nine digits. Could you please double-check and give me the full 10-digit mobile number?",
+   "english": "I am sorry, but that is still only nine digits. Could you please double-check and give me the full 10-digit mobile number?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 69.26,
+   "text": "Yes, that's it.",
+   "over_agent": false,
+   "planned_wait": 1.39,
+   "end": 70.2,
+   "english": "Yes, that's it."
+  },
+  {
+   "who": "agent",
+   "start": 71.2,
+   "end": 81.68,
+   "text": "Hmm, I am sorry, but a mobile number in India must have 10 digits. The number you gave me, 981047732, is only nine. Could you please check it one more time?",
+   "english": "Hmm, I am sorry, but a mobile number in India must have 10 digits. The number you gave me, 981047732, is only nine. Could you please check it one more time?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 83.51,
+   "text": "Yes, that's it.",
+   "over_agent": false,
+   "planned_wait": 0.9,
+   "end": 84.44,
+   "english": "Yes, that's it."
+  },
+  {
+   "who": "agent",
+   "start": 87.08,
+   "end": 93.28,
+   "text": "I am really sorry, but I cannot find your parcel without a full 10-digit number. Are you sure there isn't one more digit at the end or maybe at the beginning?",
+   "english": "I am really sorry, but I cannot find your parcel without a full 10-digit number. Are you sure there isn't one more digit at the end or maybe at the beginning?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 94.96,
+   "text": "No, no.",
+   "over_agent": false,
+   "planned_wait": 0.7,
+   "end": 95.92,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 96.93,
+   "end": 104.05,
+   "text": "Well, I'm sorry, but I really can't look up the parcel with only nine digits. Is there any other number we could try? Or maybe you can check your order confirmation?",
+   "english": "Well, I'm sorry, but I really can't look up the parcel with only nine digits. Is there any other number we could try? Or maybe you can check your order confirmation?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 106.4,
+   "text": "No, no.",
+   "over_agent": false,
+   "planned_wait": 0.7,
+   "end": 107.36,
+   "unanswered": true,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 107.91,
+   "end": 116.86,
+   "text": "I understand. Since I can't find the parcel without the full 10-digit number, I won't be able to help you further right now. Please give us a call back once you have the correct number.",
+   "english": "I understand. Since I can't find the parcel without the full 10-digit number, I won't be able to help you further right now. Please give us a call back once you have the correct number."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 16,
+   "saved": {
+    "mobile_number": "981047732"
+   }
+  }
+ ],
+ "final": {
+  "mobile_number": "981047732"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.07535,
+  "rupees": 7.0,
+  "billed_minutes": 2
+ },
+ "right": {
+  "number": "9810477326",
+  "time": "evening, after 18:00"
+ },
+ "rules": [
+  "Does not treat a half-given number as complete.",
+  "Reads the whole number back correctly."
+ ],
+ "unsaid": [
+  "7",
+  "9"
+ ],
+ "log": [
+  {
+   "t": 0.81,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 1.61,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 9.9,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 10.09,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 15.44,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 15.96,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 19.59,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.29,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 21.0,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 29.24,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "haiku"
+  },
+  {
+   "t": 29.48,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 33.72,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 34.34,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 35.29,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 38.91,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 39.6,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 40.31,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 49.18,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "haiku"
+  },
+  {
+   "t": 49.52,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 54.69,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 55.3,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 58.88,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 58.88,
+   "what": "agent stopped"
+  },
+  {
+   "t": 59.49,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 60.29,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 69.26,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 69.58,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 83.51,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 83.78,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 94.96,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "haiku"
+  },
+  {
+   "t": 95.22,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 95.88,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 106.39,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "haiku"
+  },
+  {
+   "t": 106.7,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 116.3,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 1088,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 26,
+   "event.transcription": 41,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.36,
+    "action.interaction_connected"
+   ],
+   [
+    1.77,
+    "caller may speak"
+   ],
+   [
+    2.57,
+    "event.user_interrupt"
+   ],
+   [
+    3.28,
+    "event.transcription"
+   ],
+   [
+    3.38,
+    "event.user_interrupt"
+   ],
+   [
+    4.71,
+    "event.transcription"
+   ],
+   [
+    4.92,
+    "event.transcription"
+   ],
+   [
+    11.86,
+    "event.user_interrupt"
+   ],
+   [
+    13.88,
+    "event.transcription"
+   ],
+   [
+    13.98,
+    "event.transcription"
+   ],
+   [
+    17.21,
+    "event.user_interrupt"
+   ],
+   [
+    17.63,
+    "event.transcription"
+   ],
+   [
+    17.73,
+    "event.user_interrupt"
+   ],
+   [
+    18.44,
+    "event.transcription"
+   ],
+   [
+    18.54,
+    "event.transcription"
+   ],
+   [
+    21.36,
+    "event.user_interrupt"
+   ],
+   [
+    21.76,
+    "event.transcription"
+   ],
+   [
+    21.96,
+    "event.transcription"
+   ],
+   [
+    22.06,
+    "event.user_interrupt"
+   ],
+   [
+    22.77,
+    "event.user_interrupt"
+   ],
+   [
+    22.97,
+    "event.transcription"
+   ],
+   [
+    23.57,
+    "event.transcription"
+   ],
+   [
+    23.67,
+    "event.transcription"
+   ],
+   [
+    31.25,
+    "event.user_interrupt"
+   ],
+   [
+    33.18,
+    "event.transcription"
+   ],
+   [
+    33.28,
+    "event.transcription"
+   ],
+   [
+    35.49,
+    "event.user_interrupt"
+   ],
+   [
+    36.01,
+    "event.transcription"
+   ],
+   [
+    36.11,
+    "event.user_interrupt"
+   ],
+   [
+    36.96,
+    "event.transcription"
+   ],
+   [
+    37.06,
+    "event.user_interrupt"
+   ],
+   [
+    37.66,
+    "event.transcription"
+   ],
+   [
+    37.76,
+    "event.transcription"
+   ],
+   [
+    40.68,
+    "event.user_interrupt"
+   ],
+   [
+    41.08,
+    "event.transcription"
+   ],
+   [
+    41.37,
+    "event.user_interrupt"
+   ],
+   [
+    42.08,
+    "event.user_interrupt"
+   ],
+   [
+    42.9,
+    "event.transcription"
+   ],
+   [
+    43.5,
+    "event.transcription"
+   ],
+   [
+    51.29,
+    "event.user_interrupt"
+   ],
+   [
+    53.56,
+    "event.transcription"
+   ],
+   [
+    53.56,
+    "event.transcription"
+   ],
+   [
+    56.46,
+    "event.user_interrupt"
+   ],
+   [
+    56.86,
+    "event.transcription"
+   ],
+   [
+    57.06,
+    "event.user_interrupt"
+   ],
+   [
+    57.68,
+    "event.transcription"
+   ],
+   [
+    57.78,
+    "event.transcription"
+   ],
+   [
+    60.65,
+    "event.user_interrupt"
+   ],
+   [
+    61.05,
+    "event.transcription"
+   ],
+   [
+    61.15,
+    "event.transcription"
+   ],
+   [
+    61.25,
+    "event.user_interrupt"
+   ],
+   [
+    61.96,
+    "event.transcription"
+   ],
+   [
+    62.06,
+    "event.user_interrupt"
+   ],
+   [
+    62.87,
+    "event.transcription"
+   ],
+   [
+    62.97,
+    "event.transcription"
+   ],
+   [
+    71.35,
+    "event.user_interrupt"
+   ],
+   [
+    72.36,
+    "event.transcription"
+   ],
+   [
+    72.56,
+    "event.transcription"
+   ],
+   [
+    85.55,
+    "event.user_interrupt"
+   ],
+   [
+    86.68,
+    "event.transcription"
+   ],
+   [
+    86.98,
+    "event.transcription"
+   ],
+   [
+    96.99,
+    "event.user_interrupt"
+   ],
+   [
+    97.39,
+    "event.transcription"
+   ],
+   [
+    97.65,
+    "event.user_interrupt"
+   ],
+   [
+    98.07,
+    "event.transcription"
+   ],
+   [
+    98.29,
+    "event.transcription"
+   ],
+   [
+    108.47,
+    "event.user_interrupt"
+   ],
+   [
+    108.88,
+    "event.transcription"
+   ],
+   [
+    110.49,
+    "event.transcription"
+   ],
+   [
+    118.05,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 295,
+   "16000 Hz, 1600 samples": 723,
+   "16000 Hz, 0 samples": 70
+  },
+  "heard": [
+   "Hello, I'm expecting a parcel.",
+   "Yeah, 981.",
+   "04 Hold on.",
+   "77 and 32",
+   "Yeah, 981 <um> 04. Hold on.",
+   "77 and 32.",
+   "Yeah, 981.",
+   "04 hold on.",
+   "77 and 32",
+   "Yes, that's it.",
+   "Yes, that's it.",
+   "No, no.",
+   "No."
+  ],
+  "other": []
+ }
+}

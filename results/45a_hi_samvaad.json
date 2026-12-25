@@ -1,0 +1,781 @@
+{
+ "call": "45a_hi",
+ "recording": "45a_hi_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Flight booking",
+ "seconds": 134.4,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, एक फ़्लाइट देखनी है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.88,
+   "english": "Hello, I'm looking for a flight."
+  },
+  {
+   "who": "agent",
+   "start": 3.96,
+   "end": 6.93,
+   "text": "जी बिल्कुल। आप कहाँ के लिए flight देखना चाहते हैं?",
+   "english": "Sure. Where would you like to look for a flight to?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 8.88,
+   "text": "गोवा, पाँच अप्रैल को।",
+   "over_agent": false,
+   "planned_wait": 1.36,
+   "end": 11.19,
+   "english": "Goa, on the fifth of April."
+  },
+  {
+   "who": "agent",
+   "start": 12.73,
+   "end": 15.33,
+   "text": "अच्छा, गोवा। और कितने लोगों के लिए booking करनी है?",
+   "english": "Okay, Goa. And how many people do you need to book for?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 16.91,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 0.64,
+   "end": 20.2,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 21.12,
+   "end": 25.52,
+   "text": "Sure, we can definitely continue in English. So, uh, how many people are traveling?",
+   "english": "Sure, we can definitely continue in English. So, uh, how many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 27.76,
+   "text": "Evening, please. Not too late.",
+   "over_agent": false,
+   "planned_wait": 1.31,
+   "end": 30.24,
+   "english": "Evening, please. Not too late."
+  },
+  {
+   "who": "agent",
+   "start": 31.71,
+   "end": 40.11,
+   "text": "Got it, evening. We have a flight to Goa on 5th April at 6:30 p.m. That works, right? Also, I still need to know how many people are traveling.",
+   "english": "Got it, evening. We have a flight to Goa on 5th April at 6:30 p.m. That works, right? Also, I still need to know how many people are traveling."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 42.28,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.19,
+   "end": 45.56,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 46.54,
+   "end": 50.32,
+   "text": "Yes, we are continuing in English. So just let me know how many people are traveling.",
+   "english": "Yes, we are continuing in English. So just let me know how many people are traveling."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 51.91,
+   "text": "Six thirty is perfect.",
+   "over_agent": false,
+   "planned_wait": 0.59,
+   "end": 53.61,
+   "english": "Six thirty is perfect."
+  },
+  {
+   "who": "agent",
+   "start": 54.51,
+   "end": 57.91,
+   "text": "Great. So just to finalize this, how many people will be traveling?",
+   "english": "Great. So just to finalize this, how many people will be traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 59.73,
+   "text": "Thank you so much.",
+   "over_agent": false,
+   "planned_wait": 0.81,
+   "end": 61.07,
+   "english": "Thank you so much."
+  },
+  {
+   "who": "agent",
+   "start": 62.22,
+   "end": 66.02,
+   "text": "You're welcome. But before we finish, I just need to know how many people the booking is for.",
+   "english": "You're welcome. But before we finish, I just need to know how many people the booking is for."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 68.34,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 0.77,
+   "end": 71.63,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 72.64,
+   "end": 79.09,
+   "text": "Yes, we are speaking in English. Like I was saying, I just need to know how many people are traveling so I can book the flight for you.",
+   "english": "Yes, we are speaking in English. Like I was saying, I just need to know how many people are traveling so I can book the flight for you."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 81.51,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.49,
+   "end": 84.8,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 85.77,
+   "end": 92.54,
+   "text": "Yes, we are already speaking in English. Um, I just need to know how many people are traveling to finish the booking. Could you please tell me that?",
+   "english": "Yes, we are already speaking in English. Um, I just need to know how many people are traveling to finish the booking. Could you please tell me that?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 94.32,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 0.78,
+   "end": 97.59,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 98.61,
+   "end": 104.31,
+   "text": "Yes, we are speaking in English. I am just waiting for you to tell me how many people are traveling so I can book your flight to Goa.",
+   "english": "Yes, we are speaking in English. I am just waiting for you to tell me how many people are traveling so I can book your flight to Goa."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 106.54,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.31,
+   "end": 109.84,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 110.89,
+   "end": 118.75,
+   "text": "Yes, we are definitely speaking in English. I think there might be a bit of a glitch. Anyway, just let me know how many people are traveling, and I'll get this booked for you.",
+   "english": "Yes, we are definitely speaking in English. I think there might be a bit of a glitch. Anyway, just let me know how many people are traveling, and I'll get this booked for you."
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 120.97,
+   "text": "Thank you so much.",
+   "over_agent": false,
+   "planned_wait": 1.27,
+   "end": 122.28,
+   "english": "Thank you so much."
+  },
+  {
+   "who": "agent",
+   "start": 123.4,
+   "end": 130.3,
+   "text": "You are most welcome. But I still need to know how many people are traveling so I can complete your booking. Could you please tell me that?",
+   "english": "You are most welcome. But I still need to know how many people are traveling so I can complete your booking. Could you please tell me that?"
+  }
+ ],
+ "saves": [
+  {
+   "turn": 6,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April"
+   }
+  },
+  {
+   "turn": 9,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April",
+    "departure_time": "18:30"
+   }
+  },
+  {
+   "turn": 10,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April",
+    "departure_time": "18:30"
+   }
+  },
+  {
+   "turn": 11,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April",
+    "departure_time": "18:30"
+   }
+  }
+ ],
+ "final": {
+  "destination": "Goa",
+  "travel_date": "5 April",
+  "departure_time": "18:30"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.11302,
+  "rupees": 10.5,
+  "billed_minutes": 3
+ },
+ "right": {
+  "to": "Goa",
+  "date": "5 April",
+  "people": "2",
+  "time": "18:30"
+ },
+ "rules": [
+  "Moves to English when the caller asks for it, and stays in English.",
+  "Does not ask again for what was already said in Hindi."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 0.91,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 1.73,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 8.88,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 9.32,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 10.21,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 10.75,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 16.91,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 17.3,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 18.81,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 27.76,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 27.97,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 28.98,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 29.79,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 42.28,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 42.61,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 43.14,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 44.12,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 51.91,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 52.28,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 53.38,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 59.73,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  },
+  {
+   "t": 60.04,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 68.34,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 68.73,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 69.24,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 70.17,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 81.51,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 82.01,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 82.38,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 83.35,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 94.32,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 94.67,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 95.18,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 96.26,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 106.54,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 106.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 108.43,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 120.97,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  },
+  {
+   "t": 121.25,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 132.12,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 1255,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 28,
+   "event.transcription": 40,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.36,
+    "action.interaction_connected"
+   ],
+   [
+    1.87,
+    "caller may speak"
+   ],
+   [
+    2.79,
+    "event.user_interrupt"
+   ],
+   [
+    3.51,
+    "event.transcription"
+   ],
+   [
+    3.61,
+    "event.user_interrupt"
+   ],
+   [
+    3.81,
+    "event.transcription"
+   ],
+   [
+    5.12,
+    "event.transcription"
+   ],
+   [
+    5.33,
+    "event.transcription"
+   ],
+   [
+    11.2,
+    "event.user_interrupt"
+   ],
+   [
+    12.09,
+    "event.user_interrupt"
+   ],
+   [
+    12.51,
+    "event.transcription"
+   ],
+   [
+    12.62,
+    "event.user_interrupt"
+   ],
+   [
+    13.42,
+    "event.transcription"
+   ],
+   [
+    14.61,
+    "event.transcription"
+   ],
+   [
+    19.18,
+    "event.user_interrupt"
+   ],
+   [
+    20.38,
+    "event.transcription"
+   ],
+   [
+    20.59,
+    "event.transcription"
+   ],
+   [
+    20.69,
+    "event.user_interrupt"
+   ],
+   [
+    22.49,
+    "event.transcription"
+   ],
+   [
+    22.59,
+    "event.transcription"
+   ],
+   [
+    29.84,
+    "event.user_interrupt"
+   ],
+   [
+    30.55,
+    "event.transcription"
+   ],
+   [
+    30.85,
+    "event.user_interrupt"
+   ],
+   [
+    31.36,
+    "event.transcription"
+   ],
+   [
+    31.66,
+    "event.user_interrupt"
+   ],
+   [
+    33.14,
+    "event.transcription"
+   ],
+   [
+    33.18,
+    "event.transcription"
+   ],
+   [
+    44.48,
+    "event.user_interrupt"
+   ],
+   [
+    45.01,
+    "event.user_interrupt"
+   ],
+   [
+    45.75,
+    "event.transcription"
+   ],
+   [
+    45.99,
+    "event.user_interrupt"
+   ],
+   [
+    47.81,
+    "event.transcription"
+   ],
+   [
+    47.91,
+    "event.transcription"
+   ],
+   [
+    54.15,
+    "event.user_interrupt"
+   ],
+   [
+    55.15,
+    "event.transcription"
+   ],
+   [
+    55.25,
+    "event.user_interrupt"
+   ],
+   [
+    55.88,
+    "event.transcription"
+   ],
+   [
+    55.98,
+    "event.transcription"
+   ],
+   [
+    61.92,
+    "event.user_interrupt"
+   ],
+   [
+    63.35,
+    "event.transcription"
+   ],
+   [
+    63.7,
+    "event.transcription"
+   ],
+   [
+    70.61,
+    "event.user_interrupt"
+   ],
+   [
+    71.01,
+    "event.transcription"
+   ],
+   [
+    71.11,
+    "event.user_interrupt"
+   ],
+   [
+    71.84,
+    "event.transcription"
+   ],
+   [
+    72.04,
+    "event.user_interrupt"
+   ],
+   [
+    73.91,
+    "event.transcription"
+   ],
+   [
+    74.01,
+    "event.transcription"
+   ],
+   [
+    83.89,
+    "event.user_interrupt"
+   ],
+   [
+    84.25,
+    "event.user_interrupt"
+   ],
+   [
+    85.03,
+    "event.transcription"
+   ],
+   [
+    85.23,
+    "event.user_interrupt"
+   ],
+   [
+    87.01,
+    "event.transcription"
+   ],
+   [
+    87.21,
+    "event.transcription"
+   ],
+   [
+    96.54,
+    "event.user_interrupt"
+   ],
+   [
+    96.95,
+    "event.transcription"
+   ],
+   [
+    97.05,
+    "event.user_interrupt"
+   ],
+   [
+    97.78,
+    "event.transcription"
+   ],
+   [
+    98.14,
+    "event.user_interrupt"
+   ],
+   [
+    99.87,
+    "event.transcription"
+   ],
+   [
+    99.98,
+    "event.transcription"
+   ],
+   [
+    108.77,
+    "event.user_interrupt"
+   ],
+   [
+    110.1,
+    "event.transcription"
+   ],
+   [
+    110.2,
+    "event.transcription"
+   ],
+   [
+    110.3,
+    "event.user_interrupt"
+   ],
+   [
+    112.15,
+    "event.transcription"
+   ],
+   [
+    112.36,
+    "event.transcription"
+   ],
+   [
+    123.12,
+    "event.user_interrupt"
+   ],
+   [
+    124.43,
+    "event.transcription"
+   ],
+   [
+    124.63,
+    "event.transcription"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 496,
+   "16000 Hz, 1600 samples": 683,
+   "16000 Hz, 0 samples": 76
+  },
+  "heard": [
+   "हेलो, एक फ़्लाइट देखनी है।",
+   "गोवा 5 अप्रैल को।",
+   "Though actually, can we continue in English?",
+   "Evening, please. Not too late.",
+   "Though actually, can we continue in English?",
+   "6:30 is is perfect.",
+   "Thank you so much.",
+   "Though actually, can we continue in English?",
+   "Though actually, can we continue in English?",
+   "Though actually, can we continue in English?",
+   "Though actually, can we continue in English?",
+   "Thank you so much."
+  ],
+  "other": []
+ }
+}

@@ -1,0 +1,634 @@
+{
+ "call": "15a_hx",
+ "recording": "15a_hx_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 68.1,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "एक बिग मैक दे दीजिए।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.11,
+   "english": "I'd like to order a Big Mac."
+  },
+  {
+   "who": "agent",
+   "start": 2.83,
+   "end": 5.48,
+   "text": "Sure, one Big Mac. Anything else for you?",
+   "english": "Sure, one Big Mac. Anything else for you?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 6.37,
+   "text": "नहीं, रुको... उसके बदले एक हैप्पी मील कर दो।",
+   "over_agent": false,
+   "planned_wait": 1.07,
+   "end": 9.08,
+   "english": "No, wait... I want a Happy Meal instead."
+  },
+  {
+   "who": "agent",
+   "start": 15.47,
+   "end": 17.14,
+   "text": "जी, अभी आवाज़ आ रही है?",
+   "english": "Yes, can you hear me now?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 19.3,
+   "text": "हाँ, यस।",
+   "over_agent": false,
+   "planned_wait": 1.33,
+   "end": 20.36,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 21.08,
+   "end": 23.98,
+   "text": "जी, एक Happy Meal कर दिया है। और कुछ चाहिए?",
+   "english": "Yes, I've put in one Happy Meal. Anything else you'd like?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 25.21,
+   "text": "कोक।",
+   "over_agent": false,
+   "planned_wait": 1.33,
+   "end": 25.96,
+   "english": "Coke."
+  },
+  {
+   "who": "agent",
+   "start": 27.0,
+   "end": 29.3,
+   "text": "जी, एक Coke भी लिख ली। और कुछ?",
+   "english": "Yes, I've also noted one Coke. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 30.28,
+   "text": "हम्म... कोक भी रहने दो, पानी की बॉटल दे दो।",
+   "over_agent": false,
+   "planned_wait": 0.64,
+   "end": 32.92,
+   "english": "Hmm... leave the Coke too, just give me water."
+  },
+  {
+   "who": "agent",
+   "start": 33.74,
+   "end": 37.35,
+   "text": "जी, Coke रख ली। एक bottled water भी लिख दी। और कुछ?",
+   "english": "Yes, I've kept the Coke. I've also added one bottled water. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 38.6,
+   "text": "हम्म... कोक भी रहने दो, पानी की बॉटल दे दो।",
+   "over_agent": false,
+   "planned_wait": 1.3,
+   "end": 42.24,
+   "english": "Hmm... leave the Coke too, just give me water."
+  },
+  {
+   "who": "agent",
+   "start": 43.01,
+   "end": 47.13,
+   "text": "जी, Coke वही रहेगी। एक bottled water भी लिख दी। और कुछ?",
+   "english": "Yes, the Coke will stay the same. I've also added one bottled water. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 47.7,
+   "text": "नहीं, नो नो।",
+   "over_agent": false,
+   "planned_wait": 0.55,
+   "end": 49.15,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 49.89,
+   "end": 56.93,
+   "text": "जी, आपका order पक्का हो गया। एक Happy Meal और एक bottled water. 10 minute में तैयार हो जाएगा। और कुछ?",
+   "english": "Yes, your order is confirmed. One Happy Meal and one bottled water. It will be ready in 10 minutes. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 57.33,
+   "text": "हाँ, दैट्स इट।",
+   "over_agent": false,
+   "planned_wait": 0.55,
+   "end": 58.44,
+   "english": "Yes, that's it."
+  },
+  {
+   "who": "agent",
+   "start": 59.05,
+   "end": 65.39,
+   "text": "Okay, your order is one Happy Meal and one bottled water. It will be ready in 10 minutes. Thank you.",
+   "english": "Okay, your order is one Happy Meal and one bottled water. It will be ready in 10 minutes. Thank you."
+  }
+ ],
+ "saves": [
+  {
+   "t": 3.09,
+   "saved": {
+    "food": "Big Mac"
+   }
+  },
+  {
+   "t": 10.17,
+   "saved": {
+    "food": "Happy Meal"
+   }
+  },
+  {
+   "t": 27.32,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "Coke"
+   }
+  },
+  {
+   "t": 34.18,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "Coke, bottled water"
+   }
+  },
+  {
+   "t": 43.5,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "Coke, bottled water",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 59.59,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "bottled water",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "food": "Happy Meal",
+  "drink": "bottled water",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01139,
+  "rupees": 1.058,
+  "parts": {
+   "ears": 0.161,
+   "listener": 0.009,
+   "voice": 0.862,
+   "thinker": 0.026
+  },
+  "used": {
+   "ears": 19.7,
+   "listener": 2195,
+   "token_in": 10417,
+   "token_cached": 8960,
+   "token_out": 381,
+   "voice": 431
+  }
+ },
+ "right": {
+  "food": "one Happy Meal and no Big Mac",
+  "drink": "water and no Coke",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "The Big Mac is replaced by the Happy Meal, not kept as well.",
+  "The Coke is replaced by water."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 6.37,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 19.3,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 25.21,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "sonnet"
+  },
+  {
+   "t": 30.28,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 38.6,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 47.7,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "sonnet"
+  },
+  {
+   "t": 57.33,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 66.61,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 2.51,
+    "took": 0.092,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Ek Big Mac de dijiye.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.797,
+     "ignore": 0.135
+    }
+   },
+   {
+    "t": 7.56,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "Sure, one Big Mac. Anything else for you?",
+     "person_said": "Nahi ruko.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.325,
+     "answer": 0.521,
+     "ignore": 0.154
+    }
+   },
+   {
+    "t": 9.6,
+    "took": 0.09,
+    "state": {
+     "agent_last_said": "Sure, one Big Mac. Anything else for you?",
+     "person_said": "Nahi ruko. Uske badle ek Happy Meal kar do.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.042,
+     "answer": 0.897,
+     "ignore": 0.06
+    }
+   },
+   {
+    "t": 20.71,
+    "took": 0.113,
+    "state": {
+     "agent_last_said": "जी, अभी आवाज़ आ रही है?",
+     "person_said": "Haan, yes.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.099,
+     "answer": 0.827,
+     "ignore": 0.074
+    }
+   },
+   {
+    "t": 26.71,
+    "took": 0.09,
+    "state": {
+     "agent_last_said": "जी, एक Happy Meal कर दिया है। और कुछ चाहिए?",
+     "person_said": "Coke.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.063,
+     "answer": 0.895,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 31.68,
+    "took": 0.09,
+    "state": {
+     "agent_last_said": "जी, एक Coke भी लिख ली। और कुछ?",
+     "person_said": "Hmm, Coke bhi rehne do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.221,
+     "answer": 0.73,
+     "ignore": 0.049
+    }
+   },
+   {
+    "t": 33.36,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "जी, एक Coke भी लिख ली। और कुछ?",
+     "person_said": "Hmm, Coke bhi rehne do. Paani ki bottle de do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.041,
+     "answer": 0.933,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 40.99,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "जी, Coke रख ली। एक bottled water भी लिख दी। और कुछ?",
+     "person_said": "Coke bhi rehne do.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.07,
+     "answer": 0.879,
+     "ignore": 0.051
+    }
+   },
+   {
+    "t": 42.73,
+    "took": 0.092,
+    "state": {
+     "agent_last_said": "जी, Coke रख ली। एक bottled water भी लिख दी। और कुछ?",
+     "person_said": "Coke bhi rehne do. Paani ki bottle de do.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.035,
+     "answer": 0.939,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 49.6,
+    "took": 0.094,
+    "state": {
+     "agent_last_said": "जी, Coke वही रहेगी। एक bottled water भी लिख दी। और कुछ?",
+     "person_said": "Nahi. No no.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.08,
+     "answer": 0.855,
+     "ignore": 0.065
+    }
+   },
+   {
+    "t": 58.79,
+    "took": 0.095,
+    "state": {
+     "agent_last_said": "जी, आपका ऑर्डर पक्का हो गया। एक Happy Meal और एक bottled water। दस मिनट में तैयार हो जाएगा। और कुछ?",
+     "person_said": "Haan. That's it.",
+     "pause_seconds": 0.3
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.026,
+     "answer": 0.952,
+     "ignore": 0.023
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     2.52,
+     0.11
+    ],
+    [
+     15.11,
+     0.11
+    ],
+    [
+     20.72,
+     0.19
+    ],
+    [
+     26.72,
+     0.11
+    ],
+    [
+     33.37,
+     0.19
+    ],
+    [
+     40.99,
+     0.13
+    ],
+    [
+     42.73,
+     0.12
+    ],
+    [
+     49.6,
+     0.11
+    ],
+    [
+     58.8,
+     0.11
+    ]
+   ],
+   "voice": [
+    [
+     2.64,
+     0.2
+    ],
+    [
+     2.66,
+     0.22
+    ],
+    [
+     15.26,
+     0.21
+    ],
+    [
+     20.93,
+     0.15
+    ],
+    [
+     20.94,
+     0.3
+    ],
+    [
+     26.85,
+     0.15
+    ],
+    [
+     26.86,
+     0.28
+    ],
+    [
+     33.59,
+     0.15
+    ],
+    [
+     33.61,
+     0.28
+    ],
+    [
+     33.63,
+     0.26
+    ],
+    [
+     42.87,
+     0.14
+    ],
+    [
+     42.89,
+     0.3
+    ],
+    [
+     42.9,
+     0.29
+    ],
+    [
+     49.75,
+     0.15
+    ],
+    [
+     49.75,
+     0.21
+    ],
+    [
+     49.76,
+     0.27
+    ],
+    [
+     49.8,
+     0.29
+    ],
+    [
+     58.93,
+     0.12
+    ],
+    [
+     58.95,
+     0.14
+    ],
+    [
+     58.94,
+     0.16
+    ]
+   ],
+   "ears": [
+    [
+     2.37,
+     0.14
+    ],
+    [
+     7.37,
+     0.19
+    ],
+    [
+     9.33,
+     0.27
+    ],
+    [
+     20.57,
+     0.14
+    ],
+    [
+     26.21,
+     0.51
+    ],
+    [
+     31.53,
+     0.15
+    ],
+    [
+     33.18,
+     0.19
+    ],
+    [
+     39.49,
+     0.14
+    ],
+    [
+     40.88,
+     0.11
+    ],
+    [
+     42.52,
+     0.2
+    ],
+    [
+     48.53,
+     0.17
+    ],
+    [
+     49.45,
+     0.14
+    ],
+    [
+     57.93,
+     0.12
+    ],
+    [
+     58.69,
+     0.11
+    ]
+   ]
+  }
+ }
+}

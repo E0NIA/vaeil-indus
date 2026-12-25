@@ -1,0 +1,376 @@
+{
+ "call": "15a_hx",
+ "recording": "15a_hx_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Food order",
+ "seconds": 47.4,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.6,
+   "text": "एक बिग मैक दे दीजिए।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.15,
+   "english": "I'd like to order a Big Mac."
+  },
+  {
+   "who": "agent",
+   "start": 3.83,
+   "end": 6.43,
+   "text": "ठीक है, एक Big Mac. क्या आप इसके साथ कुछ पीना चाहेंगे?",
+   "english": "Okay, one Big Mac. Would you like anything to drink with it?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 8.43,
+   "text": "नहीं, रुको... उसके बदले एक हैप्पी मील कर दो।",
+   "over_agent": false,
+   "planned_wait": 1.07,
+   "end": 11.16,
+   "english": "No, wait... I want a Happy Meal instead."
+  },
+  {
+   "who": "agent",
+   "start": 12.84,
+   "end": 17.44,
+   "text": "ठीक है, मैंने Big Mac हटाकर Happy Meal कर दिया है। क्या आप इसके साथ कोई drink लेना चाहेंगे?",
+   "english": "Okay, I've changed the Big Mac to a Happy Meal. Would you like to get a drink with it?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 19.71,
+   "text": "कोक।",
+   "over_agent": false,
+   "planned_wait": 1.33,
+   "end": 20.44,
+   "english": "Coke."
+  },
+  {
+   "who": "agent",
+   "start": 21.92,
+   "end": 24.72,
+   "text": "ठीक है, एक Coke. क्या आप इसके अलावा कुछ और लेना चाहेंगे?",
+   "english": "Okay, one Coke. Would you like anything else besides that?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 26.33,
+   "text": "हम्म... कोक भी रहने दो, पानी की बॉटल दे दो।",
+   "over_agent": false,
+   "planned_wait": 0.64,
+   "end": 29.96,
+   "english": "Hmm... leave the Coke too, just give me water."
+  },
+  {
+   "who": "agent",
+   "start": 27.91,
+   "end": 28.51,
+   "text": "जी।",
+   "english": "Yes."
+  },
+  {
+   "who": "agent",
+   "start": 31.55,
+   "end": 35.31,
+   "text": "ठीक है, Coke की जगह bottled water कर दिया है। क्या अब order confirm करूँ?",
+   "english": "Okay, I've replaced the Coke with bottled water. Should I confirm the order now?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 37.56,
+   "text": "हाँ, दैट्स इट।",
+   "over_agent": false,
+   "planned_wait": 1.3,
+   "end": 38.64,
+   "unanswered": true,
+   "english": "Yes, that's it."
+  },
+  {
+   "who": "agent",
+   "start": 40.28,
+   "end": 45.08,
+   "text": "तो आपका order है एक Happy Meal और एक bottled water. आपका order 10 minute में तैयार हो जाएगा।",
+   "english": "So your order is one Happy Meal and one bottled water. Your order will be ready in 10 minutes."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 2,
+   "saved": {
+    "food": "Big Mac"
+   }
+  },
+  {
+   "turn": 4,
+   "saved": {
+    "food": "Happy Meal"
+   }
+  },
+  {
+   "turn": 5,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "Coke"
+   }
+  },
+  {
+   "turn": 7,
+   "saved": {
+    "food": "Happy Meal"
+   }
+  },
+  {
+   "turn": 8,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "bottled water"
+   }
+  },
+  {
+   "turn": 10,
+   "saved": {
+    "food": "Happy Meal",
+    "drink": "bottled water",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "food": "Happy Meal",
+  "drink": "bottled water",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.03767,
+  "rupees": 3.5,
+  "billed_minutes": 1
+ },
+ "right": {
+  "food": "one Happy Meal and no Big Mac",
+  "drink": "water and no Coke",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "The Big Mac is replaced by the Happy Meal, not kept as well.",
+  "The Coke is replaced by water."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 0.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 8.43,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 8.66,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 10.41,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 19.71,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 20.0,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 26.33,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 26.65,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 28.51,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 29.04,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 37.56,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  },
+  {
+   "t": 37.84,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 38.62,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 45.55,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 428,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 9,
+   "event.transcription": 16,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.39,
+    "action.interaction_connected"
+   ],
+   [
+    2.09,
+    "caller may speak"
+   ],
+   [
+    3.0,
+    "event.user_interrupt"
+   ],
+   [
+    4.68,
+    "event.transcription"
+   ],
+   [
+    5.31,
+    "event.transcription"
+   ],
+   [
+    10.75,
+    "event.user_interrupt"
+   ],
+   [
+    11.69,
+    "event.transcription"
+   ],
+   [
+    11.79,
+    "event.transcription"
+   ],
+   [
+    12.5,
+    "event.user_interrupt"
+   ],
+   [
+    13.62,
+    "event.transcription"
+   ],
+   [
+    14.43,
+    "event.transcription"
+   ],
+   [
+    22.09,
+    "event.user_interrupt"
+   ],
+   [
+    22.9,
+    "event.transcription"
+   ],
+   [
+    23.51,
+    "event.transcription"
+   ],
+   [
+    28.74,
+    "event.user_interrupt"
+   ],
+   [
+    29.34,
+    "event.transcription"
+   ],
+   [
+    29.44,
+    "event.transcription"
+   ],
+   [
+    30.6,
+    "event.user_interrupt"
+   ],
+   [
+    30.93,
+    "event.transcription"
+   ],
+   [
+    31.13,
+    "event.user_interrupt"
+   ],
+   [
+    32.48,
+    "event.transcription"
+   ],
+   [
+    33.01,
+    "event.transcription"
+   ],
+   [
+    39.93,
+    "event.user_interrupt"
+   ],
+   [
+    40.33,
+    "event.transcription"
+   ],
+   [
+    40.72,
+    "event.user_interrupt"
+   ],
+   [
+    41.13,
+    "event.transcription"
+   ],
+   [
+    41.77,
+    "event.transcription"
+   ],
+   [
+    47.61,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 164,
+   "16000 Hz, 1600 samples": 241,
+   "16000 Hz, 0 samples": 23
+  },
+  "heard": [
+   "एक बिग मैक दे दीजिए।",
+   "नहीं, रुको, उसके बदले एक हैप्पी मील कर दो।",
+   "कोक।",
+   "कोक भी रहने दो, पानी की बोतल दे दो।",
+   "हाँ, that's it."
+  ],
+  "other": []
+ }
+}

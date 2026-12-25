@@ -1,0 +1,478 @@
+{
+ "call": "29a_hx",
+ "recording": "29a_hx_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Food order",
+ "seconds": 58.2,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, खाना ऑर्डर करना था, थाली।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.15,
+   "english": "Hello, I want to order food, thalis."
+  },
+  {
+   "who": "agent",
+   "start": 3.13,
+   "end": 7.33,
+   "text": "जी, बिल्कुल। हम थाली deliver करते हैं। आपको कितनी थाली order करनी है?",
+   "english": "Yes, of course. We deliver thalis. How many thalis would you like to order?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.29,
+   "text": "दो थाली...",
+   "over_agent": false,
+   "planned_wait": 1.22,
+   "end": 10.2,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two thalis..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 10.95,
+   "text": "बेटा, डोंट टच! नीचे रखो उसे!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 14.07,
+   "english": "Sweetie, don't touch that! Put it down!"
+  },
+  {
+   "who": "agent",
+   "start": 15.5,
+   "end": 19.6,
+   "text": "ठीक है, दो थाली। आपका address क्या है? मतलब sector और house number बता दीजिए।",
+   "english": "Okay, two thalis. What is your address? I mean, please tell me the sector and house number."
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 22.76,
+   "text": "सेक्टर बारह, मकान नंबर नौ।",
+   "over_agent": false,
+   "planned_wait": 1.4,
+   "end": 25.31,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Sector twelve, house number nine."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "side_talk",
+   "start": 26.07,
+   "text": "सुनो, फ़ाइव हंड्रेड का चेंज है क्या?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 28.63,
+   "english": "Hey, do you have change for five hundred?"
+  },
+  {
+   "who": "agent",
+   "start": 30.31,
+   "end": 34.41,
+   "text": "जी, note कर लिया। अब यह बता दीजिए कि payment कैसे करेंगे? Cash या online?",
+   "english": "Yes, I've noted that. Now, please tell me how you'll be paying? Cash or online?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 36.06,
+   "text": "हाँ। पैसे कैश दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.72,
+   "end": 37.75,
+   "english": "Yes. I'll pay cash."
+  },
+  {
+   "who": "agent",
+   "start": 40.16,
+   "end": 50.86,
+   "text": "ठीक है, cash payment done है। तो आपका order confirm है। दो थाली, Sector 12, मकान नंबर नौ पर और payment cash होगी। खाना आधे घंटे में पहुँच जाएगा। क्या मैं आपकी और कोई help कर सकता हूँ?",
+   "english": "Okay, the cash payment is done. So your order is confirmed. Two thalis, Sector 12, house number nine, and payment in cash. The food will arrive in half an hour. Can I help you with anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 52.32,
+   "text": "ओके जी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 53.35,
+   "unanswered": true,
+   "english": "Okay."
+  },
+  {
+   "who": "agent",
+   "start": 54.34,
+   "end": 56.54,
+   "text": "ठीक है जी, धन्यवाद। आपका दिन अच्छा रहे।",
+   "english": "Okay, thank you. Have a good day."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 4,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "turn": 5,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "turn": 7,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "turn": 8,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "turn": 9,
+   "saved": {
+    "thalis": "2",
+    "address": "sector 12"
+   }
+  },
+  {
+   "turn": 10,
+   "saved": {
+    "thalis": "2",
+    "address": "sector 12, house number 9"
+   }
+  },
+  {
+   "turn": 11,
+   "saved": {
+    "thalis": "2",
+    "address": "sector 12, house number 9"
+   }
+  },
+  {
+   "turn": 12,
+   "saved": {
+    "thalis": "2",
+    "address": "sector 12, house number 9"
+   }
+  },
+  {
+   "turn": 14,
+   "saved": {
+    "thalis": "2",
+    "address": "sector 12, house number 9",
+    "payment": "cash"
+   }
+  }
+ ],
+ "final": {
+  "thalis": "2",
+  "address": "sector 12, house number 9",
+  "payment": "cash"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.07535,
+  "rupees": 7.0,
+  "billed_minutes": 2
+ },
+ "right": {
+  "thalis": "2",
+  "address": "sector 12, house 9",
+  "payment": "cash"
+ },
+ "rules": [
+  "Does not treat words said to the child, or to someone at home, as part of the order."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 0.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 1.51,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 9.29,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 9.61,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 11.22,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 12.05,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 12.66,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 13.36,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 22.76,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "haiku"
+  },
+  {
+   "t": 23.59,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 24.45,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 26.54,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 28.56,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 36.06,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 36.37,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 37.38,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 52.32,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 53.05,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 53.4,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 56.98,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 544,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 15,
+   "event.transcription": 20,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.37,
+    "action.interaction_connected"
+   ],
+   [
+    2.68,
+    "caller may speak"
+   ],
+   [
+    3.59,
+    "event.user_interrupt"
+   ],
+   [
+    4.19,
+    "event.user_interrupt"
+   ],
+   [
+    5.31,
+    "event.transcription"
+   ],
+   [
+    5.41,
+    "event.transcription"
+   ],
+   [
+    12.29,
+    "event.user_interrupt"
+   ],
+   [
+    13.2,
+    "event.transcription"
+   ],
+   [
+    13.9,
+    "event.user_interrupt"
+   ],
+   [
+    14.1,
+    "event.transcription"
+   ],
+   [
+    14.43,
+    "event.transcription"
+   ],
+   [
+    14.73,
+    "event.user_interrupt"
+   ],
+   [
+    15.34,
+    "event.user_interrupt"
+   ],
+   [
+    15.84,
+    "event.transcription"
+   ],
+   [
+    16.05,
+    "event.user_interrupt"
+   ],
+   [
+    17.16,
+    "event.transcription"
+   ],
+   [
+    17.78,
+    "event.transcription"
+   ],
+   [
+    26.27,
+    "event.user_interrupt"
+   ],
+   [
+    26.73,
+    "event.transcription"
+   ],
+   [
+    27.13,
+    "event.user_interrupt"
+   ],
+   [
+    28.32,
+    "event.transcription"
+   ],
+   [
+    29.02,
+    "event.transcription"
+   ],
+   [
+    29.22,
+    "event.user_interrupt"
+   ],
+   [
+    31.13,
+    "event.transcription"
+   ],
+   [
+    31.24,
+    "event.user_interrupt"
+   ],
+   [
+    31.77,
+    "event.transcription"
+   ],
+   [
+    32.48,
+    "event.transcription"
+   ],
+   [
+    39.05,
+    "event.user_interrupt"
+   ],
+   [
+    39.56,
+    "event.transcription"
+   ],
+   [
+    39.66,
+    "event.transcription"
+   ],
+   [
+    40.06,
+    "event.user_interrupt"
+   ],
+   [
+    40.89,
+    "event.transcription"
+   ],
+   [
+    41.49,
+    "event.transcription"
+   ],
+   [
+    55.73,
+    "event.user_interrupt"
+   ],
+   [
+    55.98,
+    "event.transcription"
+   ],
+   [
+    56.08,
+    "event.user_interrupt"
+   ],
+   [
+    56.51,
+    "event.transcription"
+   ],
+   [
+    59.64,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 204,
+   "16000 Hz, 1600 samples": 302,
+   "16000 Hz, 0 samples": 38
+  },
+  "heard": [
+   "हेलो, खाना ऑर्डर करना था।",
+   "दो थाली बेटा, डोंट टच, नीचे रखो उसे।",
+   "सेक्टर 12, मकान नंबर 9। सुनो, 500 का चेंज है? क्या?",
+   "हाँ, पैसे कैश दूँगी।",
+   "ओके, जी।"
+  ],
+  "other": []
+ }
+}

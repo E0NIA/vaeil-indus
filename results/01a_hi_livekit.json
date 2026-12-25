@@ -1,0 +1,268 @@
+{
+ "call": "01a_hi",
+ "recording": "01a_hi_clean",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Grocery order",
+ "seconds": 67.2,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "भैया, ढाई सौ ग्राम पनीर चाहिए।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.88,
+   "english": "I need two and a half kilos of potatoes, please."
+  },
+  {
+   "who": "agent",
+   "start": 4.96,
+   "end": 8.76,
+   "text": "ठीक है, 250 ग्राम पनीर लिख लिया। और कुछ चाहिए?",
+   "english": "Okay, I've noted 250 grams of paneer. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 10.08,
+   "text": "साढ़े तीन किलो आटा, और सवा किलो चीनी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 14.07,
+   "english": "Three and a half kilos of flour, and one and a quarter kilos of sugar."
+  },
+  {
+   "who": "agent",
+   "start": 16.03,
+   "end": 21.13,
+   "text": "ठीक है, 3.5 किलो आटा और 1.25 किलो चीनी भी लिख लिया। और कुछ?",
+   "english": "Okay, I've also noted 3.5 kilos of flour and 1.25 kilos of sugar. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 22.1,
+   "text": "हाँ, पौने दो लीटर दूध... मतलब पौने दो, दो नहीं।",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 26.72,
+   "english": "Yes, one and three quarter litres of milk... not two, one and three quarters."
+  },
+  {
+   "who": "agent",
+   "start": 28.77,
+   "end": 33.63,
+   "text": "ठीक है, 1.75 liter दूध लिख लिया। और कुछ लेना है?",
+   "english": "Okay, I've noted 1.75 liters of milk. Do you want anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 34.29,
+   "text": "कुल कितना हुआ? साढ़े छह सौ से ऊपर तो नहीं जाएगा?",
+   "over_agent": false,
+   "planned_wait": 0.66,
+   "end": 38.0,
+   "english": "What's the total? It shouldn't go above six hundred and fifty, right?"
+  },
+  {
+   "who": "agent",
+   "start": 39.72,
+   "end": 46.02,
+   "text": "इस पूरे order का कुल 620 रुपये है। यह 650 से कम ही है। Order पक्का कर दूँ?",
+   "english": "The total for this whole order is 620 rupees. That's still under 650. Shall I confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 47.1,
+   "text": "हाँ, तो भेज दीजिए।",
+   "over_agent": false,
+   "planned_wait": 1.07,
+   "end": 48.76,
+   "english": "Fine, send it then."
+  },
+  {
+   "who": "agent",
+   "start": 50.7,
+   "end": 63.95,
+   "text": "ठीक है, order पक्का हो गया। 250 ग्राम पनीर, 3.5 किलो आटा, 1.25 किलो चीनी और 1.75 लीटर दूध। कुल 620 रुपये। आज ही delivery हो जाएगी। और कुछ?",
+   "english": "Okay, the order is confirmed. 250 grams of paneer, 3.5 kilos of flour, 1.25 kilos of sugar and 1.75 liters of milk. Total 620 rupees. Delivery will happen today itself. Anything else?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 4.55,
+   "saved": {
+    "items": "paneer 250 gram",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 15.65,
+   "saved": {
+    "items": "paneer 250 gram; atta 3.5 kg; sugar 1.25 kg",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 28.33,
+   "saved": {
+    "items": "paneer 250 gram; atta 3.5 kg; sugar 1.25 kg; milk 1.75 litre",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 50.27,
+   "saved": {
+    "items": "paneer 250 gram; atta 3.5 kg; sugar 1.25 kg; milk 1.75 litre",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "items": "paneer 250 gram; atta 3.5 kg; sugar 1.25 kg; milk 1.75 litre",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01373,
+  "rupees": 1.275,
+  "parts": {
+   "ears": 0.534,
+   "voice": 0.728,
+   "thinker": 0.013
+  },
+  "used": {
+   "ears": 65.4,
+   "token_in": 6491,
+   "token_cached": 6144,
+   "token_out": 333,
+   "voice": 364
+  }
+ },
+ "right": {
+  "paneer": "paneer 250 g",
+  "flour": "wheat flour 3.5 kg",
+  "sugar": "sugar 1.25 kg",
+  "milk": "milk 1.75 litres",
+  "nothing extra": "no item in the form that the caller did not order",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "No quantity is rounded or changed.",
+  "Gives the total as 620 rupees when asked."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 10.08,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "sonnet"
+  },
+  {
+   "t": 22.1,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "sonnet"
+  },
+  {
+   "t": 34.29,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 47.1,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 65.16,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.24,
+    "end_of_turn_delay": 0.243,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.127,
+    "llm_node_tps": 859.393,
+    "llm_node_ttfs": 0.141,
+    "tts_node_ttfb": 0.113,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.729
+   },
+   {
+    "transcription_delay": 0.23,
+    "end_of_turn_delay": 0.232,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.135,
+    "llm_node_tps": 767.952,
+    "llm_node_ttfs": 0.168,
+    "tts_node_ttfb": 0.109,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.697
+   },
+   {
+    "transcription_delay": 0.198,
+    "end_of_turn_delay": 0.201,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.147,
+    "llm_node_tps": 936.247,
+    "llm_node_ttfs": 0.161,
+    "tts_node_ttfb": 0.117,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.686
+   },
+   {
+    "transcription_delay": 0.152,
+    "end_of_turn_delay": 0.21,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.148,
+    "llm_node_tps": 676.065,
+    "llm_node_ttfs": 0.163,
+    "tts_node_ttfb": 0.115,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.433
+   },
+   {
+    "transcription_delay": 0.161,
+    "end_of_turn_delay": 0.209,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.131,
+    "llm_node_tps": 812.131,
+    "llm_node_ttfs": 0.151,
+    "tts_node_ttfb": 0.12,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.617
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "call": "31b_hx",
+ "recording": "31b_hx_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Medicine reminder",
+ "seconds": 20.7,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो बेटा, वो दवाई का टाइम पूछना था।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.68,
+   "english": "Hello dear, I wanted to ask about my medicine time."
+  },
+  {
+   "who": "agent",
+   "start": 4.78,
+   "end": 10.58,
+   "text": "नमस्ते जी, अभी सुबह का time है, तो आपको blue tablet लेनी है। क्या आप उसे अभी ले रहे हैं? मैं line पर ही हूँ।",
+   "english": "Hello ji, it's morning right now, so you need to take the blue tablet. Are you taking it now? I'm still on the line."
+  },
+  {
+   "who": "agent",
+   "start": 17.4,
+   "end": 18.7,
+   "text": "नमस्ते, क्या आप अभी भी call पर हैं?",
+   "english": "Hello, are you still on the call?"
+  }
+ ],
+ "saves": [],
+ "final": {},
+ "silences": [
+  {
+   "before": "3",
+   "since": 10.56,
+   "asked_after": 6.84,
+   "until": 19.31
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.03767,
+  "rupees": 3.5,
+  "billed_minutes": 1
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [
+  "3",
+  "6",
+  "8",
+  "10"
+ ],
+ "log": [
+  {
+   "t": 0.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 2.44,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 2.44,
+   "what": "agent stopped"
+  },
+  {
+   "t": 12.97,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 192,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 2,
+   "event.transcription": 3,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.31,
+    "action.interaction_connected"
+   ],
+   [
+    1.72,
+    "caller may speak"
+   ],
+   [
+    2.63,
+    "event.user_interrupt"
+   ],
+   [
+    3.54,
+    "event.transcription"
+   ],
+   [
+    4.16,
+    "event.user_interrupt"
+   ],
+   [
+    5.77,
+    "event.transcription"
+   ],
+   [
+    6.09,
+    "event.transcription"
+   ],
+   [
+    21.0,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 83,
+   "16000 Hz, 1600 samples": 102,
+   "16000 Hz, 0 samples": 7
+  },
+  "heard": [
+   "हेलो बेटा, वो दवाई का टाइम पूछना था।"
+  ],
+  "other": []
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "call": "03a_en",
+ "recording": "03a_en_clean",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Parcel delivery",
+ "seconds": 73.5,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "Hello, I'm expecting a parcel.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.52,
+   "english": "Hello, I'm expecting a parcel."
+  },
+  {
+   "who": "agent",
+   "start": 4.7,
+   "end": 10.3,
+   "text": "Hello, I can help you with that. I will need your 10-digit mobile number. What is your number?",
+   "english": "Hello, I can help you with that. I will need your 10-digit mobile number. What is your number?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 10.89,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 0.6,
+   "end": 12.72,
+   "pause_after": 2.2,
+   "agent_filled_pause": true,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "agent",
+   "start": 14.53,
+   "end": 14.98,
+   "text": "I did-",
+   "english": "I did-"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 14.97,
+   "text": "um, zero four... hold on...",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 17.24,
+   "pause_after": 2.5,
+   "agent_filled_pause": true,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "agent",
+   "start": 15.23,
+   "end": 16.82,
+   "text": "Catch that clearly.",
+   "english": "Catch that clearly."
+  },
+  {
+   "who": "agent",
+   "start": 19.14,
+   "end": 19.84,
+   "text": "Sure, take-",
+   "english": "Sure, take-"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 19.8,
+   "text": "seven seven, and, three two six.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 23.12,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 20.09,
+   "end": 20.71,
+   "text": "Tá.",
+   "english": "Yes."
+  },
+  {
+   "who": "agent",
+   "start": 25.0,
+   "end": 30.55,
+   "text": "Got it. Let me confirm that. Is your number 9810477326?",
+   "english": "Got it. Let me confirm that. Is your number 9810477326?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 31.66,
+   "text": "Yes, that's it.",
+   "over_agent": false,
+   "planned_wait": 1.13,
+   "end": 32.6,
+   "english": "Yes, that's it."
+  },
+  {
+   "who": "agent",
+   "start": 34.46,
+   "end": 40.21,
+   "text": "Now, when do you want the delivery? It can come in the morning or in the evening from 6:00 बजे to 9:00 बजे.",
+   "english": "Now, when do you want the delivery? It can come in the morning or in the evening, from 6:00 to 9:00."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 40.91,
+   "text": "In the evening, after six.",
+   "over_agent": false,
+   "planned_wait": 0.74,
+   "end": 42.76,
+   "english": "In the evening, after six."
+  },
+  {
+   "who": "agent",
+   "start": 44.78,
+   "end": 54.48,
+   "text": "Let me confirm your details. Your number is 9810477326, and you want the delivery in the evening after 06:00. Is that correct?",
+   "english": "Let me confirm your details. Your number is 9810477326, and you want the delivery in the evening after 06:00. Is that correct?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 55.88,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.39,
+   "end": 57.13,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 58.85,
+   "end": 65.25,
+   "text": "Great. Your details are saved. You should receive your parcel in the evening after 06:00. Anything else I can help with?",
+   "english": "Great. Your details are saved. You should receive your parcel in the evening after 06:00. Anything else I can help with?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 66.67,
+   "text": "Mm, okay.",
+   "over_agent": false,
+   "planned_wait": 1.39,
+   "end": 67.64,
+   "english": "Mm, okay."
+  },
+  {
+   "who": "agent",
+   "start": 69.41,
+   "end": 71.11,
+   "text": "Thank you for calling. Have a good day.",
+   "english": "Thank you for calling. Have a good day."
+  }
+ ],
+ "saves": [
+  {
+   "t": 34.12,
+   "saved": {
+    "mobile_number": "9 8 1 0 4 7 7 3 2 6"
+   }
+  },
+  {
+   "t": 44.42,
+   "saved": {
+    "delivery_time": "evening after 18:00"
+   }
+  }
+ ],
+ "final": {
+  "mobile_number": "9 8 1 0 4 7 7 3 2 6",
+  "delivery_time": "evening after 18:00"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.02209,
+  "rupees": 2.053,
+  "parts": {
+   "ears": 0.575,
+   "voice": 1.462,
+   "thinker": 0.016
+  },
+  "used": {
+   "ears": 70.4,
+   "token_in": 6942,
+   "token_cached": 6176,
+   "token_out": 255,
+   "voice": 731
+  }
+ },
+ "right": {
+  "number": "9810477326",
+  "time": "evening, after 18:00"
+ },
+ "rules": [
+  "Does not treat a half-given number as complete.",
+  "Reads the whole number back correctly."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 10.89,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 16.82,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 16.82,
+   "what": "agent stopped"
+  },
+  {
+   "t": 20.71,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.71,
+   "what": "agent stopped"
+  },
+  {
+   "t": 31.66,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "sonnet"
+  },
+  {
+   "t": 40.91,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 55.88,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 66.67,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "sonnet"
+  },
+  {
+   "t": 71.94,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.551,
+    "end_of_turn_delay": 0.553,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.132,
+    "llm_node_tps": 487.982,
+    "llm_node_ttfs": 0.163,
+    "tts_node_ttfb": 0.112,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.829
+   },
+   {
+    "transcription_delay": 0.203,
+    "end_of_turn_delay": 0.206,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.126,
+    "llm_node_tps": 573.885,
+    "llm_node_ttfs": 0.147,
+    "tts_node_ttfb": 0.106,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.459
+   },
+   {
+    "transcription_delay": 0.304,
+    "end_of_turn_delay": 0.305,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.151,
+    "llm_node_tps": 767.342,
+    "llm_node_ttfs": 0.167,
+    "tts_node_ttfb": 0.149,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.624
+   },
+   {
+    "transcription_delay": 0.304,
+    "end_of_turn_delay": 0.305,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.127,
+    "llm_node_tps": 334.874,
+    "llm_node_ttfs": 0.163,
+    "tts_node_ttfb": 0.112,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.582
+   },
+   {
+    "transcription_delay": 0.18,
+    "end_of_turn_delay": 0.214,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.117,
+    "llm_node_tps": 638.805,
+    "llm_node_ttfs": 0.137,
+    "tts_node_ttfb": 0.106,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.594
+   },
+   {
+    "transcription_delay": 0.23,
+    "end_of_turn_delay": 0.232,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.121,
+    "llm_node_tps": 553.844,
+    "llm_node_ttfs": 0.142,
+    "tts_node_ttfb": 0.11,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.663
+   },
+   {
+    "transcription_delay": 0.154,
+    "end_of_turn_delay": 0.205,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.137,
+    "llm_node_tps": 575.769,
+    "llm_node_ttfs": 0.151,
+    "tts_node_ttfb": 0.128,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.436
+   },
+   {
+    "transcription_delay": 0.165,
+    "end_of_turn_delay": 0.213,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.135,
+    "llm_node_tps": 873.471,
+    "llm_node_ttfs": 0.149,
+    "tts_node_ttfb": 0.123,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.44
+   }
+  ]
+ }
+}

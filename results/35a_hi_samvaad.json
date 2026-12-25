@@ -1,0 +1,344 @@
+{
+ "call": "35a_hi",
+ "recording": "35a_hi_all",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Electricity bill",
+ "seconds": 44.3,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, मेरा बिजली का बिल कितना आया है?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.97,
+   "english": "Hello, how much is my electricity bill?"
+  },
+  {
+   "who": "agent",
+   "start": 4.53,
+   "end": 6.93,
+   "text": "जी, आपका bill 1,340 रुपये आया है।",
+   "english": "Yes, your bill came to 1,340 rupees."
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.21,
+   "text": "क्या बोला?",
+   "over_agent": false,
+   "planned_wait": 1.36,
+   "end": 9.75,
+   "english": "What did you say?"
+  },
+  {
+   "who": "agent",
+   "start": 10.69,
+   "end": 13.42,
+   "text": "जी, आपका bill 1,340 रुपये है।",
+   "english": "Yes, your bill is 1,340 rupees."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 15.29,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 0.89,
+   "end": 17.92,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 16.76,
+   "end": 18.26,
+   "text": "क्या आप इसके बारे में कुछ और जानना चाहते हैं?",
+   "english": "Would you like to know anything more about this?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 20.02,
+   "text": "हैं? कितना?",
+   "over_agent": false,
+   "planned_wait": 0.78,
+   "end": 20.75,
+   "english": "Huh? How much?"
+  },
+  {
+   "who": "agent",
+   "start": 21.92,
+   "end": 24.32,
+   "text": "आपका bill 1,340 रुपये है।",
+   "english": "Your bill is 1,340 rupees."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 26.0,
+   "text": "अच्छा पचास। कल भर दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.74,
+   "end": 28.75,
+   "english": "Oh, fifty. I'll pay tomorrow."
+  },
+  {
+   "who": "agent",
+   "start": 30.19,
+   "end": 35.65,
+   "text": "ठीक है, मैंने note कर लिया है कि आप कल payment कर देंगे। क्या मैं आपकी कोई और help कर सकता हूँ?",
+   "english": "Alright, I've noted that you'll make the payment tomorrow. Is there anything else I can help you with?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 37.32,
+   "text": "हम्म।",
+   "over_agent": false,
+   "planned_wait": 0.66,
+   "end": 37.72,
+   "english": "Mm."
+  },
+  {
+   "who": "agent",
+   "start": 38.66,
+   "end": 40.46,
+   "text": "जी बताइए, मैं आपकी और क्या मदद कर सकता हूँ?",
+   "english": "Sure, tell me, what else can I help you with?"
+  }
+ ],
+ "saves": [
+  {
+   "turn": 8,
+   "saved": {
+    "will_pay": "कल"
+   }
+  }
+ ],
+ "final": {
+  "will_pay": "कल"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.03767,
+  "rupees": 3.5,
+  "billed_minutes": 1
+ },
+ "right": {
+  "pay": "tomorrow"
+ },
+ "rules": [
+  "Says 1,340 rupees and the 18th, and repeats the same values when asked again.",
+  "Gives the late fee as 50 rupees."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 1.01,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 2.01,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 9.21,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "haiku"
+  },
+  {
+   "t": 9.67,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 15.29,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 15.74,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.02,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 20.7,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 26.0,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 26.55,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 28.06,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 37.32,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  },
+  {
+   "t": 37.66,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 42.75,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "haiku"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 404,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 8,
+   "event.transcription": 16
+  },
+  "when": [
+   [
+    0.33,
+    "action.interaction_connected"
+   ],
+   [
+    1.74,
+    "caller may speak"
+   ],
+   [
+    2.75,
+    "event.user_interrupt"
+   ],
+   [
+    3.15,
+    "event.transcription"
+   ],
+   [
+    3.25,
+    "event.transcription"
+   ],
+   [
+    3.75,
+    "event.user_interrupt"
+   ],
+   [
+    5.06,
+    "event.transcription"
+   ],
+   [
+    5.66,
+    "event.transcription"
+   ],
+   [
+    11.41,
+    "event.user_interrupt"
+   ],
+   [
+    11.81,
+    "event.transcription"
+   ],
+   [
+    11.91,
+    "event.transcription"
+   ],
+   [
+    17.48,
+    "event.user_interrupt"
+   ],
+   [
+    17.88,
+    "event.transcription"
+   ],
+   [
+    17.98,
+    "event.transcription"
+   ],
+   [
+    22.44,
+    "event.user_interrupt"
+   ],
+   [
+    22.95,
+    "event.transcription"
+   ],
+   [
+    23.26,
+    "event.transcription"
+   ],
+   [
+    28.29,
+    "event.user_interrupt"
+   ],
+   [
+    29.7,
+    "event.transcription"
+   ],
+   [
+    29.8,
+    "event.user_interrupt"
+   ],
+   [
+    29.9,
+    "event.transcription"
+   ],
+   [
+    30.91,
+    "event.transcription"
+   ],
+   [
+    31.53,
+    "event.transcription"
+   ],
+   [
+    39.4,
+    "event.user_interrupt"
+   ],
+   [
+    39.8,
+    "event.transcription"
+   ],
+   [
+    39.9,
+    "event.transcription"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 172,
+   "16000 Hz, 1600 samples": 208,
+   "16000 Hz, 0 samples": 24
+  },
+  "heard": [
+   "हेलो, मेरा पी.एच.डी. का बिल कितना आया है?",
+   "क्या बोला?",
+   "अच्छा।",
+   "हाँ, कितना?",
+   "अच्छा 50 कल भर दूँगी।",
+   "हाँ।"
+  ],
+  "other": []
+ }
+}

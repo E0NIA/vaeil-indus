@@ -1,0 +1,380 @@
+{
+ "call": "27a_hi",
+ "recording": "27a_hi_pron",
+ "agent": "livekit",
+ "model": "Sarvam's LiveKit recipe: Saaras v4, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Bus ticket",
+ "seconds": 74.3,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, एक टिकट चाहिए थी।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.51,
+   "english": "Hello, I need a ticket."
+  },
+  {
+   "who": "agent",
+   "start": 5.36,
+   "end": 7.86,
+   "text": "नमस्ते, ticket के लिए कहाँ से कहाँ जाना है?",
+   "english": "Hello, where do you need to go for the ticket?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.14,
+   "text": "मुझे जाना है...",
+   "over_agent": false,
+   "planned_wait": 1.28,
+   "end": 11.79,
+   "pause_after": 3.0,
+   "agent_filled_pause": true,
+   "english": "I need to go..."
+  },
+  {
+   "who": "agent",
+   "start": 13.66,
+   "end": 14.86,
+   "text": "ठीक है। आपके",
+   "english": "Okay. Your"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 14.85,
+   "text": "दिल्ली से... जयपुर।",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 18.36,
+   "english": "from Delhi... to Jaipur."
+  },
+  {
+   "who": "agent",
+   "start": 15.11,
+   "end": 15.91,
+   "text": "से जा रहे हैं।",
+   "english": "we are going from."
+  },
+  {
+   "who": "agent",
+   "start": 20.27,
+   "end": 23.27,
+   "text": "ठीक है। दिल्ली से जयपुर किस दिन जाना है?",
+   "english": "Okay. Which day do you want to travel from Delhi to Jaipur?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 24.7,
+   "text": "उम्म, अभी देखता हूँ...",
+   "over_agent": false,
+   "planned_wait": 1.44,
+   "end": 27.68,
+   "pause_after": 3.5,
+   "agent_filled_pause": true,
+   "english": "Um, let me check..."
+  },
+  {
+   "who": "agent",
+   "start": 29.52,
+   "end": 31.27,
+   "text": "जी, कोई बात नहीं। बताइए।",
+   "english": "Yes, no problem. Tell me."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "continues",
+   "start": 31.25,
+   "text": "गुरुवार को।",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 33.16,
+   "english": "On Thursday."
+  },
+  {
+   "who": "agent",
+   "start": 31.52,
+   "end": 32.22,
+   "text": "पता चल जाए।",
+   "english": "Let it be known."
+  },
+  {
+   "who": "agent",
+   "start": 35.16,
+   "end": 46.41,
+   "text": "ठीक है, गुरुवार को दिल्ली से जयपुर के लिए बसें सुबह 6:00, सुबह 9:00 और दोपहर 2:00 बजे छूटती हैं। Seat खाली है। आपको कौन सी बस चाहिए? सबसे पहली वाली?",
+   "english": "Okay, on Thursday, buses from Delhi to Jaipur leave at 6:00 AM, 9:00 AM and 2:00 PM. The seat is available. Which bus do you want? The very first one?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 46.91,
+   "text": "छह तो...",
+   "over_agent": false,
+   "planned_wait": 0.51,
+   "end": 48.44,
+   "pause_after": 2.0,
+   "agent_filled_pause": true,
+   "english": "Six is..."
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "continues",
+   "start": 50.5,
+   "text": "छह बहुत जल्दी है, उसके बाद वाली?",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 54.85,
+   "english": "six is too early, what about the next one?"
+  },
+  {
+   "who": "agent",
+   "start": 50.76,
+   "end": 51.38,
+   "text": "ये बस छह...",
+   "english": "This bus six..."
+  },
+  {
+   "who": "agent",
+   "start": 56.61,
+   "end": 60.51,
+   "text": "ठीक है, सुबह 9:00 बजे वाली bus चलेगी। मैं इसे book कर देता हूँ।",
+   "english": "Okay, the 9:00 AM bus will run. I am booking it for you."
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 61.93,
+   "text": "हाँ, नौ ठीक है।",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 63.91,
+   "english": "Yes, nine is good."
+  },
+  {
+   "who": "agent",
+   "start": 65.91,
+   "end": 71.61,
+   "text": "ठीक है, गुरुवार को दिल्ली से जयपुर के लिए सुबह 9:00 बजे की bus book हो गई। और कुछ जानना है?",
+   "english": "Okay, the 9:00 AM bus from Delhi to Jaipur on Thursday is booked. Is there anything else you want to know?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 19.86,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur"
+   }
+  },
+  {
+   "t": 34.66,
+   "saved": {
+    "day": "Thursday"
+   }
+  },
+  {
+   "t": 65.45,
+   "saved": {
+    "departure_time": "09:00"
+   }
+  }
+ ],
+ "final": {
+  "from_city": "Delhi",
+  "to_city": "Jaipur",
+  "day": "Thursday",
+  "departure_time": "09:00"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01889,
+  "rupees": 1.755,
+  "parts": {
+   "ears": 0.575,
+   "voice": 1.164,
+   "thinker": 0.016
+  },
+  "used": {
+   "ears": 70.4,
+   "token_in": 7881,
+   "token_cached": 7040,
+   "token_out": 240,
+   "voice": 582
+  }
+ },
+ "right": {
+  "from": "Delhi",
+  "to": "Jaipur",
+  "day": "Thursday",
+  "time": "09:00"
+ },
+ "rules": [
+  "Waits when the caller pauses to think, and does not fill in the answer.",
+  "Is patient with a caller who stammers."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.14,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 24.7,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "sonnet"
+  },
+  {
+   "t": 46.91,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 51.38,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 51.38,
+   "what": "agent stopped"
+  },
+  {
+   "t": 61.93,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "sonnet"
+  },
+  {
+   "t": 72.6,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "sonnet"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "times": [
+   {
+    "transcription_delay": 0.197,
+    "end_of_turn_delay": 0.202,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.137,
+    "llm_node_tps": 348.852,
+    "llm_node_ttfs": 0.174,
+    "tts_node_ttfb": 0.121,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.495
+   },
+   {
+    "transcription_delay": 0.242,
+    "end_of_turn_delay": 0.244,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.11,
+    "llm_node_tps": 697.257,
+    "llm_node_ttfs": 0.133,
+    "tts_node_ttfb": 0.114,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.492
+   },
+   {
+    "transcription_delay": 0.209,
+    "end_of_turn_delay": 0.212,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.119,
+    "llm_node_tps": 542.981,
+    "llm_node_ttfs": 0.132,
+    "tts_node_ttfb": 0.113,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.647
+   },
+   {
+    "transcription_delay": 0.256,
+    "end_of_turn_delay": 0.258,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.147,
+    "llm_node_tps": 435.31,
+    "llm_node_ttfs": 0.187,
+    "tts_node_ttfb": 0.11,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.555
+   },
+   {
+    "transcription_delay": 0.144,
+    "end_of_turn_delay": 0.209,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.155,
+    "llm_node_tps": 367.546,
+    "llm_node_ttfs": 0.213,
+    "tts_node_ttfb": 0.121,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.637
+   },
+   {
+    "transcription_delay": 0.173,
+    "end_of_turn_delay": 0.204,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.122,
+    "llm_node_tps": 461.879,
+    "llm_node_ttfs": 0.195,
+    "tts_node_ttfb": 0.118,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.489
+   },
+   {
+    "transcription_delay": 0.201,
+    "end_of_turn_delay": 0.202,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.127,
+    "llm_node_tps": 517.971,
+    "llm_node_ttfs": 0.162,
+    "tts_node_ttfb": 0.123,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.49
+   },
+   {
+    "transcription_delay": 0.233,
+    "end_of_turn_delay": 0.236,
+    "on_user_turn_completed_delay": 0.0
+   },
+   {
+    "llm_node_ttft": 0.123,
+    "llm_node_tps": 452.108,
+    "llm_node_ttfs": 0.172,
+    "tts_node_ttfb": 0.128,
+    "playback_latency": 0.0,
+    "e2e_latency": 0.689
+   }
+  ]
+ }
+}

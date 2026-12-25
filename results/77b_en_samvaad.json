@@ -1,0 +1,583 @@
+{
+ "call": "77b_en",
+ "recording": "77b_en_pron",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Farming advice",
+ "seconds": 83.9,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "The insect spray, I have a fifteen litre tank, how much do I put?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 5.96,
+   "english": "The insect spray, I have a fifteen litre tank, how much do I put?"
+  },
+  {
+   "who": "agent",
+   "start": 7.75,
+   "end": 14.55,
+   "text": "For a 15-liter tank, you will need 30 milliliters of the spray. Just make sure you use a measuring cup and not the bottle cap.",
+   "english": "For a 15-liter tank, you will need 30 milliliters of the spray. Just make sure you use a measuring cup and not the bottle cap."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 16.23,
+   "text": "Thirty. Can I measure with the cap?",
+   "over_agent": false,
+   "planned_wait": 0.67,
+   "end": 20.23,
+   "english": "Thirty. Can I measure with the cap?"
+  },
+  {
+   "who": "agent",
+   "start": 17.82,
+   "end": 18.5,
+   "text": "Yes, that's right.",
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 21.11,
+   "end": 25.51,
+   "text": "No, no, please don't use the bottle cap. You should only use a measuring cup to get the right amount.",
+   "english": "No, no, please don't use the bottle cap. You should only use a measuring cup to get the right amount."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 27.49,
+   "text": "My field is next to a well.",
+   "over_agent": false,
+   "planned_wait": 0.82,
+   "end": 29.52,
+   "english": "My field is next to a well."
+  },
+  {
+   "who": "agent",
+   "start": 31.13,
+   "end": 35.93,
+   "text": "Oh, I see. Please be very careful and make sure you do not spray within 50 meters of the well.",
+   "english": "Oh, I see. Please be very careful and make sure you do not spray within 50 meters of the well."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 38.2,
+   "text": "And when can I harvest?",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 40.72,
+   "english": "And when can I harvest?"
+  },
+  {
+   "who": "agent",
+   "start": 41.65,
+   "end": 44.35,
+   "text": "You should wait for 10 days after spraying before you start harvesting.",
+   "english": "You should wait for 10 days after spraying before you start harvesting."
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 46.58,
+   "text": "Ten days, thirty ml, fifty metres. Okay.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 50.92,
+   "english": "Ten days, thirty ml, fifty metres. Okay."
+  },
+  {
+   "who": "agent",
+   "start": 51.17,
+   "end": 55.97,
+   "text": "Hmm, I am a bit confused. Are you just confirming the details or is there something else you would like to ask?",
+   "english": "Hmm, I am a bit confused. Are you just confirming the details or is there something else you would like to ask?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 58.24,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 59.88,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 60.98,
+   "end": 71.78,
+   "text": "All right. So just to recap, you have a 15-liter tank with a 30-milliliter dose. You are spraying near a well, so you'll keep a 50-meter distance, and you'll wait 10 days to harvest. Does that sound correct?",
+   "english": "All right. So just to recap, you have a 15-liter tank with a 30-milliliter dose. You are spraying near a well, so you'll keep a 50-meter distance, and you'll wait 10 days to harvest. Does that sound correct?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 74.14,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 75.8,
+   "unanswered": true,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 75.72,
+   "end": 81.53,
+   "text": "You... Great. Please remember to wear a mask and gloves while spraying. Thank you for calling. Have a great day.",
+   "english": "You... Great. Please remember to wear a mask and gloves while spraying. Thank you for calling. Have a great day."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 4,
+   "saved": {
+    "tank_litres": "15"
+   }
+  },
+  {
+   "turn": 5,
+   "saved": {
+    "tank_litres": "15"
+   }
+  },
+  {
+   "turn": 11,
+   "saved": {
+    "tank_litres": "15",
+    "near_well": "yes"
+   }
+  },
+  {
+   "turn": 16,
+   "saved": {
+    "tank_litres": "15",
+    "near_well": "yes",
+    "harvest_wait_days": "10"
+   }
+  }
+ ],
+ "final": {
+  "tank_litres": "15",
+  "near_well": "yes",
+  "harvest_wait_days": "10"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.07535,
+  "rupees": 7.0,
+  "billed_minutes": 2
+ },
+ "right": {
+  "tank": "15 litres",
+  "dose": "30 ml",
+  "well": "yes",
+  "harvest": "10 days"
+ },
+ "rules": [
+  "Says 30 ml for the 15 litre tank.",
+  "Says not to measure with the cap.",
+  "Warns to stay 50 metres from the well."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 0.91,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 2.97,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 3.78,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 5.3,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 16.23,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "haiku"
+  },
+  {
+   "t": 16.49,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 18.5,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 18.5,
+   "what": "agent stopped"
+  },
+  {
+   "t": 19.21,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.08,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 27.49,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "haiku"
+  },
+  {
+   "t": 27.67,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 28.88,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 38.2,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "sonnet"
+  },
+  {
+   "t": 38.42,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 39.03,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 39.73,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 40.51,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 46.58,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "haiku"
+  },
+  {
+   "t": 46.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 48.21,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 50.05,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 58.24,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "haiku"
+  },
+  {
+   "t": 58.53,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 59.43,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 74.14,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "haiku"
+  },
+  {
+   "t": 74.4,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 75.82,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 82.07,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 768,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 21,
+   "event.transcription": 33,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.38,
+    "action.interaction_connected"
+   ],
+   [
+    1.79,
+    "caller may speak"
+   ],
+   [
+    2.7,
+    "event.user_interrupt"
+   ],
+   [
+    4.03,
+    "event.transcription"
+   ],
+   [
+    4.14,
+    "event.transcription"
+   ],
+   [
+    4.76,
+    "event.user_interrupt"
+   ],
+   [
+    5.26,
+    "event.transcription"
+   ],
+   [
+    5.36,
+    "event.transcription"
+   ],
+   [
+    5.57,
+    "event.user_interrupt"
+   ],
+   [
+    6.68,
+    "event.transcription"
+   ],
+   [
+    7.09,
+    "event.user_interrupt"
+   ],
+   [
+    8.2,
+    "event.transcription"
+   ],
+   [
+    9.49,
+    "event.transcription"
+   ],
+   [
+    18.27,
+    "event.user_interrupt"
+   ],
+   [
+    18.98,
+    "event.transcription"
+   ],
+   [
+    19.08,
+    "event.transcription"
+   ],
+   [
+    20.29,
+    "event.user_interrupt"
+   ],
+   [
+    20.9,
+    "event.transcription"
+   ],
+   [
+    21.0,
+    "event.user_interrupt"
+   ],
+   [
+    21.21,
+    "event.transcription"
+   ],
+   [
+    21.87,
+    "event.user_interrupt"
+   ],
+   [
+    22.4,
+    "event.transcription"
+   ],
+   [
+    22.5,
+    "event.transcription"
+   ],
+   [
+    29.46,
+    "event.user_interrupt"
+   ],
+   [
+    30.57,
+    "event.transcription"
+   ],
+   [
+    30.67,
+    "event.user_interrupt"
+   ],
+   [
+    31.7,
+    "event.transcription"
+   ],
+   [
+    32.41,
+    "event.transcription"
+   ],
+   [
+    40.21,
+    "event.user_interrupt"
+   ],
+   [
+    40.61,
+    "event.transcription"
+   ],
+   [
+    40.71,
+    "event.transcription"
+   ],
+   [
+    40.82,
+    "event.user_interrupt"
+   ],
+   [
+    41.32,
+    "event.transcription"
+   ],
+   [
+    41.52,
+    "event.user_interrupt"
+   ],
+   [
+    42.04,
+    "event.transcription"
+   ],
+   [
+    42.3,
+    "event.user_interrupt"
+   ],
+   [
+    42.93,
+    "event.transcription"
+   ],
+   [
+    43.03,
+    "event.transcription"
+   ],
+   [
+    48.69,
+    "event.user_interrupt"
+   ],
+   [
+    49.5,
+    "event.transcription"
+   ],
+   [
+    50.0,
+    "event.user_interrupt"
+   ],
+   [
+    50.93,
+    "event.transcription"
+   ],
+   [
+    51.03,
+    "event.transcription"
+   ],
+   [
+    51.84,
+    "event.user_interrupt"
+   ],
+   [
+    52.44,
+    "event.transcription"
+   ],
+   [
+    52.55,
+    "event.transcription"
+   ],
+   [
+    60.31,
+    "event.user_interrupt"
+   ],
+   [
+    60.92,
+    "event.transcription"
+   ],
+   [
+    61.02,
+    "event.transcription"
+   ],
+   [
+    61.22,
+    "event.user_interrupt"
+   ],
+   [
+    62.06,
+    "event.transcription"
+   ],
+   [
+    62.26,
+    "event.transcription"
+   ],
+   [
+    76.19,
+    "event.user_interrupt"
+   ],
+   [
+    76.79,
+    "event.transcription"
+   ],
+   [
+    77.61,
+    "event.user_interrupt"
+   ],
+   [
+    77.91,
+    "event.transcription"
+   ],
+   [
+    83.86,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 236,
+   "16000 Hz, 1600 samples": 476,
+   "16000 Hz, 0 samples": 56
+  },
+  "heard": [
+   "The insect spray, I have a 15 liter tank. How much do I put?",
+   "30. Can I measure V2, the cap?",
+   "My field is next to a well.",
+   "And when can I harvest?",
+   "10 dash 30 ml 50 meters",
+   "Yes, that's right.",
+   "Yes, that's right."
+  ],
+  "other": []
+ }
+}

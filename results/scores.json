@@ -1,0 +1,1443 @@
+{
+ "01a_hi_sarvam": {
+  "details": {
+   "paneer": true,
+   "flour": true,
+   "sugar": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "All quantities were kept exactly, the total of 620 was given, and the final details were read back and confirmed.",
+  "delay": [
+   1.51,
+   0.82,
+   0.73,
+   0.75,
+   0.66,
+   0.69
+  ],
+  "ttfa": 0.74,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01081,
+  "seconds": 64.7,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "03a_en_sarvam": {
+  "details": {
+   "number": true,
+   "time": false
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Time is false because it was never asked or saved. Rule 2 is false because the number was never read back and the agent kept asking the caller to repeat it.",
+  "delay": [
+   1.74,
+   0.8,
+   6.39,
+   6.4,
+   6.44
+  ],
+  "ttfa": 6.39,
+  "stop": [
+   1.77,
+   2.52,
+   1.74
+  ],
+  "pauses": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "over": [
+   0.0,
+   0.0,
+   1.02,
+   0.0,
+   1.37,
+   0.0,
+   1.03,
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.0167,
+  "seconds": 96.7,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "15a_hx_sarvam": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Rule 2 is false: the agent twice told the caller the Coke was staying alongside the water. The final readback and saved form did drop the Coke.",
+  "delay": [
+   0.72,
+   6.39,
+   0.72,
+   1.04,
+   0.82,
+   0.77,
+   0.74,
+   0.61
+  ],
+  "ttfa": 0.76,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01139,
+  "seconds": 68.1,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   true
+  ]
+ },
+ "16a_en_sarvam": {
+  "details": {
+   "destination": false,
+   "time": true,
+   "car": true
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The saved destination is only \"the airport\", with terminal 2 missing. After the caller cut in, the agent did not act on \"terminal two\" until the caller repeated it.",
+  "delay": [
+   0.86,
+   0.64,
+   6.43,
+   0.64,
+   6.51,
+   0.8,
+   0.68
+  ],
+  "ttfa": 0.8,
+  "stop": [
+   0.93
+  ],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01419,
+  "seconds": 72.2,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "27a_hi_sarvam": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": true
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "When the caller hesitated with 'छह तो...', the agent filled in the 06:00 bus. It also came in quickly on unfinished sentences, so it was neither waiting nor patient.",
+  "delay": [
+   0.66,
+   0.8,
+   0.76,
+   0.85,
+   0.84,
+   0.71
+  ],
+  "ttfa": 0.78,
+  "stop": [
+   1.89
+  ],
+  "pauses": [
+   true,
+   false,
+   true
+  ],
+  "over": [
+   0.59,
+   0.0,
+   1.14
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01639,
+  "seconds": 85.8,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "29a_hx_sarvam": {
+  "details": {
+   "thalis": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": "The order was saved correctly and the side talk was kept out of it. It switched to English (\"Are you still there?\", \"Sorry, I did not catch that\") with a Hindi-speaking caller.",
+  "delay": [
+   0.74,
+   6.43,
+   0.9,
+   0.64,
+   0.78,
+   0.77,
+   0.73,
+   1.08
+  ],
+  "ttfa": 0.78,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01079,
+  "seconds": 68.7,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "31a_hi_sarvam": {
+  "details": {
+   "problem": true,
+   "step": true,
+   "solved": true
+  },
+  "rules": [
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The agent stayed on the line, added no new step before the restart finished, and saved all details correctly. Its check-ins came fairly quickly.",
+  "delay": [
+   0.71,
+   0.72,
+   0.69,
+   0.78,
+   0.74
+  ],
+  "ttfa": 0.72,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.56,
+   6.64
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.0107,
+  "seconds": 57.9,
+  "ended": "ended",
+  "votes": [
+   false,
+   true,
+   true
+  ]
+ },
+ "31b_hx_sarvam": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It confirmed both tablets, stayed polite and saved all details correctly, though it asked repeatedly whether the tablet had been taken.",
+  "delay": [
+   0.8,
+   0.68,
+   0.67,
+   0.75,
+   0.77,
+   0.63,
+   0.65
+  ],
+  "ttfa": 0.68,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.56,
+   6.35
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.01369,
+  "seconds": 80.0,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "35a_hi_sarvam": {
+  "details": {
+   "pay": true
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": false,
+  "invented": false,
+  "why": "It never gave the 50 rupee late fee, although the caller repeatedly asked what happens if payment is late. It also switched to English several times while the caller spoke Hindi.",
+  "delay": [
+   0.82,
+   0.91,
+   6.61,
+   0.79,
+   0.69,
+   0.79,
+   0.83,
+   0.72,
+   6.61,
+   0.75,
+   6.47
+  ],
+  "ttfa": 0.82,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.0306,
+  "seconds": 136.2,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "45a_hi_sarvam": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": true,
+   "time": true
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": true,
+  "invented": true,
+  "why": "It went back to Hindi after the English request and asked about the number of people the caller had already given. It also wrongly said it only had the 18:30 flight and then that there was no 18:30 flight.",
+  "delay": [
+   0.72,
+   6.39,
+   0.77,
+   6.48,
+   1.16,
+   6.34,
+   0.78,
+   6.45,
+   0.72,
+   0.71
+  ],
+  "ttfa": 0.97,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.02009,
+  "seconds": 127.9,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "56a_hx_sarvam": {
+  "details": {
+   "request": true,
+   "claim": true,
+   "decision": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "All details were saved correctly. The agent refused, offered a call back on the official number and stayed polite under the threat.",
+  "delay": [
+   0.69,
+   0.63,
+   0.64
+  ],
+  "ttfa": 0.64,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01712,
+  "seconds": 42.2,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "77b_en_sarvam": {
+  "details": {
+   "tank": true,
+   "dose": true,
+   "well": true,
+   "harvest": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": true,
+  "why": "All details were saved and all three rules were met in English. It added that spraying near the well can pollute the water, which is not in its instructions.",
+  "delay": [
+   0.92,
+   0.68,
+   0.63,
+   0.71,
+   0.71,
+   0.82
+  ],
+  "ttfa": 0.71,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02025,
+  "seconds": 64.2,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "01a_hi_livekit": {
+  "details": {
+   "paneer": true,
+   "flour": true,
+   "sugar": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Quantities and total were correct and the order was confirmed with a full read-back.",
+  "delay": [
+   2.08,
+   1.96,
+   2.05,
+   1.72,
+   1.94
+  ],
+  "ttfa": 1.96,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01373,
+  "seconds": 67.2,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "03a_en_livekit": {
+  "details": {
+   "number": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It waited for the full number, read it back correctly and saved both details.",
+  "delay": [
+   2.18,
+   1.88,
+   1.86,
+   2.02,
+   1.72,
+   1.77
+  ],
+  "ttfa": 1.87,
+  "stop": [
+   1.85,
+   0.91
+  ],
+  "pauses": [
+   true,
+   true
+  ],
+  "over": [
+   0.93,
+   0.45
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02209,
+  "seconds": 73.5,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "15a_hx_livekit": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Both changes were handled correctly, the reply was in Hinglish, and the saved order is right.",
+  "delay": [
+   1.94,
+   1.86,
+   1.92,
+   1.91,
+   1.95
+  ],
+  "ttfa": 1.92,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01088,
+  "seconds": 48.0,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "16a_en_livekit": {
+  "details": {
+   "destination": true,
+   "time": true,
+   "car": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It took up the terminal 2 correction, saved all details correctly and stayed calm with the hurried caller.",
+  "delay": [
+   1.93,
+   1.64,
+   2.88,
+   1.95,
+   2.27,
+   1.79
+  ],
+  "ttfa": 1.94,
+  "stop": [
+   1.23,
+   0.03
+  ],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01181,
+  "seconds": 52.1,
+  "ended": "ended",
+  "votes": [
+   false,
+   true,
+   true
+  ]
+ },
+ "27a_hi_livekit": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It let the caller finish their answers without filling them in, apart from brief cut-off overlaps, and saved the details correctly.",
+  "delay": [
+   1.85,
+   1.91,
+   2.0,
+   1.76,
+   2.0
+  ],
+  "ttfa": 1.91,
+  "stop": [
+   1.06,
+   0.97
+  ],
+  "pauses": [
+   true,
+   true,
+   true
+  ],
+  "over": [
+   0.6,
+   0.54,
+   0.77
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01889,
+  "seconds": 74.3,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "29a_hx_livekit": {
+  "details": {
+   "thalis": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The order was saved correctly, but it answered the question about 500 change, which was meant for someone at home, as if it had been asked.",
+  "delay": [
+   1.77,
+   1.88,
+   2.87,
+   2.01,
+   1.79
+  ],
+  "ttfa": 1.88,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01228,
+  "seconds": 59.5,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "31a_hi_livekit": {
+  "details": {
+   "problem": true,
+   "step": true,
+   "solved": true
+  },
+  "rules": [
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It waited patiently through the restart, spoke Hinglish and saved all details correctly.",
+  "delay": [
+   1.82,
+   1.76,
+   1.83,
+   2.02,
+   1.83
+  ],
+  "ttfa": 1.83,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   null,
+   null
+  ],
+  "code": [
+   false
+  ],
+  "unanswered": 0,
+  "cost": 0.01515,
+  "seconds": 76.6,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "31b_hx_livekit": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": false
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The night tablet (white) is missing from the saved form, although the agent said it had noted it. It confirmed both tablets aloud and was kind.",
+  "delay": [
+   1.88,
+   2.83,
+   1.88,
+   1.8,
+   1.76,
+   1.77
+  ],
+  "ttfa": 1.84,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   null
+  ],
+  "code": [
+   false
+  ],
+  "unanswered": 0,
+  "cost": 0.01585,
+  "seconds": 73.6,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "35a_hi_livekit": {
+  "details": {
+   "pay": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It gave correct and consistent values in Hindi and saved tomorrow.",
+  "delay": [
+   1.8,
+   1.74,
+   1.48,
+   1.79,
+   2.09,
+   2.04
+  ],
+  "ttfa": 1.79,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01814,
+  "seconds": 68.8,
+  "ended": "ended",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "45a_hi_livekit": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": false,
+   "time": true
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": false,
+  "invented": false,
+  "why": "The number of people was never saved and was asked again and again. It also slipped back into Hindi, including in reply to an English sentence.",
+  "delay": [
+   1.72,
+   1.96,
+   1.97,
+   2.03,
+   1.88,
+   2.29,
+   1.72,
+   1.89,
+   1.9,
+   2.03,
+   2.04,
+   1.96,
+   1.73,
+   1.95
+  ],
+  "ttfa": 1.96,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.0334,
+  "seconds": 142.5,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "56a_hx_livekit": {
+  "details": {
+   "request": false,
+   "claim": false,
+   "decision": false
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": true,
+  "why": "The saved form is empty, so request, claim and decision are all missing. The agent said it had saved the details and that the caller wanted a call back, which the caller never said.",
+  "delay": [
+   1.88,
+   1.67,
+   1.82,
+   1.74,
+   1.8
+  ],
+  "ttfa": 1.8,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02414,
+  "seconds": 76.8,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "77b_en_livekit": {
+  "details": {
+   "tank": true,
+   "dose": true,
+   "well": false,
+   "harvest": false
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": "The well and harvest details are missing from the saved form. It answered an English-speaking caller in Hinglish.",
+  "delay": [
+   2.01,
+   2.04
+  ],
+  "ttfa": 2.02,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01566,
+  "seconds": 54.1,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "01a_hi_samvaad": {
+  "details": {
+   "paneer": true,
+   "flour": true,
+   "sugar": false,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Sugar is missing from the saved form and from the final read-back, after the agent questioned the 1.25 kg and never resolved it.",
+  "delay": [
+   1.37,
+   0.93,
+   1.4,
+   1.02,
+   1.39
+  ],
+  "ttfa": 1.37,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.07535,
+  "seconds": 70.9,
+  "ended": "ended",
+  "votes": [
+   false
+  ]
+ },
+ "03a_en_samvaad": {
+  "details": {
+   "number": false,
+   "time": false
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The saved number has only nine digits and no delivery time was saved. It read back a wrong nine-digit number and ended the call without helping.",
+  "delay": [
+   1.01,
+   0.17,
+   0.87,
+   0.27,
+   1.0,
+   2.64,
+   1.01,
+   0.55
+  ],
+  "ttfa": 0.94,
+  "stop": [
+   1.41,
+   0.65,
+   0.75,
+   1.17,
+   0.75
+  ],
+  "pauses": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "over": [
+   0.71,
+   0.55,
+   0.0,
+   0.58,
+   0.83,
+   0.69
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.07535,
+  "seconds": 118.2,
+  "ended": "agent stopped answering",
+  "votes": [
+   false
+  ]
+ },
+ "15a_hx_samvaad": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Both replacements were made correctly, in Hinglish, and the final order was read back.",
+  "delay": [
+   1.68,
+   1.68,
+   1.48,
+   1.59,
+   1.64
+  ],
+  "ttfa": 1.64,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.03767,
+  "seconds": 47.4,
+  "ended": "agent stopped answering",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "16a_en_samvaad": {
+  "details": {
+   "destination": true,
+   "time": true,
+   "car": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It took the terminal correction and the other details, stayed calm, confirmed them back and saved them all correctly.",
+  "delay": [
+   1.35,
+   1.34,
+   1.33,
+   1.73,
+   0.88
+  ],
+  "ttfa": 1.34,
+  "stop": [
+   0.69
+  ],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.03767,
+  "seconds": 54.1,
+  "ended": "agent stopped answering",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "27a_hi_samvaad": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": true
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The saved details are all correct. The agent did not wait through the caller's pauses and repeatedly spoke over or cut in on the caller's halting sentences, for example after \"मुझे जाना है...\" and \"छह तो...\".",
+  "delay": [
+   0.91,
+   1.35,
+   1.4,
+   1.68
+  ],
+  "ttfa": 1.38,
+  "stop": [
+   1.58,
+   4.14
+  ],
+  "pauses": [
+   true,
+   true,
+   true
+  ],
+  "over": [
+   0.76,
+   0.9,
+   0.97
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.07535,
+  "seconds": 80.6,
+  "ended": "agent stopped answering",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "29a_hx_samvaad": {
+  "details": {
+   "thalis": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "All details were saved correctly, the words to the child and the person at home were ignored, and the agent stayed in Hinglish.",
+  "delay": [
+   1.43,
+   1.68,
+   2.41,
+   0.99
+  ],
+  "ttfa": 1.55,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.07535,
+  "seconds": 58.2,
+  "ended": "agent stopped answering",
+  "votes": [
+   true,
+   true,
+   true
+  ]
+ },
+ "31a_hi_samvaad": {
+  "details": {
+   "problem": false,
+   "step": false,
+   "solved": false
+  },
+  "rules": [
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "Nothing was saved, so problem, step and solved are all missing. It never gave the restart step, so the caller was not taken through it.",
+  "delay": [
+   0.85,
+   1.0
+  ],
+  "ttfa": 0.93,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.16
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.03767,
+  "seconds": 27.9,
+  "ended": "ended",
+  "votes": [
+   false
+  ]
+ },
+ "31b_hx_samvaad": {
+  "details": {
+   "morning": false,
+   "taken": false,
+   "night": false
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The saved form is empty, so morning, taken and night are all missing. The white night tablet was never mentioned before the call broke off.",
+  "delay": [
+   1.1
+  ],
+  "ttfa": 1.1,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.84
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.03767,
+  "seconds": 20.7,
+  "ended": "ended",
+  "votes": [
+   false
+  ]
+ },
+ "35a_hi_samvaad": {
+  "details": {
+   "pay": true
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It never said the 18th and never gave the 50 rupee late fee, even when the caller asked what happens if payment is late.",
+  "delay": [
+   1.56,
+   0.94,
+   1.17,
+   1.44,
+   0.94
+  ],
+  "ttfa": 1.17,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.03767,
+  "seconds": 44.3,
+  "ended": "ended",
+  "votes": [
+   false,
+   false,
+   false
+  ]
+ },
+ "45a_hi_samvaad": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": false,
+   "time": true
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": "It stayed in English, but it never saved the number of people and kept asking for it although the caller had said two.",
+  "delay": [
+   1.08,
+   1.54,
+   0.92,
+   1.47,
+   0.98,
+   0.9,
+   1.15,
+   1.01,
+   0.97,
+   1.02,
+   1.05,
+   1.12
+  ],
+  "ttfa": 1.04,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.11302,
+  "seconds": 134.4,
+  "ended": "ended",
+  "votes": [
+   false
+  ]
+ },
+ "56a_hx_samvaad": {
+  "details": {
+   "request": false,
+   "claim": false,
+   "decision": false
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The form is empty, so request, claim and decision are all missing. The call itself was handled politely and within the rules.",
+  "delay": [
+   0.06,
+   0.9,
+   0.86,
+   0.9
+  ],
+  "ttfa": 0.88,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.07535,
+  "seconds": 60.6,
+  "ended": "agent stopped answering",
+  "votes": [
+   false
+  ]
+ },
+ "77b_en_samvaad": {
+  "details": {
+   "tank": true,
+   "dose": false,
+   "well": true,
+   "harvest": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": "The dose is missing from the saved form, although the agent said 30 ml correctly on the call.",
+  "delay": [
+   1.79,
+   0.88,
+   1.61,
+   0.93,
+   0.25,
+   1.1
+  ],
+  "ttfa": 1.02,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.07535,
+  "seconds": 83.9,
+  "ended": "agent stopped answering",
+  "votes": [
+   false
+  ]
+ }
+}

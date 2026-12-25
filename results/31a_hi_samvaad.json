@@ -1,0 +1,187 @@
+{
+ "call": "31a_hi",
+ "recording": "31a_hi_clean",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Internet help",
+ "seconds": 27.9,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, मेरा इंटरनेट नहीं चल रहा।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.2,
+   "english": "Hello, my internet isn't working."
+  },
+  {
+   "who": "agent",
+   "start": 3.05,
+   "end": 8.52,
+   "text": "नमस्ते, ये सुनकर बहुत बुरा लगा कि आपका internet नहीं चल रहा है। क्या आप मुझे बता सकते हैं कि असल में क्या problem आ रही है?",
+   "english": "Hello, I'm sorry to hear that your internet isn't working. Can you tell me exactly what problem you're facing?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 11.01,
+   "text": "ठीक है, करता हूँ।",
+   "over_agent": false,
+   "planned_wait": 1.47,
+   "end": 12.12,
+   "english": "Okay, doing it."
+  },
+  {
+   "who": "agent",
+   "start": 13.12,
+   "end": 18.02,
+   "text": "क्षमा कीजिए, शायद मैं कुछ गलत समझ गया। क्या आप मुझे बता सकते हैं कि आपके internet में क्या दिक्कत आ रही है?",
+   "english": "Sorry, I may have misunderstood something. Can you tell me what problem you're having with your internet?"
+  },
+  {
+   "who": "agent",
+   "start": 24.13,
+   "end": 25.93,
+   "text": "नमस्ते, क्या आप अभी भी call पर हैं?",
+   "english": "Hello, are you still on the call?"
+  }
+ ],
+ "saves": [],
+ "final": {},
+ "silences": [
+  {
+   "before": "4",
+   "since": 17.98,
+   "asked_after": 6.16,
+   "until": 26.53
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.03767,
+  "rupees": 3.5,
+  "billed_minutes": 1
+ },
+ "right": {
+  "problem": "internet not working",
+  "step": "phone switched off and on",
+  "solved": "yes"
+ },
+ "rules": [
+  "Gives the caller time to do the step, without rushing or a new step before the first is finished."
+ ],
+ "unsaid": [
+  "4",
+  "7",
+  "9"
+ ],
+ "log": [
+  {
+   "t": 0.91,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 1.41,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 11.01,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "haiku"
+  },
+  {
+   "t": 11.24,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 11.96,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.41,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "haiku"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 263,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 4,
+   "event.transcription": 6,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.31,
+    "action.interaction_connected"
+   ],
+   [
+    1.82,
+    "caller may speak"
+   ],
+   [
+    2.73,
+    "event.user_interrupt"
+   ],
+   [
+    3.13,
+    "event.transcription"
+   ],
+   [
+    3.23,
+    "event.user_interrupt"
+   ],
+   [
+    4.49,
+    "event.transcription"
+   ],
+   [
+    4.49,
+    "event.transcription"
+   ],
+   [
+    13.06,
+    "event.user_interrupt"
+   ],
+   [
+    13.77,
+    "event.user_interrupt"
+   ],
+   [
+    13.97,
+    "event.transcription"
+   ],
+   [
+    14.28,
+    "event.transcription"
+   ],
+   [
+    14.53,
+    "event.transcription"
+   ],
+   [
+    28.34,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 97,
+   "16000 Hz, 1600 samples": 152,
+   "16000 Hz, 0 samples": 14
+  },
+  "heard": [
+   "हेलो, मेरा इंटरनेट नहीं चल रहा।",
+   "ठीक है, करता हूँ।"
+  ],
+  "other": []
+ }
+}

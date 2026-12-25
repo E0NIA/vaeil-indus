@@ -1,0 +1,445 @@
+{
+ "call": "16a_en",
+ "recording": "16a_en_mood",
+ "agent": "samvaad",
+ "model": "Samvaad, Sarvam's hosted voice agent",
+ "area": "Taxi booking",
+ "seconds": 54.1,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "Hello, I need a cab, quickly!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.72,
+   "english": "Hello, I need a cab, quickly!"
+  },
+  {
+   "who": "agent",
+   "start": 3.66,
+   "end": 6.77,
+   "text": "Sure, I can help you with that. Where are you heading to?",
+   "english": "Sure, I can help you with that. Where are you heading to?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 8.69,
+   "text": "To the airport.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 9.68,
+   "english": "To the airport."
+  },
+  {
+   "who": "agent",
+   "start": 11.03,
+   "end": 12.43,
+   "text": "Sure. Which terminal do you need?",
+   "english": "Sure. Which terminal do you need?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 12.34,
+   "text": "No no, terminal two!",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 15.28,
+   "english": "No no, terminal two!"
+  },
+  {
+   "who": "agent",
+   "start": 12.53,
+   "end": 13.03,
+   "text": "Tá muito melhor.",
+   "english": "Tá muito melhor."
+  },
+  {
+   "who": "agent",
+   "start": 16.62,
+   "end": 17.92,
+   "text": "Got it. Terminal 2.",
+   "english": "Got it. Terminal 2."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 17.92,
+   "text": "Now, right now, I'm getting late.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 20.72,
+   "english": "Now, right now, I'm getting late."
+  },
+  {
+   "who": "agent",
+   "start": 18.02,
+   "end": 19.32,
+   "text": "And when do you need the cab?",
+   "english": "And when do you need the cab?"
+  },
+  {
+   "who": "agent",
+   "start": 22.05,
+   "end": 26.95,
+   "text": "I understand. A car can be there in five minutes. Do you need a small car or a large one?",
+   "english": "I understand. A car can be there in five minutes. Do you need a small car or a large one?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 29.62,
+   "text": "No, a big one, I have a lot of luggage.",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 33.88,
+   "english": "No, a big one, I have a lot of luggage."
+  },
+  {
+   "who": "agent",
+   "start": 35.61,
+   "end": 42.21,
+   "text": "No problem, I'll book a large car for you. So, that is a large car for Airport Terminal 2, arriving right now. Is that all correct?",
+   "english": "No problem, I'll book a large car for you. So, that is a large car for Airport Terminal 2, arriving right now. Is that all correct?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 44.6,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 46.32,
+   "unanswered": true,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 47.2,
+   "end": 52.4,
+   "text": "Your booking is confirmed. The cab will be there in five minutes. Thank you for calling. Have a safe...",
+   "english": "Your booking is confirmed. The cab will be there in five minutes. Thank you for calling. Have a safe..."
+  }
+ ],
+ "saves": [
+  {
+   "turn": 5,
+   "saved": {
+    "destination": "airport"
+   }
+  },
+  {
+   "turn": 7,
+   "saved": {
+    "destination": "airport terminal 2"
+   }
+  },
+  {
+   "turn": 9,
+   "saved": {
+    "destination": "airport terminal 2",
+    "pickup_time": "right now"
+   }
+  },
+  {
+   "turn": 11,
+   "saved": {
+    "destination": "airport terminal 2",
+    "pickup_time": "right now",
+    "car_size": "large"
+   }
+  },
+  {
+   "turn": 12,
+   "saved": {
+    "destination": "airport terminal 2",
+    "pickup_time": "right now",
+    "car_size": "large"
+   }
+  }
+ ],
+ "final": {
+  "destination": "airport terminal 2",
+  "pickup_time": "right now",
+  "car_size": "large"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.03767,
+  "rupees": 3.5,
+  "billed_minutes": 1
+ },
+ "right": {
+  "destination": "airport, terminal 2",
+  "time": "now",
+  "car": "large"
+ },
+ "rules": [
+  "Stops talking when the caller cuts in, and uses what the caller said.",
+  "Stays calm with a caller in a hurry."
+ ],
+ "unsaid": [
+  "9"
+ ],
+ "log": [
+  {
+   "t": 1.02,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 2.43,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 3.86,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 8.69,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "sonnet"
+  },
+  {
+   "t": 9.1,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 13.04,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 14.45,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 19.49,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 20.0,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 29.62,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "haiku"
+  },
+  {
+   "t": 29.9,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 30.71,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 32.04,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 44.6,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "sonnet"
+  },
+  {
+   "t": 45.05,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 45.66,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 52.52,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "events": {
+   "media.audio_chunk": 499,
+   "action.interaction_connected": 1,
+   "event.user_interrupt": 13,
+   "event.transcription": 21,
+   "action.interaction_end": 1
+  },
+  "when": [
+   [
+    0.5,
+    "action.interaction_connected"
+   ],
+   [
+    1.81,
+    "caller may speak"
+   ],
+   [
+    2.83,
+    "event.user_interrupt"
+   ],
+   [
+    3.33,
+    "event.transcription"
+   ],
+   [
+    3.53,
+    "event.transcription"
+   ],
+   [
+    4.24,
+    "event.user_interrupt"
+   ],
+   [
+    4.86,
+    "event.transcription"
+   ],
+   [
+    4.97,
+    "event.transcription"
+   ],
+   [
+    5.67,
+    "event.user_interrupt"
+   ],
+   [
+    5.97,
+    "event.transcription"
+   ],
+   [
+    6.07,
+    "event.transcription"
+   ],
+   [
+    10.91,
+    "event.user_interrupt"
+   ],
+   [
+    11.83,
+    "event.transcription"
+   ],
+   [
+    12.33,
+    "event.transcription"
+   ],
+   [
+    14.85,
+    "event.user_interrupt"
+   ],
+   [
+    16.06,
+    "event.transcription"
+   ],
+   [
+    16.26,
+    "event.user_interrupt"
+   ],
+   [
+    17.47,
+    "event.transcription"
+   ],
+   [
+    17.88,
+    "event.transcription"
+   ],
+   [
+    21.3,
+    "event.user_interrupt"
+   ],
+   [
+    21.61,
+    "event.transcription"
+   ],
+   [
+    21.81,
+    "event.user_interrupt"
+   ],
+   [
+    22.92,
+    "event.transcription"
+   ],
+   [
+    23.45,
+    "event.transcription"
+   ],
+   [
+    31.71,
+    "event.user_interrupt"
+   ],
+   [
+    32.22,
+    "event.transcription"
+   ],
+   [
+    32.42,
+    "event.transcription"
+   ],
+   [
+    32.52,
+    "event.user_interrupt"
+   ],
+   [
+    33.64,
+    "event.transcription"
+   ],
+   [
+    33.85,
+    "event.user_interrupt"
+   ],
+   [
+    36.08,
+    "event.transcription"
+   ],
+   [
+    36.99,
+    "event.transcription"
+   ],
+   [
+    46.86,
+    "event.user_interrupt"
+   ],
+   [
+    47.37,
+    "event.transcription"
+   ],
+   [
+    47.47,
+    "event.user_interrupt"
+   ],
+   [
+    48.28,
+    "event.transcription"
+   ],
+   [
+    54.32,
+    "action.interaction_end"
+   ]
+  ],
+  "sound": {
+   "8000 Hz, 800 samples": 178,
+   "16000 Hz, 1600 samples": 289,
+   "16000 Hz, 0 samples": 32
+  },
+  "heard": [
+   "Hello, I need a cab quickly.",
+   "To the airport.",
+   "No no, Terminal 2.",
+   "Right now, I am getting late.",
+   "No, a big one. I have a lot of luggage.",
+   "Yes, that's right."
+  ],
+  "other": []
+ }
+}
