@@ -2,6 +2,8 @@
 
 Three voice agents built on Sarvam take the same 12 phone calls. The callers speak Hindi, Hinglish and English. They pause, change their mind, cut in, switch language and go quiet.
 
+**[Hear every call](https://e0nia.github.io/vaeil-indus/)**
+
 This builds on [VAEIL](https://github.com/E0NIA/vaeil) (Voice Agent Eval for Indic Languages), our test of live voice agents. It is our project for the Sarvam Year-End Hackathon, December 2026.
 
 ## The three agents
@@ -79,7 +81,7 @@ python eval/score.py --out my_run
 | `callers/` | The 12 callers: recorded lines, words and English meaning |
 | `eval/` | The tester, the scoring, the instructions and the right answers |
 | `results/` | Transcript, saved details and scores of all 36 calls |
-| `docs/` | A page with all 36 recordings. To open it: `python -m http.server --directory docs` |
+| `docs/` | [The website](https://e0nia.github.io/vaeil-indus/) and the 36 recordings |
 
 ## What is new, and what came before
 
