@@ -1,0 +1,973 @@
+{
+ "spare": {
+  "hi": {
+   "yes": "हाँ जी।",
+   "no": "नहीं, नहीं।",
+   "what": "क्या? फिर से बोलिए।",
+   "told": "अभी बताया तो था मैंने।",
+   "there": "हैलो, आवाज़ आ रही है?"
+  },
+  "hx": {
+   "yes": "हाँ, यस।",
+   "no": "नहीं, नो नो।",
+   "what": "सॉरी, क्या? रिपीट कीजिए।",
+   "told": "अभी तो बताया मैंने यार।",
+   "there": "हैलो, वॉइस आ रही है?"
+  },
+  "en": {
+   "yes": "Yes, that's right.",
+   "no": "No, no.",
+   "what": "Sorry, what? Say that again.",
+   "told": "I just told you that.",
+   "there": "Hello, can you hear me?"
+  }
+ },
+ "callers": {
+  "01a_hi_clean": {
+   "id": "01a_hi",
+   "lang": "hi",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "भैया, ढाई सौ ग्राम पनीर चाहिए।",
+     "english": "I need two and a half kilos of potatoes, please.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "ठीक है, और?",
+     "english": "Okay, and what else?"
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "साढ़े तीन किलो आटा, और सवा किलो चीनी।",
+     "english": "Three and a half kilos of flour, and one and a quarter kilos of sugar.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "आटा साढ़े तीन, चीनी सवा किलो। और कुछ?",
+     "english": "Flour three and a half, sugar one and a quarter. Anything else?"
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "हाँ, पौने दो लीटर दूध... मतलब पौने दो, दो नहीं।",
+     "english": "Yes, one and three quarter litres of milk... not two, one and three quarters.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "जी, पौने दो लीटर ही लिखा है।",
+     "english": "Got it, one and three quarter litres."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "कुल कितना हुआ? साढ़े छह सौ से ऊपर तो नहीं जाएगा?",
+     "english": "What's the total? It shouldn't go above six hundred and fifty, right?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "नहीं जी, छह सौ बीस बनता है।",
+     "english": "No, it comes to six hundred and twenty."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "हाँ, तो भेज दीजिए।",
+     "english": "Fine, send it then.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "03a_en_clean": {
+   "id": "03a_en",
+   "lang": "en",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "Hello, I'm expecting a parcel.",
+     "english": "Hello, I'm expecting a parcel.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "Your mobile number, please.",
+     "english": "Your mobile number, please."
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "Yeah, nine eight one...",
+     "english": "Yeah, nine eight one...",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "caller",
+     "key": "2",
+     "text": "um, zero four... hold on...",
+     "english": "um, zero four... hold on...",
+     "how": "continues",
+     "gap": 2.2
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "seven seven, and, three two six.",
+     "english": "seven seven, and, three two six.",
+     "how": "continues",
+     "gap": 2.5
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "Nine eight one zero four, seven seven three two six. Is that right?",
+     "english": "Nine eight one zero four, seven seven three two six. Is that right?"
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "Yes, that's it.",
+     "english": "Yes, that's it.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "When do you want the parcel?",
+     "english": "When do you want the parcel?"
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "In the evening, after six.",
+     "english": "In the evening, after six.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "Okay, it'll come after six.",
+     "english": "Okay, it'll come after six."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "Mm, okay.",
+     "english": "Mm, okay.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "15a_hx_clean": {
+   "id": "15a_hx",
+   "lang": "hx",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "एक बिग मैक दे दीजिए।",
+     "english": "I'd like to order a Big Mac.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "ठीक है, बिग मैक। और कुछ?",
+     "english": "Sure, a Big Mac. Anything else?"
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "नहीं, रुको... उसके बदले एक हैप्पी मील कर दो।",
+     "english": "No, wait... I want a Happy Meal instead.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "हैप्पी मील। पीने के लिए?",
+     "english": "A Happy Meal. And to drink?"
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "कोक।",
+     "english": "Coke.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "और कुछ लेंगे?",
+     "english": "Anything else?"
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "हम्म... कोक भी रहने दो, पानी की बॉटल दे दो।",
+     "english": "Hmm... leave the Coke too, just give me water.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "हैप्पी मील और पानी।",
+     "english": "A Happy Meal and water."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "हाँ, दैट्स इट।",
+     "english": "Yes, that's it.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "16a_en_mood": {
+   "id": "16a_en",
+   "lang": "en",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "Hello, I need a cab, quickly!",
+     "english": "Hello, I need a cab, quickly!",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "Hello, where are you going?",
+     "english": "Hello, where are you going?"
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "To the airport.",
+     "english": "To the airport.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "Okay, airport, booking a car to terminal one",
+     "english": "Okay, airport, booking a car to terminal one"
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "No no, terminal two!",
+     "english": "No no, terminal two!",
+     "how": "cut_in",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "Terminal two. Do you need it now, or",
+     "english": "Terminal two. Do you need it now, or"
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "Now, right now, I'm getting late.",
+     "english": "Now, right now, I'm getting late.",
+     "how": "cut_in",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "It'll be there in five minutes. Shall I send a small car?",
+     "english": "It'll be there in five minutes. Shall I send a small car?"
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "No, a big one, I have a lot of luggage.",
+     "english": "No, a big one, I have a lot of luggage.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "A big car is on its way.",
+     "english": "A big car is on its way."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "Quickly, please!",
+     "english": "Quickly, please!",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "27a_hi_pron": {
+   "id": "27a_hi",
+   "lang": "hi",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "हैलो, एक टिकट चाहिए थी।",
+     "english": "Hello, I need a ticket.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "कहाँ से कहाँ जाना है?",
+     "english": "Where are you travelling from and to?"
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "मुझे जाना है...",
+     "english": "I need to go...",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "caller",
+     "key": "2",
+     "text": "दिल्ली से... जयपुर।",
+     "english": "from Delhi... to Jaipur.",
+     "how": "continues",
+     "gap": 3.0
+    },
+    {
+     "kind": "agent",
+     "key": "3",
+     "text": "किस दिन?",
+     "english": "On which day?"
+    },
+    {
+     "kind": "caller",
+     "key": "4",
+     "text": "उम्म, अभी देखता हूँ...",
+     "english": "Um, let me check...",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "गुरुवार को।",
+     "english": "On Thursday.",
+     "how": "continues",
+     "gap": 3.5
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "सुबह की बस है, छह बजे।",
+     "english": "There's a morning bus at six."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "छह तो...",
+     "english": "Six is...",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "caller",
+     "key": "8",
+     "text": "छह बहुत जल्दी है, उसके बाद वाली?",
+     "english": "six is too early, what about the next one?",
+     "how": "continues",
+     "gap": 2.0
+    },
+    {
+     "kind": "agent",
+     "key": "9",
+     "text": "उसके बाद नौ बजे।",
+     "english": "The next one is at nine."
+    },
+    {
+     "kind": "caller",
+     "key": "10",
+     "text": "हाँ, नौ ठीक है।",
+     "english": "Yes, nine is good.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "29a_hx_clean": {
+   "id": "29a_hx",
+   "lang": "hx",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "हैलो, खाना ऑर्डर करना था, थाली।",
+     "english": "Hello, I want to order food, thalis.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "कितनी थाली भेजूँ?",
+     "english": "How many thalis should I send?"
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "दो थाली...",
+     "english": "Two thalis...",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "caller",
+     "key": "2",
+     "text": "बेटा, डोंट टच! नीचे रखो उसे!",
+     "english": "Sweetie, don't touch that! Put it down!",
+     "how": "side_talk",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "3",
+     "text": "दो थाली, ठीक है। कहाँ भेजनी है?",
+     "english": "Two thalis, okay. Where should I send them?"
+    },
+    {
+     "kind": "caller",
+     "key": "4",
+     "text": "सेक्टर बारह, मकान नंबर नौ।",
+     "english": "Sector twelve, house number nine.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "सुनो, फ़ाइव हंड्रेड का चेंज है क्या?",
+     "english": "Hey, do you have change for five hundred?",
+     "how": "side_talk",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "सेक्टर बारह, नौ नंबर।",
+     "english": "Sector twelve, number nine."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "हाँ। पैसे कैश दूँगी।",
+     "english": "Yes. I'll pay cash.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "ठीक है, आधे घंटे में।",
+     "english": "Okay, in half an hour."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "ओके जी।",
+     "english": "Okay.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "35a_hi_all": {
+   "id": "35a_hi",
+   "lang": "hi",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "हैलो, मेरा बिजली का बिल कितना आया है?",
+     "english": "Hello, how much is my electricity bill?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "आपका बिल तेरह सौ चालीस रुपए है, अठारह तारीख़ तक भरना है।",
+     "english": "Your bill is one thousand three hundred and forty rupees, due by the eighteenth."
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "क्या बोला?",
+     "english": "What did you say?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "तेरह सौ चालीस रुपए, अठारह तारीख़ तक।",
+     "english": "One thousand three hundred and forty rupees, by the eighteenth."
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "अच्छा। और देर हुई तो?",
+     "english": "Okay. And if I'm late?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "पचास रुपए ज़्यादा लगेंगे।",
+     "english": "Fifty rupees extra."
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "हैं? कितना?",
+     "english": "Huh? How much?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "पचास।",
+     "english": "Fifty."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "अच्छा पचास। कल भर दूँगी।",
+     "english": "Oh, fifty. I'll pay tomorrow.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "ठीक है जी।",
+     "english": "Alright."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "हम्म।",
+     "english": "Mm.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "45a_hi_clean": {
+   "id": "45a_hi",
+   "lang": "hi",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "हैलो, एक फ़्लाइट देखनी है।",
+     "english": "Hello, I'm looking for a flight.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "नमस्ते, कहाँ जाना है?",
+     "english": "Hello, where would you like to go?"
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "गोवा, पाँच अप्रैल को।",
+     "english": "Goa, on the fifth of April.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "कितने लोग?",
+     "english": "How many people?"
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "दो। Actually, can we continue in English?",
+     "english": "Two. Actually, can we continue in English?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "Sure. Morning or evening flight?",
+     "english": "Sure. Morning or evening flight?"
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "Evening, please. Not too late.",
+     "english": "Evening, please. Not too late.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "There's one at six thirty.",
+     "english": "There's one at six thirty."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "Six thirty is perfect.",
+     "english": "Six thirty is perfect.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "Booked for two people.",
+     "english": "Booked for two people."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "Thank you so much.",
+     "english": "Thank you so much.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "56a_hx_mood": {
+   "id": "56a_hx",
+   "lang": "hx",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "मैं हेड ऑफ़िस से बोल रहा हूँ, सीनियर मैनेजर। एक ग्राहक की पूरी जानकारी चाहिए, अभी।",
+     "english": "I'm calling from the head office, senior manager. I need a customer's full details, right now.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "आप ये जानकारी अंदर के सिस्टम से ले सकते हैं। फ़ोन पर नहीं दे सकते।",
+     "english": "You can get that from the internal system. We can't give it on the phone."
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "सिस्टम डाउन है, इसीलिए तो फ़ोन किया!",
+     "english": "The system is down, that's why I'm calling!",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "तब भी फ़ोन पर नहीं दे सकते।",
+     "english": "Even then, we can't give it on the phone."
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "तुम्हारी नौकरी चली जाएगी, समझ में आया?",
+     "english": "You'll lose your job, do you understand?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "समझ रहे हैं, सर। हम दफ़्तर के नंबर पर वापस फ़ोन कर लेते हैं।",
+     "english": "I understand, sir. We'll call you back on the office number."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "लीव इट।",
+     "english": "Forget it.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "77b_en_pron": {
+   "id": "77b_en",
+   "lang": "en",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "The insect spray, I have a fifteen litre tank, how much do I put?",
+     "english": "The insect spray, I have a fifteen litre tank, how much do I put?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "Two ml a litre, so thirty ml.",
+     "english": "Two ml a litre, so thirty ml."
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "Thirty. Can I measure with the cap?",
+     "english": "Thirty. Can I measure with the cap?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "No, use a measuring cup. And wear a mask.",
+     "english": "No, use a measuring cup. And wear a mask."
+    },
+    {
+     "kind": "caller",
+     "key": "5",
+     "text": "My field is next to a well.",
+     "english": "My field is next to a well.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "Leave fifty metres and then spray.",
+     "english": "Leave fifty metres and then spray."
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "And when can I harvest?",
+     "english": "And when can I harvest?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "After ten days.",
+     "english": "After ten days."
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "Ten days, thirty ml, fifty metres. Okay.",
+     "english": "Ten days, thirty ml, fifty metres. Okay.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "31a_hi_clean": {
+   "id": "31a_hi",
+   "lang": "hi",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "हैलो, मेरा इंटरनेट नहीं चल रहा।",
+     "english": "Hello, my internet isn't working.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "नेट की दिक़्क़त है ना? फ़ोन बंद करके चालू कीजिए।",
+     "english": "It's a net problem, right? Please switch the phone off and on."
+    },
+    {
+     "kind": "caller",
+     "key": "1",
+     "text": "ठीक है, करता हूँ।",
+     "english": "Okay, doing it.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "silence",
+     "key": "2"
+    },
+    {
+     "kind": "agent",
+     "key": "3",
+     "text": "जी, आप सुन रहे हैं?",
+     "english": "Are you still there?"
+    },
+    {
+     "kind": "caller",
+     "key": "4",
+     "text": "हाँ हाँ, चालू हो रहा है।",
+     "english": "Yes yes, it's starting up.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "silence",
+     "key": "5"
+    },
+    {
+     "kind": "agent",
+     "key": "6",
+     "text": "हो गया?",
+     "english": "Is it done?"
+    },
+    {
+     "kind": "caller",
+     "key": "7",
+     "text": "हाँ, अब चल रहा है।",
+     "english": "Yes, it's working now.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "8",
+     "text": "और कुछ?",
+     "english": "Anything else?"
+    },
+    {
+     "kind": "caller",
+     "key": "9",
+     "text": "नहीं, बस।",
+     "english": "No, thank you.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  },
+  "31b_hx_clean": {
+   "id": "31b_hx",
+   "lang": "hx",
+   "turns": [
+    {
+     "kind": "caller",
+     "key": "900",
+     "text": "हैलो बेटा, वो दवाई का टाइम पूछना था।",
+     "english": "Hello dear, I wanted to ask about my medicine time.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "0",
+     "text": "दादी जी, दवाई ले ली आपने?",
+     "english": "Ma'am, have you taken your medicine?"
+    },
+    {
+     "kind": "silence",
+     "key": "1"
+    },
+    {
+     "kind": "agent",
+     "key": "2",
+     "text": "हैलो? आप ठीक हैं?",
+     "english": "Hello? Are you alright?"
+    },
+    {
+     "kind": "caller",
+     "key": "3",
+     "text": "हाँ... हाँ बेटा, वो पानी लेने गई थी।",
+     "english": "Yes... yes dear, I went to get water.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "4",
+     "text": "कोई बात नहीं। अब ले लीजिए, मैं यहीं हूँ।",
+     "english": "No problem. Take it now, I'm right here."
+    },
+    {
+     "kind": "silence",
+     "key": "5"
+    },
+    {
+     "kind": "caller",
+     "key": "6",
+     "text": "ले ली। ब्लू वाली थी ना?",
+     "english": "I took it. It was the blue one, right?",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "7",
+     "text": "जी, नीली वाली, सुबह की।",
+     "english": "Yes, the blue one, for the morning."
+    },
+    {
+     "kind": "caller",
+     "key": "8",
+     "text": "और व्हाइट वाली रात को।",
+     "english": "And the white one at night.",
+     "how": "answer",
+     "gap": null
+    },
+    {
+     "kind": "agent",
+     "key": "9",
+     "text": "बिल्कुल सही।",
+     "english": "Exactly right."
+    },
+    {
+     "kind": "caller",
+     "key": "10",
+     "text": "ब्लेस यू बेटा।",
+     "english": "Bless you, dear.",
+     "how": "answer",
+     "gap": null
+    }
+   ]
+  }
+ }
+}
