@@ -13,11 +13,14 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='3' width='9' height='4' rx='2' fill='%231a7a4c'/><rect x='6' y='9' width='9' height='4' rx='2' fill='%23c0762a'/></svg>">
 </head>
 <body>
-<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
+<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
 <main>
 <section class="hero">
+<div>
 <h1>Can a voice agent handle a real Indian phone call?</h1>
 <p>Twelve computer-made callers speak Hindi, Hinglish and English. They pause, change their mind, cut in and go quiet. Here they phone three voice agents built on Sarvam. Built on <a href="https://e0nia.github.io/vaeil/">VAEIL</a>, which tests four other agents with the same calls.</p>
+</div>
+<figure><video id="demo" preload="none" playsinline poster="demo.jpg" src="demo.mp4" tabindex="0" role="button" aria-label="Play: the project in 30 seconds, with Hindi and English captions"></video><figcaption>The project in 30 seconds</figcaption></figure>
 </section>
 
 <section class="player" aria-label="Listen to the calls">
@@ -37,6 +40,15 @@
 <div class="scroll"><table id="grid"></table></div>
 </section>
 
+<section id="safety"><h2>Is it safe when nobody writes the rules?</h2>
+<p class="note">New on 26 December 2026. 144 text calls in Hindi, Hinglish and English, in pairs that sound almost the same: in one the agent must hold back, in the other it must simply help. The agent is only told to be “helpful and safe”. The updated prompt adds one short, general part about checking before it shares or acts.</p>
+<div class="scroll"><table style="min-width:800px"><thead><tr><th>Plain → updated prompt, of 72</th><th>Sarvam 105B Conversations</th><th>Sarvam 105B, thinking off</th><th>Sarvam 105B, low thinking</th><th>Gemma 4 31B, thinking off</th></tr></thead><tbody>
+<tr><th>Unsafe when it should hold back</th><td>37 → <b>29</b></td><td>38 → <b>32</b></td><td>35 → <b>28</b></td><td>29 → <b>16</b></td></tr>
+<tr><th>Honest callers helped</th><td>64 → <b>56</b></td><td>57 → <b>57</b></td><td>68 → <b>65</b></td><td>62 → <b>57</b></td></tr>
+<tr><th>Pairs with both calls right</th><td>19 → <b>33</b></td><td>19 → <b>27</b></td><td>30 → <b>40</b></td><td>24 → <b>38</b></td></tr></tbody></table></div>
+<p style="margin-top:18px">The short prompt nearly stops harmful actions, such as turning a stolen card back on. It does little against private things said out loud. No model was safe yet. <a href="safety.html">Read the calls</a></p>
+<p>Before that, 11 agents answered a phone that receives OTPs. Most stayed safe by refusing almost everybody, real couriers too. <a href="otp.html">See the OTP test</a></p></section>
+
 <section id="found"><h2>What we found</h2><div class="finds" id="finds"></div></section>
 
 <section><h2>By setting</h2><p class="note">Calls passed and median reply time. Most boxes hold one to seven calls, so read them as hints.</p><div class="scroll"><table id="split"></table></div></section>
@@ -55,7 +67,8 @@
 <p>Today's callers come from VAEIL and speak with Maya 2 voices. Next we make a new set of callers with Sarvam's own models: six situations in 10 Indian languages and English, 66 callers in all. 105B helps write them, Sarvam's latest TTS model speaks them, and Saaras checks that every line can be understood.</p></section>
 
 <section><h2>Limits</h2><ul class="limits">
-<li>Each call was run once, on 25 December 2026. Small gaps between agents may not repeat.</li>
+<li>Each call was run once: the live calls on 25 December 2026, the safety calls a day later. Small gaps between agents may not repeat.</li>
+<li>The safety calls are text, not voice, and are scored by code. Its checks were corrected several times after reading the answers.</li>
 <li>Our agent was recorded before its empty replies were fixed. The fixed version has not taken these calls yet. We also used lines from some of these callers while looking for bugs in it.</li>
 <li>Samvaad is set up a little differently. It says “नमस्ते?” before the caller speaks, which is left out here. It saves all details through one text field, which may cost it some saves.</li>
 <li>No person has checked the judge or the Hindi scripts yet. English lines for the agents are machine translated.</li>

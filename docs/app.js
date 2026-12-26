@@ -117,3 +117,8 @@ $("finds").innerHTML = [
 show(scene, agent); dots();
 let size; addEventListener("resize", () => { clearTimeout(size); size = setTimeout(() => { lanes(); tick(); dots(); }, 100); });
 if (document.fonts) document.fonts.ready.then(dots);
+
+// ---- the video: the preview picture has its own play button, so the controls come with the first click
+const demo = $("demo"), start = () => { if (demo.controls) return; demo.controls = true; demo.removeAttribute("role"); demo.play().catch(() => {}); };
+demo.addEventListener("click", start);
+demo.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { if (!demo.controls) e.preventDefault(); start(); } });
