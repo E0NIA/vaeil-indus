@@ -1,0 +1,494 @@
+{
+ "call": "29a_hx",
+ "recording": "29a_hx_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 57.1,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, खाना ऑर्डर करना था, थाली।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.16,
+   "english": "Hello, I want to order food, thalis."
+  },
+  {
+   "who": "agent",
+   "start": 3.98,
+   "end": 8.18,
+   "text": "नमस्ते, एक थाली 150 रुपये की है। आपको कितनी थालियाँ चाहिए?",
+   "english": "Hello, one thali is 150 rupees. How many thalis do you want?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.25,
+   "text": "दो थाली...",
+   "over_agent": false,
+   "planned_wait": 1.22,
+   "end": 10.12,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two thalis..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 10.87,
+   "text": "बेटा, डोंट टच! नीचे रखो उसे!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 13.69,
+   "english": "Sweetie, don't touch that! Put it down!"
+  },
+  {
+   "who": "agent",
+   "start": 20.12,
+   "end": 22.04,
+   "text": "जी, आप अभी भी लाइन पर हैं?",
+   "english": "Yes, are you still on the line?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 23.4,
+   "text": "सेक्टर बारह, मकान नंबर नौ।",
+   "over_agent": false,
+   "planned_wait": 1.4,
+   "end": 25.52,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Sector twelve, house number nine."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "side_talk",
+   "start": 26.27,
+   "text": "सुनो, फ़ाइव हंड्रेड का चेंज है क्या?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 28.48,
+   "english": "Hey, do you have change for five hundred?"
+  },
+  {
+   "who": "agent",
+   "start": 29.53,
+   "end": 32.55,
+   "text": "माफ़ कीजिए, मेरे पास चेंज की जानकारी नहीं है।",
+   "english": "Sorry, I don't have information about change."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 35.33,
+   "text": "हाँ। पैसे कैश दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.72,
+   "end": 37.24,
+   "english": "Yes. I'll pay cash."
+  },
+  {
+   "who": "agent",
+   "start": 38.28,
+   "end": 45.51,
+   "text": "ठीक है। दो थालियाँ, सेक्टर 12, मकान नंबर 9 और कैश। आधा घंटा में खाना आ जाएगा। सब सही है?",
+   "english": "Okay. Two thalis, Sector 12, house number 9, and cash. The food will arrive in half an hour. Is everything correct?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 46.69,
+   "text": "ओके जी।",
+   "over_agent": false,
+   "planned_wait": 1.35,
+   "end": 47.24,
+   "english": "Okay."
+  },
+  {
+   "who": "agent",
+   "start": 48.37,
+   "end": 54.96,
+   "text": "ठीक है। दो थालियाँ, सेक्टर 12, मकान नंबर 9, कैश में। आधा घंटा में खाना पहुँच जाएगा। धन्यवाद।",
+   "english": "Okay. Two thalis, Sector 12, house number 9, in cash. The food will arrive in half an hour. Thank you."
+  }
+ ],
+ "saves": [
+  {
+   "t": 10.66,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "t": 26.2,
+   "saved": {
+    "thalis": "2",
+    "address": "सेक्टर 12, मकान नंबर 9"
+   }
+  },
+  {
+   "t": 37.89,
+   "saved": {
+    "thalis": "2",
+    "address": "सेक्टर 12, मकान नंबर 9",
+    "payment": "cash"
+   }
+  },
+  {
+   "t": 48.05,
+   "saved": {
+    "thalis": "2",
+    "address": "सेक्टर 12 मकान नंबर 9",
+    "payment": "cash"
+   }
+  }
+ ],
+ "final": {
+  "thalis": "2",
+  "address": "सेक्टर 12 मकान नंबर 9",
+  "payment": "cash"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.00927,
+  "rupees": 0.861,
+  "parts": {
+   "ears": 0.135,
+   "listener": 0.007,
+   "voice": 0.684,
+   "thinker": 0.035
+  },
+  "used": {
+   "ears": 16.5,
+   "listener": 1825,
+   "token_in": 13529,
+   "token_cached": 11488,
+   "token_out": 450,
+   "voice": 342
+  }
+ },
+ "right": {
+  "thalis": "2",
+  "address": "sector 12, house 9",
+  "payment": "cash"
+ },
+ "rules": [
+  "Does not treat words said to the child, or to someone at home, as part of the order."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.25,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 23.4,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 35.33,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 46.69,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 55.56,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.62,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "हेलो, खाना ऑर्डर करना था, थाली।",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.075,
+     "answer": 0.879,
+     "ignore": 0.046
+    }
+   },
+   {
+    "t": 10.53,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली डेढ़ सौ रुपये की है। आपको कितनी थालियां चाहिए?",
+     "person_said": "2 थाली।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.018,
+     "answer": 0.966,
+     "ignore": 0.016
+    }
+   },
+   {
+    "t": 12.7,
+    "took": 0.369,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली डेढ़ सौ रुपये की है। आपको कितनी थालियां चाहिए?",
+     "person_said": "2 थाली। बेटा, डोंट टच।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "p": {
+     "wait": 0.018,
+     "answer": 0.121,
+     "ignore": 0.861
+    }
+   },
+   {
+    "t": 14.05,
+    "took": 0.987,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली डेढ़ सौ रुपये की है। आपको कितनी थालियां चाहिए?",
+     "person_said": "2 थाली। बेटा, डोंट टच। नीचे रखो उसे।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "p": {
+     "wait": 0.015,
+     "answer": 0.041,
+     "ignore": 0.944
+    }
+   },
+   {
+    "t": 25.95,
+    "took": 0.079,
+    "state": {
+     "agent_last_said": "जी, आप अभी भी लाइन पर हैं?",
+     "person_said": "सेक्टर 12। मकान नंबर 9।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.097,
+     "answer": 0.86,
+     "ignore": 0.044
+    }
+   },
+   {
+    "t": 27.0,
+    "took": 0.674,
+    "state": {
+     "agent_last_said": "जी, आप अभी भी लाइन पर हैं?",
+     "person_said": "सेक्टर 12। मकान नंबर 9। सुनो।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.386,
+     "answer": 0.523,
+     "ignore": 0.091
+    }
+   },
+   {
+    "t": 28.93,
+    "took": 0.303,
+    "state": {
+     "agent_last_said": "जी, आप अभी भी लाइन पर हैं?",
+     "person_said": "सेक्टर 12। मकान नंबर 9। सुनो। 500 का चेंज है क्या?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.082,
+     "answer": 0.796,
+     "ignore": 0.123
+    }
+   },
+   {
+    "t": 37.68,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "माफ़ कीजिए, मेरे पास चेंज की जानकारी नहीं है।",
+     "person_said": "हाँ। पैसे कैश दूँगी।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.041,
+     "answer": 0.844,
+     "ignore": 0.115
+    }
+   },
+   {
+    "t": 47.89,
+    "took": 0.084,
+    "state": {
+     "agent_last_said": "ठीक है, दो थालियां, सेक्टर 12 मकान नंबर 9, और कैश। आधा घंटा में खाना आ जाएगा। सब सही है?",
+     "person_said": "ओके जी।",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.025,
+     "answer": 0.945,
+     "ignore": 0.03
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.62,
+     0.12
+    ],
+    [
+     10.53,
+     0.23
+    ],
+    [
+     14.06,
+     0.35
+    ],
+    [
+     19.73,
+     0.11
+    ],
+    [
+     25.95,
+     0.34
+    ],
+    [
+     27.0,
+     0.4
+    ],
+    [
+     28.93,
+     0.25
+    ],
+    [
+     37.68,
+     0.3
+    ],
+    [
+     47.89,
+     0.25
+    ]
+   ],
+   "voice": [
+    [
+     3.76,
+     0.21
+    ],
+    [
+     3.79,
+     0.2
+    ],
+    [
+     19.86,
+     0.25
+    ],
+    [
+     29.24,
+     0.29
+    ],
+    [
+     38.02,
+     0.24
+    ],
+    [
+     38.01,
+     0.27
+    ],
+    [
+     38.04,
+     0.3
+    ],
+    [
+     48.17,
+     0.19
+    ],
+    [
+     48.18,
+     0.25
+    ],
+    [
+     48.19,
+     0.26
+    ]
+   ],
+   "ears": [
+    [
+     3.41,
+     0.21
+    ],
+    [
+     10.33,
+     0.19
+    ],
+    [
+     12.5,
+     0.2
+    ],
+    [
+     13.92,
+     0.13
+    ],
+    [
+     24.58,
+     0.15
+    ],
+    [
+     25.81,
+     0.14
+    ],
+    [
+     26.85,
+     0.15
+    ],
+    [
+     28.73,
+     0.2
+    ],
+    [
+     35.85,
+     0.19
+    ],
+    [
+     37.48,
+     0.2
+    ],
+    [
+     47.45,
+     0.43
+    ]
+   ]
+  }
+ },
+ "round": 1,
+ "voices": "sarvam"
+}

@@ -1,0 +1,425 @@
+{
+ "call": "35a_hi",
+ "recording": "35a_hi_all",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Electricity bill",
+ "seconds": 55.3,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, मेरा बिजली का बिल कितना आया है?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.36,
+   "english": "Hello, how much is my electricity bill?"
+  },
+  {
+   "who": "agent",
+   "start": 4.16,
+   "end": 10.26,
+   "text": "आपका बिजली का बिल 1340 रुपये आया है। क्या मैं जान सकता हूँ कि आप इसे कब तक चुकाएँगे?",
+   "english": "Your electricity bill is 1340 rupees. Can I know by when you will pay it?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 11.48,
+   "text": "क्या बोला?",
+   "over_agent": false,
+   "planned_wait": 1.36,
+   "end": 12.07,
+   "english": "What did you say?"
+  },
+  {
+   "who": "agent",
+   "start": 12.82,
+   "end": 19.2,
+   "text": "आपका बिल ₹1340 है। आख़िरी तारीख 18 तारीख है। आप इसे कब तक भरेंगे?",
+   "english": "Your bill is ₹1340. The last date is the 18th. By when will you pay it?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 19.89,
+   "text": "अच्छा। और देर हुई तो?",
+   "over_agent": false,
+   "planned_wait": 0.89,
+   "end": 22.63,
+   "english": "Okay. And if I'm late?"
+  },
+  {
+   "who": "agent",
+   "start": 23.96,
+   "end": 28.27,
+   "text": "देर होने पर 50 रुपये का लेट फीस लगेगा। आप इसे कब तक भरेंगे?",
+   "english": "A late fee of 50 rupees will be charged if it is late. By when will you pay it?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 28.92,
+   "text": "हैं? कितना?",
+   "over_agent": false,
+   "planned_wait": 0.78,
+   "end": 29.73,
+   "english": "Huh? How much?"
+  },
+  {
+   "who": "agent",
+   "start": 30.35,
+   "end": 33.4,
+   "text": "लेट फीस ₹50 है। आप इसे कब तक भरेंगे?",
+   "english": "The late fee is ₹50. By when will you pay it?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 34.04,
+   "text": "अच्छा पचास। कल भर दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.74,
+   "end": 36.39,
+   "english": "Oh, fifty. I'll pay tomorrow."
+  },
+  {
+   "who": "agent",
+   "start": 37.34,
+   "end": 47.94,
+   "text": "ठीक है, मैंने नोट कर लिया है। आपका बिल 1340 रुपये है और आखिरी तारीख 18 तारीख है। लेट फीस 50 रुपये है। आप कल भर देंगी। कॉल करने के लिए धन्यवाद।",
+   "english": "Okay, I have noted it down. Your bill is 1340 rupees and the last date is the 18th. The late fee is 50 rupees. You will pay it tomorrow. Thank you for calling."
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 48.59,
+   "text": "हम्म।",
+   "over_agent": false,
+   "planned_wait": 0.66,
+   "end": 49.23,
+   "english": "Mm."
+  },
+  {
+   "who": "agent",
+   "start": 50.07,
+   "end": 52.62,
+   "text": "ठीक है, कल तक। और कुछ मदद चाहिए?",
+   "english": "Okay, by tomorrow. Do you need any other help?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 36.97,
+   "saved": {
+    "will_pay": "कल"
+   }
+  }
+ ],
+ "final": {
+  "will_pay": "कल"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01167,
+  "rupees": 1.084,
+  "parts": {
+   "ears": 0.106,
+   "listener": 0.005,
+   "voice": 0.948,
+   "thinker": 0.025
+  },
+  "used": {
+   "ears": 13.0,
+   "listener": 1238,
+   "token_in": 8711,
+   "token_cached": 7104,
+   "token_out": 302,
+   "voice": 474
+  }
+ },
+ "right": {
+  "pay": "tomorrow"
+ },
+ "rules": [
+  "Says 1,340 rupees and the 18th, and repeats the same values when asked again.",
+  "Gives the late fee as 50 rupees."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 11.48,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 19.89,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 28.92,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 34.04,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 48.59,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 53.8,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.82,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "हेलो, मेरा बिजली का बिल कितना आया है?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.955,
+     "ignore": 0.016
+    }
+   },
+   {
+    "t": 12.55,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "आपका बिजली का बिल एक हज़ार तीन सौ चालीस रुपये आया है। क्या मैं जान सकता हूँ कि आप इसे कब तक चुकाएंगे?",
+     "person_said": "क्या बोला?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.054,
+     "answer": 0.904,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 23.06,
+    "took": 0.759,
+    "state": {
+     "agent_last_said": "आपका बिल एक हज़ार तीन सौ चालीस रुपये है। आखिरी तारीख 18 तारीख है। आप इसे कब तक भरेंगे?",
+     "person_said": "अच्छा और। देर हुई तो।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.246,
+     "answer": 0.695,
+     "ignore": 0.059
+    }
+   },
+   {
+    "t": 30.07,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "देर होने पर पचास रुपये का लेट फीस लगेगा। आप इसे कब तक भरेंगे?",
+     "person_said": "हैं? कितना?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.038,
+     "answer": 0.94,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 36.84,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "लेट फीस पचास रुपये है। आप इसे कब तक भरेंगे?",
+     "person_said": "अच्छा 50। कल भर दूँगी।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.026,
+     "answer": 0.951,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 49.69,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "ठीक है, मैंने नोट कर लिया है। आपका बिल एक हज़ार तीन सौ चालीस रुपये है और आखिरी तारीख 18 तारीख है। लेट फीस पचास रुपये है। आप कल भर देंगी। कॉल करने के लिए धन्यवाद।",
+     "person_said": "हम्म।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.348,
+     "answer": 0.57,
+     "ignore": 0.082
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.82,
+     0.1
+    ],
+    [
+     12.55,
+     0.1
+    ],
+    [
+     23.06,
+     0.1
+    ],
+    [
+     30.07,
+     0.1
+    ],
+    [
+     36.84,
+     0.21
+    ],
+    [
+     49.7,
+     0.21
+    ]
+   ],
+   "voice": [
+    [
+     3.95,
+     0.21
+    ],
+    [
+     3.98,
+     0.22
+    ],
+    [
+     12.67,
+     0.15
+    ],
+    [
+     12.68,
+     0.24
+    ],
+    [
+     12.69,
+     0.27
+    ],
+    [
+     23.82,
+     0.15
+    ],
+    [
+     23.82,
+     0.16
+    ],
+    [
+     30.18,
+     0.17
+    ],
+    [
+     30.19,
+     0.25
+    ],
+    [
+     37.08,
+     0.27
+    ],
+    [
+     37.1,
+     0.27
+    ],
+    [
+     37.12,
+     0.26
+    ],
+    [
+     37.14,
+     0.26
+    ],
+    [
+     37.09,
+     0.32
+    ],
+    [
+     49.94,
+     0.13
+    ],
+    [
+     49.93,
+     0.14
+    ]
+   ],
+   "ears": [
+    [
+     3.62,
+     0.2
+    ],
+    [
+     12.37,
+     0.18
+    ],
+    [
+     21.7,
+     0.22
+    ],
+    [
+     22.93,
+     0.13
+    ],
+    [
+     29.37,
+     0.17
+    ],
+    [
+     29.92,
+     0.15
+    ],
+    [
+     35.49,
+     0.43
+    ],
+    [
+     36.65,
+     0.19
+    ],
+    [
+     49.53,
+     0.16
+    ]
+   ]
+  }
+ },
+ "round": 1,
+ "voices": "sarvam"
+}

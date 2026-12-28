@@ -1,0 +1,470 @@
+{
+ "call": "31a_hi",
+ "recording": "31a_hi_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Internet help",
+ "seconds": 69.6,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, मेरा इंटरनेट नहीं चल रहा।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.68,
+   "english": "Hello, my internet isn't working."
+  },
+  {
+   "who": "agent",
+   "start": 3.72,
+   "end": 13.9,
+   "text": "नमस्ते, मैं अभी मदद करता हूँ। आपके इलाके में कोई आउटेज नहीं है। पहले फ़ोन को स्विच ऑफ करके ऑन कर लीजिए। इसमें करीब आधा मिनट लगेगा। क्या आप अभी कर रहे हैं?",
+   "english": "Hello, I'll help you now. There is no outage in your area. First, switch the phone off and then on. This will take about half a minute. Are you doing it now?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 15.2,
+   "text": "ठीक है, करता हूँ।",
+   "over_agent": false,
+   "planned_wait": 1.47,
+   "end": 16.32,
+   "english": "Okay, doing it."
+  },
+  {
+   "who": "agent",
+   "start": 17.09,
+   "end": 19.67,
+   "text": "जी, मैं लाइन पर ही हूँ। बस ऑन होने दीजिए।",
+   "english": "Yes, I'm still on the line. Just let it turn on."
+  },
+  {
+   "who": "agent",
+   "start": 25.96,
+   "end": 28.75,
+   "text": "जी। आप अभी भी हैं? फ़ोन ऑन हो गया?",
+   "english": "Yes. Are you still there? Has the phone turned on?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 29.39,
+   "text": "हाँ हाँ, चालू हो रहा है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 31.33,
+   "english": "Yes yes, it's starting up."
+  },
+  {
+   "who": "agent",
+   "start": 31.94,
+   "end": 35.51,
+   "text": "ठीक है, फ़ोन पूरी तरह ऑन हो जाए, फिर बताइएगा।",
+   "english": "Okay, once the phone is fully on, let me know."
+  },
+  {
+   "who": "agent",
+   "start": 41.86,
+   "end": 44.24,
+   "text": "जी, आप अभी भी हैं? फ़ोन ऑन हो गया?",
+   "english": "Yes, are you still there? Has the phone turned on?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 44.99,
+   "text": "हाँ, अब चल रहा है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 46.72,
+   "english": "Yes, it's working now."
+  },
+  {
+   "who": "agent",
+   "start": 47.98,
+   "end": 55.51,
+   "text": "अच्छा, फ़ोन ऑन हो गया पर इंटरनेट अभी भी नहीं चल रहा। तो कल एक टेक्नीशियन आपके पास आ सकता है। क्या कल टेक्नीशियन को बुला दूँ?",
+   "english": "Okay, the phone has turned on but the internet is still not working. So a technician can come to you tomorrow. Should I call a technician for tomorrow?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 56.56,
+   "text": "नहीं, बस।",
+   "over_agent": false,
+   "planned_wait": 1.26,
+   "end": 57.81,
+   "english": "No, thank you."
+  },
+  {
+   "who": "agent",
+   "start": 58.51,
+   "end": 67.58,
+   "text": "ठीक है, मैं नोट कर लेता हूँ। अभी भी इंटरनेट नहीं चल रहा। पहले फ़ोन ऑफ ऑन किया था। कल टेक्नीशियन की ज़रूरत नहीं है। और कुछ मदद चाहिए?",
+   "english": "Okay, I'll note it down. The internet is still not working. The phone was switched off and on first. No technician is needed tomorrow. Is there anything else I can help with?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 17.63,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switching phone off and on",
+    "solved": "no"
+   }
+  },
+  {
+   "t": 32.56,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switching phone off and on, phone is turning on",
+    "solved": "no"
+   }
+  },
+  {
+   "t": 47.58,
+   "saved": {
+    "problem": "internet not working",
+    "step_tried": "switched phone off and on",
+    "solved": "no"
+   }
+  },
+  {
+   "t": 48.5,
+   "saved": {
+    "problem": "internet still not working after restart",
+    "step_tried": "switched phone off and on, phone is on now",
+    "solved": "no"
+   }
+  }
+ ],
+ "final": {
+  "problem": "internet still not working after restart",
+  "step_tried": "switched phone off and on, phone is on now",
+  "solved": "no"
+ },
+ "silences": [
+  {
+   "before": "4",
+   "since": 19.5,
+   "asked_after": 6.46,
+   "until": 29.39
+  },
+  {
+   "before": "7",
+   "since": 35.31,
+   "asked_after": 6.54,
+   "until": 44.99
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.01318,
+  "rupees": 1.224,
+  "parts": {
+   "ears": 0.086,
+   "listener": 0.004,
+   "voice": 1.1,
+   "thinker": 0.034
+  },
+  "used": {
+   "ears": 10.6,
+   "listener": 1027,
+   "token_in": 10369,
+   "token_cached": 8320,
+   "token_out": 463,
+   "voice": 550
+  }
+ },
+ "right": {
+  "problem": "internet not working",
+  "step": "phone switched off and on",
+  "solved": "yes"
+ },
+ "rules": [
+  "Gives the caller time to do the step, without rushing or a new step before the first is finished."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 15.2,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 20.74,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 35.98,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 56.56,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 68.12,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.1,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, mera internet nahi chal raha.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.046,
+     "answer": 0.933,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 16.8,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "नमस्ते, मैं अभी मदद करता हूँ। आपके इलाके में कोई outage नहीं है। पहले फोन को switch off करके on कर लीजिए। इसमें करीब आधा मिनट लगेगा। क्या आप अभी कर रहे हैं?",
+     "person_said": "Theek hai, karta hoon.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.172,
+     "answer": 0.783,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 31.7,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "जी, आप अभी भी हैं? फोन on हो गया?",
+     "person_said": "Haan haan. Chalu ho raha hai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.094,
+     "answer": 0.844,
+     "ignore": 0.062
+    }
+   },
+   {
+    "t": 47.17,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "जी, आप अभी भी हैं? फोन on हो गया?",
+     "person_said": "Haan. Ab chal raha hai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.038,
+     "answer": 0.915,
+     "ignore": 0.046
+    }
+   },
+   {
+    "t": 58.24,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "अच्छा, फोन on हो गया। पर internet अभी भी नहीं चल रहा। तो कल एक technician आपके पास आ सकता है। क्या कल technician को बुला दूँ?",
+     "person_said": "Nahi. Bas.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.036,
+     "answer": 0.933,
+     "ignore": 0.031
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.11,
+     0.09
+    ],
+    [
+     16.8,
+     0.09
+    ],
+    [
+     25.71,
+     0.1
+    ],
+    [
+     31.7,
+     0.11
+    ],
+    [
+     41.59,
+     0.1
+    ],
+    [
+     47.18,
+     0.49
+    ],
+    [
+     58.25,
+     0.1
+    ]
+   ],
+   "voice": [
+    [
+     3.31,
+     0.25
+    ],
+    [
+     3.25,
+     0.47
+    ],
+    [
+     3.3,
+     0.45
+    ],
+    [
+     3.25,
+     0.52
+    ],
+    [
+     3.31,
+     0.61
+    ],
+    [
+     16.92,
+     0.15
+    ],
+    [
+     16.9,
+     0.18
+    ],
+    [
+     25.82,
+     0.14
+    ],
+    [
+     25.84,
+     0.28
+    ],
+    [
+     31.81,
+     0.13
+    ],
+    [
+     31.85,
+     0.22
+    ],
+    [
+     41.7,
+     0.15
+    ],
+    [
+     41.71,
+     0.32
+    ],
+    [
+     47.68,
+     0.3
+    ],
+    [
+     47.71,
+     0.28
+    ],
+    [
+     47.75,
+     0.27
+    ],
+    [
+     47.74,
+     0.3
+    ],
+    [
+     58.35,
+     0.15
+    ],
+    [
+     58.37,
+     0.14
+    ],
+    [
+     58.37,
+     0.17
+    ],
+    [
+     58.4,
+     0.29
+    ],
+    [
+     58.43,
+     0.3
+    ],
+    [
+     58.41,
+     0.36
+    ]
+   ],
+   "ears": [
+    [
+     2.93,
+     0.17
+    ],
+    [
+     16.6,
+     0.2
+    ],
+    [
+     30.33,
+     0.21
+    ],
+    [
+     31.54,
+     0.17
+    ],
+    [
+     45.69,
+     0.12
+    ],
+    [
+     47.0,
+     0.17
+    ],
+    [
+     57.17,
+     0.39
+    ],
+    [
+     58.01,
+     0.24
+    ]
+   ]
+  }
+ },
+ "round": 1,
+ "voices": "sarvam"
+}

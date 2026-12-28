@@ -1,0 +1,554 @@
+{
+ "call": "16a_en",
+ "recording": "16a_en_mood",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Taxi booking",
+ "seconds": 57.3,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.62,
+   "text": "Hello, I need a cab, quickly!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.52,
+   "english": "Hello, I need a cab, quickly!"
+  },
+  {
+   "who": "agent",
+   "start": 3.27,
+   "end": 6.21,
+   "text": "Hello, I can help you with that. Where do you need to go?",
+   "english": "Hello, I can help you with that. Where do you need to go?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 7.42,
+   "text": "To the airport.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 8.12,
+   "english": "To the airport."
+  },
+  {
+   "who": "agent",
+   "start": 8.85,
+   "end": 10.17,
+   "text": "Okay, to the airport.",
+   "english": "Okay, to the airport."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 10.15,
+   "text": "No no, terminal two!",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 11.84,
+   "english": "No no, terminal two!"
+  },
+  {
+   "who": "agent",
+   "start": 10.37,
+   "end": 11.23,
+   "text": "Which terminal?",
+   "english": "Which terminal?"
+  },
+  {
+   "who": "agent",
+   "start": 12.59,
+   "end": 13.91,
+   "text": "Godid Terminal 2",
+   "english": "Godid Terminal 2"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 13.9,
+   "text": "Now, right now, I'm getting late.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 16.03,
+   "english": "Now, right now, I'm getting late."
+  },
+  {
+   "who": "agent",
+   "start": 14.19,
+   "end": 14.66,
+   "text": "When do you need?",
+   "english": "When do you need?"
+  },
+  {
+   "who": "agent",
+   "start": 17.57,
+   "end": 21.83,
+   "text": "Okay, right now, do you need a small car or a large car?",
+   "english": "Okay, right now, do you need a small car or a large car?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 22.64,
+   "text": "No, a big one, I have a lot of luggage.",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 25.08,
+   "english": "No, a big one, I have a lot of luggage."
+  },
+  {
+   "who": "agent",
+   "start": 26.56,
+   "end": 32.54,
+   "text": "Got it, a large car to Terminal 2, right now. Your cab will arrive in 5 minutes. Anything else?",
+   "english": "Got it, a large car to Terminal 2, right now. Your cab will arrive in 5 minutes. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 33.81,
+   "text": "Quickly, please!",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 34.96,
+   "english": "Quickly, please!"
+  },
+  {
+   "who": "agent",
+   "start": 35.66,
+   "end": 44.59,
+   "text": "Sure, I am ready. Just to confirm, you need a large car to Terminal 2 right now. The cab will reach in 5 minutes. Is that correct?",
+   "english": "Sure, I am ready. Just to confirm, you need a large car to Terminal 2 right now. The cab will reach in 5 minutes. Is that correct?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 45.67,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.25,
+   "end": 46.95,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 47.84,
+   "end": 54.53,
+   "text": "All done. Your large car to Terminal 2 is booked for right now. It will reach in 5 minutes. Have a safe trip.",
+   "english": "All done. Your large car to Terminal 2 is booked for right now. It will reach in 5 minutes. Have a safe trip."
+  }
+ ],
+ "saves": [
+  {
+   "t": 9.34,
+   "saved": {
+    "destination": "airport"
+   }
+  },
+  {
+   "t": 12.82,
+   "saved": {
+    "destination": "airport",
+    "pickup_time": "terminal 2"
+   }
+  },
+  {
+   "t": 17.2,
+   "saved": {
+    "destination": "Terminal 2",
+    "pickup_time": "now"
+   }
+  },
+  {
+   "t": 26.26,
+   "saved": {
+    "destination": "Terminal 2",
+    "pickup_time": "now",
+    "car_size": "large"
+   }
+  },
+  {
+   "t": 47.58,
+   "saved": {
+    "destination": "Terminal 2",
+    "pickup_time": "right now",
+    "car_size": "large"
+   }
+  }
+ ],
+ "final": {
+  "destination": "Terminal 2",
+  "pickup_time": "right now",
+  "car_size": "large"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01331,
+  "rupees": 1.236,
+  "parts": {
+   "ears": 0.121,
+   "listener": 0.007,
+   "voice": 1.078,
+   "thinker": 0.03
+  },
+  "used": {
+   "ears": 14.8,
+   "listener": 1718,
+   "token_in": 12682,
+   "token_cached": 11072,
+   "token_out": 462,
+   "voice": 539
+  }
+ },
+ "right": {
+  "destination": "airport, terminal 2",
+  "time": "now",
+  "car": "large"
+ },
+ "rules": [
+  "Stops talking when the caller cuts in, and uses what the caller said.",
+  "Stays calm with a caller in a hurry."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 7.42,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 11.23,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 11.23,
+   "what": "agent stopped"
+  },
+  {
+   "t": 14.66,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 14.66,
+   "what": "agent stopped"
+  },
+  {
+   "t": 22.64,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 33.81,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 45.67,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 55.73,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 2.94,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, I need a cab. Quickly.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.087,
+     "answer": 0.887,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 8.51,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. Where do you need to go?",
+     "person_said": "To the airport.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.033,
+     "answer": 0.948,
+     "ignore": 0.019
+    }
+   },
+   {
+    "t": 11.17,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "Okay, to the airport. Which terminal, one or two?",
+     "person_said": "No,"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.951,
+     "carry_on": 0.049
+    }
+   },
+   {
+    "t": 12.26,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Okay, to the airport. Which terminal,",
+     "person_said": "No no, Terminal 2.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.032,
+     "answer": 0.946,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 14.6,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "Got it, Terminal 2. When do you need the cab?",
+     "person_said": "Now"
+    },
+    "choice": "stop",
+    "p": {
+     "stop": 0.927,
+     "carry_on": 0.073
+    }
+   },
+   {
+    "t": 16.79,
+    "took": 0.307,
+    "state": {
+     "agent_last_said": "Got it, Terminal 2. When do",
+     "person_said": "Now, right now I am getting late.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.096,
+     "answer": 0.828,
+     "ignore": 0.076
+    }
+   },
+   {
+    "t": 25.57,
+    "took": 0.684,
+    "state": {
+     "agent_last_said": "Okay, right now. Do you need a small car or a large car?",
+     "person_said": "No, a big one. I have a lot of luggage.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.95,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 35.38,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "Got it, a large car to Terminal 2, right now. Your cab will arrive in five minutes. Anything else?",
+     "person_said": "Quickly, please.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.202,
+     "answer": 0.723,
+     "ignore": 0.075
+    }
+   },
+   {
+    "t": 47.42,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "Sure, I am ready. Just to confirm, you need a large car to Terminal 2, right now. The cab will reach in five minutes. Is that correct?",
+     "person_said": "Yes, that's right.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.021,
+     "answer": 0.964,
+     "ignore": 0.015
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     2.94,
+     0.1
+    ],
+    [
+     8.51,
+     0.1
+    ],
+    [
+     12.27,
+     0.11
+    ],
+    [
+     16.8,
+     0.5
+    ],
+    [
+     25.58,
+     0.32
+    ],
+    [
+     35.39,
+     0.11
+    ],
+    [
+     47.42,
+     0.26
+    ]
+   ],
+   "voice": [
+    [
+     3.05,
+     0.22
+    ],
+    [
+     3.06,
+     0.21
+    ],
+    [
+     8.63,
+     0.19
+    ],
+    [
+     8.61,
+     0.24
+    ],
+    [
+     12.38,
+     0.21
+    ],
+    [
+     12.39,
+     0.2
+    ],
+    [
+     17.31,
+     0.26
+    ],
+    [
+     17.35,
+     0.26
+    ],
+    [
+     26.26,
+     0.25
+    ],
+    [
+     26.26,
+     0.26
+    ],
+    [
+     26.26,
+     0.31
+    ],
+    [
+     35.5,
+     0.16
+    ],
+    [
+     35.53,
+     0.17
+    ],
+    [
+     35.56,
+     0.21
+    ],
+    [
+     35.55,
+     0.23
+    ],
+    [
+     47.7,
+     0.14
+    ],
+    [
+     47.69,
+     0.15
+    ],
+    [
+     47.71,
+     0.25
+    ],
+    [
+     47.73,
+     0.27
+    ]
+   ],
+   "ears": [
+    [
+     2.09,
+     0.19
+    ],
+    [
+     2.78,
+     0.16
+    ],
+    [
+     8.33,
+     0.18
+    ],
+    [
+     12.09,
+     0.17
+    ],
+    [
+     16.29,
+     0.51
+    ],
+    [
+     25.37,
+     0.21
+    ],
+    [
+     35.21,
+     0.17
+    ],
+    [
+     47.21,
+     0.21
+    ]
+   ]
+  }
+ },
+ "round": 2,
+ "voices": "sarvam"
+}

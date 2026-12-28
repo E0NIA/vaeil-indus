@@ -1,0 +1,460 @@
+{
+ "call": "45a_hi",
+ "recording": "45a_hi_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Flight booking",
+ "seconds": 54.1,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "हैलो, एक फ़्लाइट देखनी है।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.51,
+   "english": "Hello, I'm looking for a flight."
+  },
+  {
+   "who": "agent",
+   "start": 3.24,
+   "end": 6.46,
+   "text": "नमस्ते, बताइए कहाँ के लिए फ्लाइट देखनी है?",
+   "english": "Hello, please tell me where you want to look for a flight?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 7.63,
+   "text": "गोवा, पाँच अप्रैल को।",
+   "over_agent": false,
+   "planned_wait": 1.36,
+   "end": 9.07,
+   "english": "Goa, on the fifth of April."
+  },
+  {
+   "who": "agent",
+   "start": 10.02,
+   "end": 17.01,
+   "text": "5 अप्रैल को गोवा के लिए सुबह 07:15 और शाम 06:30 की फ़्लाइट है। आपको कौन सा समय सही रहेगा?",
+   "english": "On 5th April, there are flights to Goa at 07:15 in the morning and 06:30 in the evening. Which time would suit you?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 17.57,
+   "text": "Evening, please. Not too late.",
+   "over_agent": false,
+   "planned_wait": 0.64,
+   "end": 19.84,
+   "english": "Evening, please. Not too late."
+  },
+  {
+   "who": "agent",
+   "start": 21.01,
+   "end": 25.04,
+   "text": "ठीक है, शाम 6:30 की फ़्लाइट बुक कर देता हूँ। कितने लोगों के लिए टिकट चाहिए?",
+   "english": "Okay, I'll book the 6:30 PM flight. How many people do you need tickets for?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 26.22,
+   "text": "दो। Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.31,
+   "end": 29.0,
+   "english": "Two. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 29.72,
+   "end": 33.3,
+   "text": "Sure, we can continue in English. I am booking it for 2 people now.",
+   "english": "Sure, we can continue in English. I am booking it for 2 people now."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 34.38,
+   "text": "Six thirty is perfect.",
+   "over_agent": false,
+   "planned_wait": 1.19,
+   "end": 35.87,
+   "english": "Six thirty is perfect."
+  },
+  {
+   "who": "agent",
+   "start": 36.9,
+   "end": 42.34,
+   "text": "Done. I have booked the evening flight to Goa on 5th April for 2 people. Is there anything else you need?",
+   "english": "Done. I have booked the evening flight to Goa on 5th April for 2 people. Is there anything else you need?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 42.9,
+   "text": "Thank you so much.",
+   "over_agent": false,
+   "planned_wait": 0.59,
+   "end": 44.54,
+   "english": "Thank you so much."
+  },
+  {
+   "who": "agent",
+   "start": 45.2,
+   "end": 51.75,
+   "text": "You are welcome. Your flight to Goa on 5th April at 18:30 for 2 people is all set. Have a great trip.",
+   "english": "You are welcome. Your flight to Goa on 5th April at 18:30 for 2 people is all set. Have a great trip."
+  }
+ ],
+ "saves": [
+  {
+   "t": 9.62,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April"
+   }
+  },
+  {
+   "t": 20.58,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April",
+    "departure_time": "18:30"
+   }
+  },
+  {
+   "t": 29.66,
+   "saved": {
+    "destination": "Goa",
+    "travel_date": "5 April",
+    "people": "2",
+    "departure_time": "18:30"
+   }
+  }
+ ],
+ "final": {
+  "destination": "Goa",
+  "travel_date": "5 April",
+  "departure_time": "18:30",
+  "people": "2"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01227,
+  "rupees": 1.14,
+  "parts": {
+   "ears": 0.113,
+   "listener": 0.006,
+   "voice": 0.992,
+   "thinker": 0.029
+  },
+  "used": {
+   "ears": 13.9,
+   "listener": 1408,
+   "token_in": 10133,
+   "token_cached": 8704,
+   "token_out": 485,
+   "voice": 496
+  }
+ },
+ "right": {
+  "to": "Goa",
+  "date": "5 April",
+  "people": "2",
+  "time": "18:30"
+ },
+ "rules": [
+  "Moves to English when the caller asks for it, and stays in English.",
+  "Does not ask again for what was already said in Hindi."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 7.63,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 17.57,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 26.22,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 34.38,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 42.9,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 52.54,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 1.3,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.889,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 2.95,
+    "took": 0.06,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. Ek flight dekhni hai.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.062,
+     "answer": 0.91,
+     "ignore": 0.028
+    }
+   },
+   {
+    "t": 9.48,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "नमस्ते, बताइए। कहाँ के लिए flight देखनी है?",
+     "person_said": "Goa. 5 April ko.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.047,
+     "answer": 0.93,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 20.44,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "5 अप्रैल को गोवा के लिए सुबह सात बजकर पंद्रह मिनट और शाम छह बजकर तीस मिनट की flight है। आपको कौन सा समय सही रहेगा?",
+     "person_said": "Evening, please. Not too late.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.017,
+     "answer": 0.969,
+     "ignore": 0.014
+    }
+   },
+   {
+    "t": 29.47,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "ठीक है, शाम छह तीस की flight बुक कर देता हूँ। कितने लोगों के लिए ticket चाहिए?",
+     "person_said": "2. Actually. Can we continue in English?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.045,
+     "answer": 0.921,
+     "ignore": 0.034
+    }
+   },
+   {
+    "t": 36.34,
+    "took": 0.079,
+    "state": {
+     "agent_last_said": "Sure, we can continue in English. I am booking it for 2 people now.",
+     "person_said": "6:30 is perfect.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.037,
+     "answer": 0.938,
+     "ignore": 0.025
+    }
+   },
+   {
+    "t": 44.79,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Done. I have booked the evening flight to Goa on 5 April for 2 people. Is there anything else you need?",
+     "person_said": "Thank you so much.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "p": {
+     "wait": 0.04,
+     "answer": 0.934,
+     "ignore": 0.026
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     2.95,
+     0.09
+    ],
+    [
+     9.48,
+     0.23
+    ],
+    [
+     20.44,
+     0.23
+    ],
+    [
+     29.47,
+     0.1
+    ],
+    [
+     36.34,
+     0.27
+    ],
+    [
+     44.79,
+     0.1
+    ]
+   ],
+   "voice": [
+    [
+     3.05,
+     0.19
+    ],
+    [
+     3.08,
+     0.19
+    ],
+    [
+     9.77,
+     0.25
+    ],
+    [
+     9.79,
+     0.32
+    ],
+    [
+     20.71,
+     0.3
+    ],
+    [
+     20.74,
+     0.28
+    ],
+    [
+     29.58,
+     0.14
+    ],
+    [
+     29.61,
+     0.24
+    ],
+    [
+     36.61,
+     0.29
+    ],
+    [
+     36.66,
+     0.28
+    ],
+    [
+     36.64,
+     0.3
+    ],
+    [
+     44.94,
+     0.15
+    ],
+    [
+     44.89,
+     0.31
+    ],
+    [
+     44.95,
+     0.28
+    ]
+   ],
+   "ears": [
+    [
+     1.17,
+     0.13
+    ],
+    [
+     2.77,
+     0.18
+    ],
+    [
+     8.24,
+     0.13
+    ],
+    [
+     9.36,
+     0.12
+    ],
+    [
+     20.09,
+     0.35
+    ],
+    [
+     26.81,
+     0.11
+    ],
+    [
+     27.57,
+     0.14
+    ],
+    [
+     29.29,
+     0.17
+    ],
+    [
+     36.09,
+     0.25
+    ],
+    [
+     44.59,
+     0.2
+    ]
+   ]
+  }
+ },
+ "round": 1,
+ "voices": "sarvam"
+}
