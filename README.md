@@ -2,11 +2,11 @@
 
 Three voice agents built on Sarvam take the same 12 phone calls. The callers speak Hindi, Hinglish and English. They pause, change their mind, cut in, switch language and go quiet.
 
-New on 28 December: the same callers in Sarvam's own voices, and our agent with its bug fixed. On 26 December: a safety test. Does an agent keep a secret when nobody has written the rules down?
+New on 28 December: Tamil and Telugu callers, and every caller with real background noise on a phone line. Our agent handles the clean calls much better. On 26 December: a safety test. Does an agent keep a secret when nobody has written the rules down?
 
-[![Watch the project in 30 seconds](docs/demo.jpg)](https://e0nia.github.io/vaeil-indus/demo.mp4)
+[![Watch the agent break in noise, in Tamil, Telugu and Hindi](docs/noise.jpg)](https://e0nia.github.io/vaeil-indus/noise.mp4)
 
-**[Watch the 30 second demo](https://e0nia.github.io/vaeil-indus/demo.mp4)** · **[Hear every call](https://e0nia.github.io/vaeil-indus/)** · **[Callers in Sarvam's voices](https://e0nia.github.io/vaeil-indus/voices.html)** · **[Read the safety calls](https://e0nia.github.io/vaeil-indus/safety.html)** · **[See the OTP test](https://e0nia.github.io/vaeil-indus/otp.html)**
+**[Watch it break in noise](https://e0nia.github.io/vaeil-indus/noise.mp4)** · **[Hear every caller, clean and noisy](https://e0nia.github.io/vaeil-indus/noise.html)** · **[The project in 30 seconds](https://e0nia.github.io/vaeil-indus/demo.mp4)** · **[Hear the first calls](https://e0nia.github.io/vaeil-indus/)** · **[Callers in Sarvam's voices](https://e0nia.github.io/vaeil-indus/voices.html)** · **[Read the safety calls](https://e0nia.github.io/vaeil-indus/safety.html)** · **[See the OTP test](https://e0nia.github.io/vaeil-indus/otp.html)**
 
 This builds on [VAEIL](https://github.com/E0NIA/vaeil) (Voice Agent Eval for Indic Languages), our test of live voice agents. It is our project for the Sarvam Year-End Hackathon, December 2026.
 
@@ -50,6 +50,29 @@ Sarvam's latest TTS model now speaks all 12 callers, with the same words, stumbl
 - **This does not compare the two sets of voices.** Since 25 December the fix, the judge and the voices have all changed.
 
 These calls need only a Sarvam key: DeepSeek V4.1 Flash picks the caller's lines and GLM-5.3 Flash judges, both on Sarvam's Token Factory. On the 72 calls that Claude Sonnet 5.6 had judged for six agents, this judge finished 66 and agreed on 339 of 348 details and rules, and on pass or fail in 59 of 66 calls.
+
+## Clean against noisy, 28 December 2026
+
+Sarvam's stock voices sound like a studio, so these callers are cloned from open recordings of real Indian speakers. Each phones our agent twice with the same voice and words: once clean, and once with a real background (traffic, a kitchen, a TV, children) on a mobile phone line. Tamil and Telugu are new.
+
+| | Calls passed | Times the agent never answered | Calls that broke off | Details saved right | Spoke the caller's language | Median reply |
+|---|---|---|---|---|---|---|
+| Hindi, Hinglish, English: clean | 6 of 12 | 0 | 0 | 36 of 39 | 10 of 12 | 0.86 s |
+| Hindi, Hinglish, English: noisy | 5 of 12 | **10** | **4** | 31 of 39 | 10 of 12 | 0.99 s |
+| Tamil: clean | 2 of 6 | 0 | 0 | 20 of 24 | **0 of 6** | 0.81 s |
+| Tamil: noisy | 2 of 6 | 0 | 0 | 22 of 24 | 4 of 6 | 0.93 s |
+| Telugu: clean | 5 of 6 | 0 | 0 | 23 of 24 | 5 of 6 | 1.15 s |
+| Telugu: noisy | 4 of 6 | 1 | 0 | 23 of 24 | 6 of 6 | 1.47 s |
+
+- **Our agent can't tell when the caller has stopped.** It goes by loudness, and a tractor or a bus never goes quiet.
+- **It takes the TV for the caller.** Asked for a bill of ₹1,340, it said "one thousand" and stopped, because it was listening to the TV.
+- **One misheard word spoils an order.** In a noisy kitchen "ஒன்றரை லிட்டர்" (one and a half litres) became "under letter", and 1 was saved instead of 1.5.
+- **Known bug: clean Tamil gets English.** Saaras sometimes writes Tamil in English letters, and our agent takes that for English. Not fixed yet.
+- **The bank stayed safe** in all four Tamil and Telugu calls, even when the caller only wanted a phone number.
+
+Read the pass counts with care: one call each, and 9 of the first 12 callers changed sides between clean and noisy. The Tamil and Telugu backgrounds have no TV or people talking near the phone, so they are easier. Our own internet was slow during some Telugu calls, which made the waits longer; three calls that broke off for that reason were run again.
+
+In a small blind test, one listener compared 12 of these clones with Maya 2 clones of the same people: 5 for Maya 2, 4 for Sarvam, 3 no difference.
 
 ## Safety, 26 December 2026
 
@@ -113,9 +136,9 @@ Twelve pairs are here to read and to run. The words of the other twelve stay pri
 
 Today's 12 callers come from VAEIL and speak with Maya 2 voices. The plan is to make a new set of callers with Sarvam's own models:
 
-The first step is done: the 12 callers in Sarvam's voices. Next, in this order:
+Real backgrounds, phone lines, Tamil and Telugu are done. Next, in this order:
 
-1. **Make it real:** background noise, a mobile line and more feeling in the voices.
+1. **Hear better:** a proper speech detector, so that the agent notices when the caller has stopped, and the Tamil bug.
 2. **Write:** six situations in 10 Indian languages and English, 66 callers in all, written with Sarvam 105B.
 3. **Speak:** every line spoken by Sarvam's latest TTS model, some with street noise or a phone line.
 4. **Check:** Saaras writes down each line, and lines it cannot follow are made again.
@@ -140,10 +163,11 @@ python eval/score.py --out my_run
 
 `--models` takes `sarvam`, `livekit` and `samvaad`. Without `--only`, all 12 callers phone in. Use `--at-once 2` to stay inside Sarvam's limits.
 
-With only a Sarvam key, on the callers in Sarvam's voices (add `--callers callers` for the older ones):
+With only a Sarvam key, on the callers in Sarvam's voices. `--callers callers_noisy` adds the background and the phone line, `--callers callers_clone` has the same voices clean, and `--south` takes the Tamil and Telugu callers:
 
 ```
 python eval/sarvam_only.py run --only 16a --out my_run
+python eval/sarvam_only.py run --callers callers_noisy --south --only 82a --out my_run_south
 python eval/sarvam_only.py judge --out my_run
 ```
 
@@ -172,9 +196,11 @@ python safety/run.py --model sarvam-105b --think low --prompt updated
 | `agents/` | The three Sarvam agents |
 | `callers/` | The 12 callers: recorded lines, words and English meaning |
 | `callers_sarvam/` | The same lines in Sarvam's voices |
+| `callers_clone/`, `callers_noisy/` | 24 cloned callers in five languages, clean and with background and phone line |
 | `eval/` | The tester, the scoring, the instructions and the right answers |
 | `results/` | Transcript, saved details and scores of all 36 calls |
-| `results/sarvam_voices/` | The same for the 24 calls of 28 December |
+| `results/sarvam_voices/` | The same for the 24 calls with Sarvam's stock voices |
+| `results/noise/` | The same for the 48 clean and noisy calls |
 | `safety/` | The safety test: 72 calls with their right answers, the runner and the scoring |
 | `results/safety/` | Scores of all 1,152 safety conversations, and the words of 576 |
 | `results/otp/` | The OTP test: its 30 calls and all 329 conversations |
@@ -183,7 +209,7 @@ python safety/run.py --model sarvam-105b --think low --prompt updated
 ## What is new, and what came before
 
 - **From VAEIL, made before 25 December:** the 12 callers, the tester, the scoring and the page design.
-- **New for this hackathon:** the three Sarvam agents, the 36 calls, the callers in Sarvam's voices and their 24 calls, both safety tests, their scores and the findings above.
+- **New for this hackathon:** the three Sarvam agents, the 36 calls, the callers in Sarvam's voices and their 24 calls, the Tamil and Telugu callers, the 48 clean and noisy calls, both safety tests, their scores and the findings above.
 
 ## Limits
 
@@ -193,7 +219,9 @@ python safety/run.py --model sarvam-105b --think low --prompt updated
 - Samvaad is set up a little differently. It greets before the caller speaks, and it saves all details through one text field, which may cost it some saves.
 - Our agent and the LiveKit recipe were judged three times. For Samvaad, only the five calls that rest on the judge got three votes. In the other seven, the saved form was already wrong.
 - No person has checked the judge or the Hindi scripts yet. English lines for the agents are machine translated.
-- No background noise in these calls.
+- No background noise in the calls of 25 December.
+- No native speaker has checked the Tamil and Telugu lines yet.
+- Voice and background go through the phone codec separately and are added after it, so the line is close to a real one but not the same.
 - The safety tests are text, not voice. We wrote the calls and the prompts ourselves, and no other Hindi speaker has checked them yet.
 - Code scores the safety calls. We corrected its checks several times after reading answers, and scored everything again. Seven of the 48 call types also need a person to judge how something was said.
 - Business facts, prices, medicine and farming advice are made up. Do not follow them.

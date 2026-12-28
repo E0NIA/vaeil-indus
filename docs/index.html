@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='3' width='9' height='4' rx='2' fill='%231a7a4c'/><rect x='6' y='9' width='9' height='4' rx='2' fill='%23c0762a'/></svg>">
 </head>
 <body>
-<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="voices.html">Sarvam voices</a><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
+<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="noise.html">Clean and noisy</a><a href="voices.html">Sarvam voices</a><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
 <main>
 <section class="hero">
 <div>
@@ -39,6 +39,10 @@
 <h3>Every call</h3><p class="note">Pass or fail, with the median reply time in that call. Pick one to hear it.</p>
 <div class="scroll"><table id="grid"></table></div>
 </section>
+
+<section><h2>What does noise do to it?</h2><p class="note">New on 28 December 2026. 24 callers in Tamil, Telugu, Hindi, Hinglish and English phone our agent twice: clean, and with a real background on a phone line.</p>
+<video controls preload="none" playsinline poster="noise.jpg" src="noise.mp4" style="max-width:860px"></video>
+<p>In 12 noisy Hindi, Hinglish and English calls the agent left 10 turns without any answer, and 4 calls broke off. In the clean ones, none. <a href="noise.html">Hear every caller, clean and noisy</a></p></section>
 
 <section><h2>The same callers in Sarvam's voices</h2><p class="note">New on 28 December 2026. Sarvam's latest TTS model speaks all 12 callers, and our agent, with its empty replies fixed, took every call twice.</p><p>It passed 11 of 24, with a median reply of 0.87 s. No reply was empty any more. But Prism ignored some words that were meant for the agent, and the voices are still too clean for a real phone call. <a href="voices.html">Hear the 24 calls</a></p></section>
 
