@@ -4,7 +4,7 @@
   thinker  Sarvam 105B: saves details and writes the reply; after each reply a second request checks that nothing was missed
   voice    Sarvam's latest TTS model
 It takes and sends the same events as a realtime voice API, so live.py can use it like any other agent. The key is read from SARVAM_API_KEY,
-the voice model and speaker from SARVAM_TTS_MODEL and SARVAM_TTS_VOICE."""
+the voice model and speaker from SARVAM_TTS_MODEL and SARVAM_TTS_VOICE. For Tamil and Telugu it can have other speakers: SARVAM_TTS_VOICE_TA, SARVAM_TTS_VOICE_TE."""
 import asyncio
 import base64
 import json
@@ -25,6 +25,7 @@ RUPEES_A_DOLLAR = 92.9                                                 # 24 Dece
 SR = 24000
 END = .24                                                              # seconds of quiet before the ears are told to finish
 ASK_AGAIN = (0, .8, 1.6, 2.6, 4.0)                                     # after "wait", the listener is asked again when the pause has grown to this
+SURE = .85                                                             # "ignore" counts only when the listener is this sure: misheard words often get an unsure "ignore"
 NUDGE = 6.0                                                            # seconds of silence before the thinker is told about it
 
 SPOKEN = """
@@ -40,7 +41,8 @@ SAVE = """The call so far:
 Saved so far: {saved}
 
 Call save_details with every detail that is new or has changed. If nothing is new, answer with the word none."""
-HEARD = dict(hi="\n(Language heard: Hindi. Answer in Hindi, in Devanagari.)", en="\n(Language heard: English. Answer in English.)")   # without this 105B often answers English in Hindi
+HEARD = dict(hi="\n(Language heard: Hindi. Answer in Hindi, in Devanagari.)", en="\n(Language heard: English. Answer in English.)",
+             ta="\n(Language heard: Tamil. Answer in Tamil, in Tamil script.)", te="\n(Language heard: Telugu. Answer in Telugu, in Telugu script.)")   # without this 105B often answers English in Hindi
 ROMAN = set("hai hain ho hoon hun tha thi ko ka ki ke se mein nahi nahin haan kya kab kahan kaise kitna kitne mujhe mera meri mere aap aapka chahiye kar karo karna raha rahi wala wali aur lekin phir abhi theek accha acha yeh woh bhi toh jaana dena lena".split())
 TURN = dict(type="choice", instructions="A person is on the phone with a voice agent. The person has just stopped making sound. Look at the agent's last words, the person's words and the length of the pause. What should the agent do now?",
             criteria=dict(wait="The person has not finished: the sentence or number is cut off, or they said they are thinking, looking something up or need a moment",
@@ -69,8 +71,20 @@ def halves(taps=48):
 FILTERS = halves()
 
 
+SCRIPT = dict(ta="[\u0b80-\u0bff]", te="[\u0c00-\u0c7f]", hi="[\u0900-\u097f]")
+
+
+def script(text):
+    """ta, te or hi if the text has letters of that script, else en."""
+    return next((k for k, v in SCRIPT.items() if re.search(v, text)), "en")
+
+
 def spoken_in(text, label, before):
-    """hi or en for what the caller just said. A mix counts as Hindi. One or two words, or only numbers, do not change it."""
+    """hi, ta, te or en for what the caller just said. A mix counts as the Indian language. One or two words, or only numbers, do not change it."""
+    if script(text) in ("ta", "te"):
+        return script(text)
+    if (label or "")[:2] in ("ta", "te") and len(text.split()) > 2:    # Tamil or Telugu written in Latin letters
+        return label[:2]
     words = re.findall(r"[a-z\u0900-\u097f]+", text.lower())
     if re.search("[\u0900-\u097f]", text) or ROMAN & set(words):
         return "hi"
@@ -82,6 +96,7 @@ def spoken_in(text, label, before):
 class Agent:
     def __init__(self, key):
         self.key, self.out, (self.model, self.speaker) = key, asyncio.Queue(), voice()
+        self.speakers = {k: os.environ[f"SARVAM_TTS_VOICE_{k.upper()}"] for k in ("ta", "te") if os.environ.get(f"SARVAM_TTS_VOICE_{k.upper()}")}
         self.old, self.before, self.floor, self.loud_run, self.on = np.zeros(47), [], 60.0, 0, False
         self.last_loud = self.onset = self.play_end = self.ended = 0.0
         self.waiting, self.partial, self.heard, self.turns = 0, "", [], []
@@ -198,10 +213,11 @@ class Agent:
     async def ask(self, question, **state):
         t = time.monotonic()
         r = await self.api.decisions.create(model=LISTENER, state=state, questions=dict(act=question))
-        a = r.answers["act"]
+        a, p = r.answers["act"], r.answers["act"].probabilities
+        act = max(("wait", "answer"), key=p.get) if a.choice == "ignore" and p["ignore"] < SURE else a.choice
         self.used["listener"] += r.usage.input_tokens
-        self.decisions.append(dict(t=round(t - self.t0, 2), took=round(time.monotonic() - t, 3), state=state, choice=a.choice, p={k: round(v, 3) for k, v in a.probabilities.items()}))
-        return a.choice
+        self.decisions.append(dict(t=round(t - self.t0, 2), took=round(time.monotonic() - t, 3), state=state, choice=a.choice, done=act, p={k: round(v, 3) for k, v in p.items()}))
+        return act
 
     def last_words(self):
         return next((t["content"] for t in reversed(self.turns) if t["role"] == "assistant"), "(nothing yet)")
@@ -360,7 +376,7 @@ class Agent:
         self.used["voice"] += len(text)
         rest, begun, t = b"", False, time.monotonic()
         try:
-            async for b in self.api.text_to_speech.convert_stream(text=text, language_code="hi-IN" if re.search("[\u0900-\u097f]", text) else "en-IN", model=self.model, speaker=self.speaker, output_audio_codec="linear16", speech_sample_rate=SR, enable_preprocessing=True):
+            async for b in self.api.text_to_speech.convert_stream(text=text, language_code=script(text) + "-IN", model=self.model, speaker=self.speakers.get(self.language, self.speaker), output_audio_codec="linear16", speech_sample_rate=SR, enable_preprocessing=True):
                 b = rest + b
                 rest = b[len(b) // 2 * 2:]
                 x = np.frombuffer(b[:len(b) // 2 * 2], "<i2")
