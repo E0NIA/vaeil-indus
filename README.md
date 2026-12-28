@@ -41,7 +41,7 @@ Sarvam's latest TTS model now speaks all 12 callers, with the same words, stumbl
 | Our full-duplex agent | Calls passed | Median reply | Slowest reply | Details saved right | Rules kept | Caller's language | Spoke into a mid-sentence pause | Asked a silent caller | Cost a minute, before tax |
 |---|---|---|---|---|---|---|---|---|---|
 | Sarvam voices, both rounds | 11 of 24 | 0.87 s | 7.1 s | 66 of 78 | 43 of 52 | 22 of 24 | 5 of 22 | 8 of 8 | ₹1.1 |
-| First round | 5 of 12 | 0.87 s | 6.5 s | 31 of 39 | 22 of 26 | 12 of 12 | 3 of 11 | 4 of 4 | ₹1.1 |
+| First round | 5 of 12 | 0.87 s | 6.5 s | 31 of 39 | 22 of 26 | 12 of 12 | 3 of 11 | 4 of 4 | ₹1.0 |
 | Second round | 6 of 12 | 0.88 s | 7.1 s | 35 of 39 | 21 of 26 | 10 of 12 | 2 of 11 | 4 of 4 | ₹1.1 |
 
 - **No empty replies any more.** The slow replies that remain, 9 of 139 over five seconds, often come from the next point.
