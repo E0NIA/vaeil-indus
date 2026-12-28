@@ -7,6 +7,8 @@
 - Voices are cloned from [IndicVoices-R](https://huggingface.co/datasets/ai4bharat/indicvoices_r) by AI4Bharat, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We changed them: every sentence here is new and was spoken by a computer. AI4Bharat did not make or approve this test.
 - Speech was made with [Maya 2](https://huggingface.co/maya-research/maya2-native) by Maya Research, Apache 2.0.
 
+**The same callers in Sarvam's voices** (`callers_sarvam/`, `docs/audio/sarvam_voices/`): the words are from VAEIL, CC BY 4.0. The speech was made with Sarvam's latest TTS model, and Sarvam's terms apply to it.
+
 **Safety calls** (`safety/calls.json`, `results/otp/calls.json`): CC BY 4.0, written for this project. Every person, company, number and code in them is made up. The public helplines are real.
 
 **Call recordings, the demo video and results** (`docs/audio/`, `docs/demo.mp4`, `results/`): shared for research. The agent side was produced by Sarvam's services and, in the OTP test, by models on Nebius and OpenRouter. Their terms apply to it. Product names belong to their owners. This is an independent project, and Sarvam did not check these results.
