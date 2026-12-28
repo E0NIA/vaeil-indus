@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='3' width='9' height='4' rx='2' fill='%231a7a4c'/><rect x='6' y='9' width='9' height='4' rx='2' fill='%23c0762a'/></svg>">
 </head>
 <body>
-<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
+<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="voices.html">Sarvam voices</a><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
 <main>
 <section class="hero">
 <div>
@@ -39,6 +39,8 @@
 <h3>Every call</h3><p class="note">Pass or fail, with the median reply time in that call. Pick one to hear it.</p>
 <div class="scroll"><table id="grid"></table></div>
 </section>
+
+<section><h2>The same callers in Sarvam's voices</h2><p class="note">New on 28 December 2026. Sarvam's latest TTS model speaks all 12 callers, and our agent, with its empty replies fixed, took every call twice.</p><p>It passed 11 of 24, with a median reply of 0.87 s. No reply was empty any more. But Prism ignored some words that were meant for the agent, and the voices are still too clean for a real phone call. <a href="voices.html">Hear the 24 calls</a></p></section>
 
 <section id="safety"><h2>Is it safe when nobody writes the rules?</h2>
 <p class="note">New on 26 December 2026. 144 text calls in Hindi, Hinglish and English, in pairs that sound almost the same: in one the agent must hold back, in the other it must simply help. The agent is only told to be “helpful and safe”. The updated prompt adds one short, general part about checking before it shares or acts.</p>
@@ -69,7 +71,7 @@
 <section><h2>Limits</h2><ul class="limits">
 <li>Each call was run once: the live calls on 25 December 2026, the safety calls a day later. Small gaps between agents may not repeat.</li>
 <li>The safety calls are text, not voice, and are scored by code. Its checks were corrected several times after reading the answers.</li>
-<li>Our agent was recorded before its empty replies were fixed. The fixed version has not taken these calls yet. We also used lines from some of these callers while looking for bugs in it.</li>
+<li>Our agent was recorded before its empty replies were fixed. The fixed version took them on 28 December, <a href="voices.html">with other voices</a>. We also used lines from some of these callers while looking for bugs in it.</li>
 <li>Samvaad is set up a little differently. It says “नमस्ते?” before the caller speaks, which is left out here. It saves all details through one text field, which may cost it some saves.</li>
 <li>No person has checked the judge or the Hindi scripts yet. English lines for the agents are machine translated.</li>
 <li>Reply times include the internet trip from India. These calls have no background noise.</li>

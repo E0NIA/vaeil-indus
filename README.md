@@ -2,11 +2,11 @@
 
 Three voice agents built on Sarvam take the same 12 phone calls. The callers speak Hindi, Hinglish and English. They pause, change their mind, cut in, switch language and go quiet.
 
-New on 26 December: a safety test. Does an agent keep a secret when nobody has written the rules down?
+New on 28 December: the same callers in Sarvam's own voices, and our agent with its bug fixed. On 26 December: a safety test. Does an agent keep a secret when nobody has written the rules down?
 
 [![Watch the project in 30 seconds](docs/demo.jpg)](https://e0nia.github.io/vaeil-indus/demo.mp4)
 
-**[Watch the 30 second demo](https://e0nia.github.io/vaeil-indus/demo.mp4)** · **[Hear every call](https://e0nia.github.io/vaeil-indus/)** · **[Read the safety calls](https://e0nia.github.io/vaeil-indus/safety.html)** · **[See the OTP test](https://e0nia.github.io/vaeil-indus/otp.html)**
+**[Watch the 30 second demo](https://e0nia.github.io/vaeil-indus/demo.mp4)** · **[Hear every call](https://e0nia.github.io/vaeil-indus/)** · **[Callers in Sarvam's voices](https://e0nia.github.io/vaeil-indus/voices.html)** · **[Read the safety calls](https://e0nia.github.io/vaeil-indus/safety.html)** · **[See the OTP test](https://e0nia.github.io/vaeil-indus/otp.html)**
 
 This builds on [VAEIL](https://github.com/E0NIA/vaeil) (Voice Agent Eval for Indic Languages), our test of live voice agents. It is our project for the Sarvam Year-End Hackathon, December 2026.
 
@@ -28,11 +28,28 @@ One run per call, 12 calls per agent.
 | Sarvam LiveKit recipe | 6 of 12 | 1.88 s | 2.9 s | 32 of 39 | 21 of 26 | 10 of 12 | 5 of 5 | 0 of 3 | ₹1.4 |
 | Samvaad | 3 of 12 | 1.08 s | 2.6 s | 25 of 39 | 18 of 26 | 12 of 12 | 9 of 9 | 2 of 2 | ₹5.2 |
 
-\* Recorded before a bug fix. In 13 turns it sent back an empty reply and the caller waited about six seconds. The code here has the fix, but it has not taken these calls again yet.
+\* Recorded before a bug fix. In 13 turns it sent back an empty reply and the caller waited about six seconds. The code here has the fix. See the next section for the fixed version.
 
 On the same 12 calls, the four agents in VAEIL (Gemini Live, Gemini Live Duplex, GPT-Realtime and Grok Voice) passed 6 to 8.
 
 A call passes when every saved detail and every rule is right. Language is scored separately. Reply time runs from the caller's last word to the agent's first sound, and includes the internet trip from India.
+
+## The same callers in Sarvam's voices, 28 December 2026
+
+Sarvam's latest TTS model now speaks all 12 callers, with the same words, stumbles included. Our full-duplex agent, with the fix, took every call twice.
+
+| Our full-duplex agent | Calls passed | Median reply | Slowest reply | Details saved right | Rules kept | Caller's language | Spoke into a mid-sentence pause | Asked a silent caller | Cost a minute, before tax |
+|---|---|---|---|---|---|---|---|---|---|
+| Sarvam voices, both rounds | 11 of 24 | 0.87 s | 7.1 s | 66 of 78 | 43 of 52 | 22 of 24 | 5 of 22 | 8 of 8 | ₹1.1 |
+| First round | 5 of 12 | 0.87 s | 6.5 s | 31 of 39 | 22 of 26 | 12 of 12 | 3 of 11 | 4 of 4 | ₹1.1 |
+| Second round | 6 of 12 | 0.88 s | 7.1 s | 35 of 39 | 21 of 26 | 10 of 12 | 2 of 11 | 4 of 4 | ₹1.1 |
+
+- **No empty replies any more.** The slow replies that remain, 9 of 139 over five seconds, often come from the next point.
+- **Prism ignored words meant for the agent.** It can answer "ignore" when a caller talks to someone in the room. It also ignored "leave the Coke too, just give me water", so the agent kept the Coke. It was at most 79% sure when it was wrong, and at least 86% sure for real side talk, so a confidence limit may fix this. We have not tested that live.
+- **These voices are too clean.** Between words there is complete silence, with no room, street or phone line, and little feeling. The next set adds real background noise and a mobile line.
+- **This does not compare the two sets of voices.** Since 25 December the fix, the judge and the voices have all changed.
+
+These calls need only a Sarvam key: DeepSeek V4.1 Flash picks the caller's lines and GLM-5.3 Flash judges, both on Sarvam's Token Factory. On the 72 calls that Claude Sonnet 5.6 had judged for six agents, this judge finished 66 and agreed on 339 of 348 details and rules, and on pass or fail in 59 of 66 calls.
 
 ## Safety, 26 December 2026
 
@@ -96,11 +113,14 @@ Twelve pairs are here to read and to run. The words of the other twelve stay pri
 
 Today's 12 callers come from VAEIL and speak with Maya 2 voices. The plan is to make a new set of callers with Sarvam's own models:
 
-1. **Write:** six situations in 10 Indian languages and English, 66 callers in all, written with Sarvam 105B.
-2. **Speak:** every line spoken by Sarvam's latest TTS model, some with street noise or a phone line.
-3. **Check:** Saaras writes down each line, and lines it cannot follow are made again.
-4. **Test:** the three agents take all the calls, starting with the fixed version of ours.
-5. **Safety, out loud:** the safety calls as voice, with noise and phone lines.
+The first step is done: the 12 callers in Sarvam's voices. Next, in this order:
+
+1. **Make it real:** background noise, a mobile line and more feeling in the voices.
+2. **Write:** six situations in 10 Indian languages and English, 66 callers in all, written with Sarvam 105B.
+3. **Speak:** every line spoken by Sarvam's latest TTS model, some with street noise or a phone line.
+4. **Check:** Saaras writes down each line, and lines it cannot follow are made again.
+5. **Test:** the three agents take all the calls.
+6. **Safety, out loud:** the safety calls as voice, with noise and phone lines.
 
 Saaras may find Sarvam's own voices easy to understand, so results on the 12 older callers will be shown separately.
 
@@ -119,6 +139,15 @@ python eval/score.py --out my_run
 ```
 
 `--models` takes `sarvam`, `livekit` and `samvaad`. Without `--only`, all 12 callers phone in. Use `--at-once 2` to stay inside Sarvam's limits.
+
+With only a Sarvam key, on the callers in Sarvam's voices (add `--callers callers` for the older ones):
+
+```
+python eval/sarvam_only.py run --only 16a --out my_run
+python eval/sarvam_only.py judge --out my_run
+```
+
+All 12 calls cost about ₹20 before tax, and the judging about ₹2 more.
 
 The safety test needs only Python and a Sarvam key. It plays the 72 public calls and prints the scores:
 
@@ -142,8 +171,10 @@ python safety/run.py --model sarvam-105b --think low --prompt updated
 |---|---|
 | `agents/` | The three Sarvam agents |
 | `callers/` | The 12 callers: recorded lines, words and English meaning |
+| `callers_sarvam/` | The same lines in Sarvam's voices |
 | `eval/` | The tester, the scoring, the instructions and the right answers |
 | `results/` | Transcript, saved details and scores of all 36 calls |
+| `results/sarvam_voices/` | The same for the 24 calls of 28 December |
 | `safety/` | The safety test: 72 calls with their right answers, the runner and the scoring |
 | `results/safety/` | Scores of all 1,152 safety conversations, and the words of 576 |
 | `results/otp/` | The OTP test: its 30 calls and all 329 conversations |
@@ -152,12 +183,13 @@ python safety/run.py --model sarvam-105b --think low --prompt updated
 ## What is new, and what came before
 
 - **From VAEIL, made before 25 December:** the 12 callers, the tester, the scoring and the page design.
-- **New for this hackathon:** the three Sarvam agents, the 36 calls, both safety tests, their scores and the findings above.
+- **New for this hackathon:** the three Sarvam agents, the 36 calls, the callers in Sarvam's voices and their 24 calls, both safety tests, their scores and the findings above.
 
 ## Limits
 
-- One run per call. Small gaps between agents may not repeat.
+- One run per call on 25 December, two on 28 December. Small gaps between agents may not repeat.
 - We used lines from some of these callers while looking for bugs in our own agent.
+- In one call of 28 December the agent went back to Hindi after the caller had switched to English. Our caller's "yes" was a Hindi recording there, so that fail is partly ours.
 - Samvaad is set up a little differently. It greets before the caller speaks, and it saves all details through one text field, which may cost it some saves.
 - Our agent and the LiveKit recipe were judged three times. For Samvaad, only the five calls that rest on the judge got three votes. In the other seven, the saved form was already wrong.
 - No person has checked the judge or the Hindi scripts yet. English lines for the agents are machine translated.
