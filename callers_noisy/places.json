@@ -1,0 +1,122 @@
+{
+ "01a_hi_clean": {
+  "background": "Kitchen noise",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "03a_en_clean": {
+  "background": "Traffic",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "15a_hx_clean": {
+  "background": "Family talking",
+  "voice_above_background_db": 12,
+  "weak_signal": false
+ },
+ "16a_en_mood": {
+  "background": "Railway station",
+  "voice_above_background_db": 8,
+  "weak_signal": false
+ },
+ "27a_hi_pron": {
+  "background": "Inside a bus",
+  "voice_above_background_db": 8,
+  "weak_signal": true
+ },
+ "29a_hx_clean": {
+  "background": "Children playing",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "35a_hi_all": {
+  "background": "TV in the room",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "45a_hi_clean": {
+  "background": "Fan or wind",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "56a_hx_mood": {
+  "background": "Traffic",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "77b_en_pron": {
+  "background": "Tractor",
+  "voice_above_background_db": 8,
+  "weak_signal": true
+ },
+ "31a_hi_clean": {
+  "background": "Rain",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "31b_hx_clean": {
+  "background": "Pressure cooker",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "81a_ta_clean": {
+  "background": "Traffic",
+  "voice_above_background_db": 9,
+  "weak_signal": true
+ },
+ "81a_te_clean": {
+  "background": "Traffic",
+  "voice_above_background_db": 9,
+  "weak_signal": true
+ },
+ "82a_ta_clean": {
+  "background": "Kitchen noise",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "82a_te_clean": {
+  "background": "Kitchen noise",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "83a_ta_clean": {
+  "background": "Fan or wind",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "83a_te_clean": {
+  "background": "Fan or wind",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "84a_ta_clean": {
+  "background": "Children playing",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "84a_te_clean": {
+  "background": "Children playing",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "85a_ta_clean": {
+  "background": "Traffic",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "85a_te_clean": {
+  "background": "Traffic",
+  "voice_above_background_db": 10,
+  "weak_signal": false
+ },
+ "86a_ta_clean": {
+  "background": "Pressure cooker",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ },
+ "86a_te_clean": {
+  "background": "Pressure cooker",
+  "voice_above_background_db": 9,
+  "weak_signal": false
+ }
+}
