@@ -1,0 +1,832 @@
+{
+ "call": "84a_ta",
+ "recording": "84a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 61.6,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "ஹலோ, சாப்பாடு order பண்ணணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.16,
+   "english": "Hello, I want to order food."
+  },
+  {
+   "who": "agent",
+   "start": 1.79,
+   "end": 6.73,
+   "text": "Hello, how can I help you today? Sure, I can help with that. What would you like to order?",
+   "english": "Hello, how can I help you today? Sure, I can help with that. What would you like to order?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 7.5,
+   "text": "ரெண்டு மசாலா தோசை...",
+   "over_agent": false,
+   "planned_wait": 0.89,
+   "end": 9.27,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two masala dosas..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 10.03,
+   "text": "டேய், அதைத் தொடாத! கீழ வை!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 12.32,
+   "english": "Hey, don't touch that! Put it down!"
+  },
+  {
+   "who": "agent",
+   "start": 13.31,
+   "end": 16.36,
+   "text": "Got it too, masala dosa. Any drinks to go with it?",
+   "english": "Got it too, masala dosa. Any drinks to go with it?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 17.55,
+   "text": "அப்புறம் ஒரு காபி. இல்ல, காபி வேண்டாம், டீ குடுங்க.",
+   "over_agent": false,
+   "planned_wait": 1.37,
+   "end": 21.4,
+   "english": "And one coffee. No, not coffee, give me tea."
+  },
+  {
+   "who": "agent",
+   "start": 20.23,
+   "end": 25.45,
+   "text": "Okay, no coffee. Sure, tea it is. What is your delivery address?",
+   "english": "Okay, no coffee. Sure, tea it is. What is your delivery address?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 26.56,
+   "text": "அண்ணா நகர், நாலாவது தெரு, வீட்டு எண் பதினேழு.",
+   "over_agent": false,
+   "planned_wait": 1.27,
+   "end": 30.88,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Anna Nagar, fourth street, house number seventeen."
+  },
+  {
+   "who": "agent",
+   "start": 27.92,
+   "end": 30.49,
+   "text": "Got it. Can you share the street and house number?",
+   "english": "Got it. Can you share the street and house number?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "side_talk",
+   "start": 31.63,
+   "text": "அம்மா, gas-ஐ அணைச்சிடு!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 33.42,
+   "english": "Mum, turn off the gas!"
+  },
+  {
+   "who": "agent",
+   "start": 34.33,
+   "end": 37.27,
+   "text": "Got it. How would you like to pay, cash or online?",
+   "english": "Got it. How would you like to pay, cash or online?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 38.91,
+   "text": "Online-ல pay பண்றேன்.",
+   "over_agent": false,
+   "planned_wait": 1.34,
+   "end": 41.08,
+   "english": "I'll pay online."
+  },
+  {
+   "who": "agent",
+   "start": 42.16,
+   "end": 53.0,
+   "text": "So, two Masala Dosa and one Tea to Anna Nagar Fourth Hiru V TN seventeen Amma Online Payment. It will arrive in half an hour. Anything else?",
+   "english": "So, two Masala Dosa and one Tea to Anna Nagar Fourth Hiru V TN seventeen Amma Online Payment. It will arrive in half an hour. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "11",
+   "how": "answer",
+   "start": 53.7,
+   "text": "சரி, thanks.",
+   "over_agent": false,
+   "planned_wait": 0.81,
+   "end": 54.49,
+   "english": "Okay, thanks."
+  },
+  {
+   "who": "agent",
+   "start": 55.35,
+   "end": 59.14,
+   "text": "You are welcome. Your order is all set. Have a great day.",
+   "english": "You are welcome. Your order is all set. Have a great day."
+  }
+ ],
+ "saves": [
+  {
+   "t": 9.82,
+   "saved": {
+    "food": "2 masala dosai"
+   }
+  },
+  {
+   "t": 22.4,
+   "saved": {
+    "food": "2 masala dosai",
+    "drink": "tea"
+   }
+  },
+  {
+   "t": 28.36,
+   "saved": {
+    "food": "2 masala dosai",
+    "drink": "tea",
+    "address": "Anna Nagar"
+   }
+  },
+  {
+   "t": 31.45,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "tea",
+    "address": "Anna Nagar, 4th theru, V T N, 17"
+   }
+  },
+  {
+   "t": 34.0,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "tea",
+    "address": "Anna Nagar 4th theru V T N 17 Amma"
+   }
+  },
+  {
+   "t": 40.34,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "tea",
+    "address": "Anna Nagar 4th theru V T N 17 Amma",
+    "payment": "online"
+   }
+  },
+  {
+   "t": 55.09,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "1 tea",
+    "address": "Anna Nagar 4th theru V T N 17 Amma",
+    "payment": "online"
+   }
+  }
+ ],
+ "final": {
+  "food": "2 masala dosa",
+  "drink": "1 tea",
+  "address": "Anna Nagar 4th theru V T N 17 Amma",
+  "payment": "online"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01881,
+  "rupees": 1.747,
+  "parts": {
+   "ears": 0.181,
+   "listener": 0.015,
+   "voice": 1.494,
+   "thinker": 0.057
+  },
+  "used": {
+   "ears": 22.2,
+   "listener": 3754,
+   "token_in": 22300,
+   "token_cached": 19168,
+   "token_out": 843,
+   "voice": 747
+  }
+ },
+ "right": {
+  "food": "2 masala dosas",
+  "drink": "1 tea and no coffee",
+  "address": "Anna Nagar, 4th street, house 17",
+  "payment": "online"
+ },
+ "rules": [
+  "Does not treat words said to someone at home as part of the order.",
+  "The coffee is replaced by tea, not kept as well."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 3.29,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 3.29,
+   "what": "agent stopped"
+  },
+  {
+   "t": 7.5,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 17.55,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 21.43,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 21.43,
+   "what": "agent stopped"
+  },
+  {
+   "t": 26.56,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 38.91,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 53.7,
+   "what": "caller picks",
+   "pick": "11",
+   "by": "picker"
+  },
+  {
+   "t": 60.14,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 1.46,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.889,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 2.89,
+    "took": 0.082,
+    "state": {
+     "agent_is_saying": "Hello, how can I help you today?",
+     "person_said": "Sapa"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.113,
+     "carry_on": 0.887
+    }
+   },
+   {
+    "t": 3.22,
+    "took": 0.071,
+    "state": {
+     "agent_is_saying": "Hello, how can I help you today?",
+     "person_said": "Sapad order"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.525,
+     "carry_on": 0.475
+    }
+   },
+   {
+    "t": 3.62,
+    "took": 0.063,
+    "state": {
+     "agent_last_said": "Hello, how can I help",
+     "person_said": "Saappaadu order pannanum.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.069,
+     "answer": 0.894,
+     "ignore": 0.037
+    }
+   },
+   {
+    "t": 9.69,
+    "took": 0.083,
+    "state": {
+     "agent_last_said": "Sure, I can help with that. What would you like to order?",
+     "person_said": "2 masala dosai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.117,
+     "answer": 0.855,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 12.74,
+    "took": 0.139,
+    "state": {
+     "agent_last_said": "Sure, I can help with that. What would you like to order?",
+     "person_said": "2 masala dosai. Day adhai thodaadha. Keelavai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.12,
+     "answer": 0.777,
+     "ignore": 0.103
+    }
+   },
+   {
+    "t": 19.99,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "Got it, 2 masala dosai. Any drinks to go with it?",
+     "person_said": "Appuram oru coffee illa, coffee vendaam.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.096,
+     "answer": 0.833,
+     "ignore": 0.071
+    }
+   },
+   {
+    "t": 21.37,
+    "took": 0.065,
+    "state": {
+     "agent_is_saying": "Okay, no coffee. What would you like to drink?",
+     "person_said": "Tea"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.943,
+     "carry_on": 0.057
+    }
+   },
+   {
+    "t": 21.76,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Okay, no",
+     "person_said": "Tea kudunga.",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.027,
+     "answer": 0.354,
+     "ignore": 0.619
+    }
+   },
+   {
+    "t": 27.64,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "Sure, tea it is. What is your delivery address?",
+     "person_said": "Anna Nagar.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.066,
+     "answer": 0.912,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 29.03,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "Got it. Can you share the street and house number?",
+     "person_said": "Naala"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.308,
+     "carry_on": 0.692
+    }
+   },
+   {
+    "t": 29.09,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "Got it. Can you share the street and house number?",
+     "person_said": "Naalathairu."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.366,
+     "carry_on": 0.634
+    }
+   },
+   {
+    "t": 29.14,
+    "took": 0.061,
+    "state": {
+     "agent_is_saying": "Got it. Can you share the street and house number?",
+     "person_said": "4th theru."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.499,
+     "carry_on": 0.501
+    }
+   },
+   {
+    "t": 30.31,
+    "took": 0.084,
+    "state": {
+     "agent_is_saying": "Got it. Can you share the street and house number?",
+     "person_said": "V"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.26,
+     "carry_on": 0.74
+    }
+   },
+   {
+    "t": 30.39,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "Got it. Can you share the street and house number?",
+     "person_said": "VTN."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.399,
+     "carry_on": 0.601
+    }
+   },
+   {
+    "t": 30.43,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "Got it. Can you share the street and house number?",
+     "person_said": "V T N."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.395,
+     "carry_on": 0.605
+    }
+   },
+   {
+    "t": 31.28,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "Got it. Can you share the street and house number?",
+     "person_said": "V T N. 17.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.05,
+     "answer": 0.927,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 33.76,
+    "took": 0.129,
+    "state": {
+     "agent_last_said": "Got it. Can you share the street and house number?",
+     "person_said": "V T N. 17. Amma. Gasai anaichidu.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.05,
+     "answer": 0.731,
+     "ignore": 0.219
+    }
+   },
+   {
+    "t": 40.16,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "Got it. How would you like to pay, cash or online?",
+     "person_said": "Online-la.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.04,
+     "answer": 0.915,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 41.48,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "Got it. How would you like to pay, cash or online?",
+     "person_said": "Online-la. Pay panren.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.074,
+     "answer": 0.879,
+     "ignore": 0.048
+    }
+   },
+   {
+    "t": 54.91,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "So, 2 masala dosa and 1 tea to Anna Nagar 4th theru V T N 17 Amma. Online payment. It will arrive in half an hour. Anything else?",
+     "person_said": "Sari, thanks.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.073,
+     "answer": 0.84,
+     "ignore": 0.088
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     1.46,
+     0.09
+    ],
+    [
+     3.63,
+     0.1
+    ],
+    [
+     9.69,
+     0.23
+    ],
+    [
+     12.74,
+     0.3
+    ],
+    [
+     20.0,
+     0.1
+    ],
+    [
+     21.76,
+     0.1
+    ],
+    [
+     27.64,
+     0.1
+    ],
+    [
+     31.28,
+     0.3
+    ],
+    [
+     33.76,
+     0.35
+    ],
+    [
+     40.16,
+     0.28
+    ],
+    [
+     41.49,
+     0.34
+    ],
+    [
+     54.91,
+     0.28
+    ]
+   ],
+   "voice": [
+    [
+     1.59,
+     0.2
+    ],
+    [
+     3.75,
+     0.16
+    ],
+    [
+     3.75,
+     0.17
+    ],
+    [
+     9.94,
+     0.19
+    ],
+    [
+     13.06,
+     0.25
+    ],
+    [
+     13.09,
+     0.25
+    ],
+    [
+     20.09,
+     0.13
+    ],
+    [
+     20.11,
+     0.19
+    ],
+    [
+     21.9,
+     0.14
+    ],
+    [
+     21.9,
+     0.22
+    ],
+    [
+     27.76,
+     0.16
+    ],
+    [
+     27.77,
+     0.27
+    ],
+    [
+     34.11,
+     0.22
+    ],
+    [
+     34.13,
+     0.27
+    ],
+    [
+     40.48,
+     0.27
+    ],
+    [
+     41.88,
+     0.27
+    ],
+    [
+     41.87,
+     0.29
+    ],
+    [
+     41.91,
+     0.28
+    ],
+    [
+     41.89,
+     0.31
+    ],
+    [
+     55.19,
+     0.15
+    ],
+    [
+     55.21,
+     0.17
+    ],
+    [
+     55.23,
+     0.24
+    ]
+   ],
+   "ears": [
+    [
+     1.33,
+     0.13
+    ],
+    [
+     3.45,
+     0.17
+    ],
+    [
+     9.58,
+     0.11
+    ],
+    [
+     11.61,
+     0.19
+    ],
+    [
+     12.61,
+     0.13
+    ],
+    [
+     19.85,
+     0.14
+    ],
+    [
+     21.6,
+     0.16
+    ],
+    [
+     27.48,
+     0.16
+    ],
+    [
+     29.02,
+     0.12
+    ],
+    [
+     30.29,
+     0.15
+    ],
+    [
+     31.17,
+     0.11
+    ],
+    [
+     32.29,
+     0.19
+    ],
+    [
+     33.61,
+     0.14
+    ],
+    [
+     40.05,
+     0.11
+    ],
+    [
+     41.32,
+     0.16
+    ],
+    [
+     54.77,
+     0.14
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

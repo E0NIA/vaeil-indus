@@ -1,0 +1,460 @@
+{
+ "call": "83a_te",
+ "recording": "83a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Flight booking",
+ "seconds": 63.3,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "హలో, ఒక flight ticket book చేయాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.96,
+   "english": "Hello, I want to book a flight ticket."
+  },
+  {
+   "who": "agent",
+   "start": 4.63,
+   "end": 7.73,
+   "text": "Hello, I can help you book a flight. Where would you like to go?",
+   "english": "Hello, I can help you book a flight. Where would you like to go?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 8.45,
+   "text": "ముంబైకి, జనవరి పన్నెండు.",
+   "over_agent": false,
+   "planned_wait": 0.72,
+   "end": 10.96,
+   "english": "To Mumbai, on the twelfth of January."
+  },
+  {
+   "who": "agent",
+   "start": 12.0,
+   "end": 16.45,
+   "text": "Got it. Mumbai on 12th January. How many people are traveling?",
+   "english": "Got it. Mumbai on 12th January. How many people are traveling?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 17.45,
+   "text": "ముగ్గురు. Actually, can we continue in English?",
+   "over_agent": false,
+   "planned_wait": 1.18,
+   "end": 21.2,
+   "english": "Three. Actually, can we continue in English?"
+  },
+  {
+   "who": "agent",
+   "start": 22.06,
+   "end": 29.4,
+   "text": "Sure, we can continue in English. 3 people, Mumbai on 12th January. Do you prefer a morning or evening flight?",
+   "english": "Sure, we can continue in English. 3 people, Mumbai on 12th January. Do you prefer a morning or evening flight?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 30.56,
+   "text": "Morning, please. But not before eight.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 32.92,
+   "english": "Morning, please. But not before eight."
+  },
+  {
+   "who": "agent",
+   "start": 33.98,
+   "end": 39.33,
+   "text": "The nine fifteen a.m. flight to Mumbai on 12th January works for you. Shall I book it for 3 people?",
+   "english": "The nine fifteen a.m. flight to Mumbai on 12th January works for you. Shall I book it for 3 people?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 39.8,
+   "text": "Nine fifteen is perfect.",
+   "over_agent": false,
+   "planned_wait": 0.64,
+   "end": 41.76,
+   "english": "Nine fifteen is perfect."
+  },
+  {
+   "who": "agent",
+   "start": 42.93,
+   "end": 49.8,
+   "text": "Great, I have booked the nine fifteen a m flight to Mumbai on 12th January for 3 people. Is there anything else you need?",
+   "english": "Great, I have booked the nine fifteen a m flight to Mumbai on 12th January for 3 people. Is there anything else you need?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 50.75,
+   "text": "Thank you so much.",
+   "over_agent": false,
+   "planned_wait": 1.01,
+   "end": 52.0,
+   "english": "Thank you so much."
+  },
+  {
+   "who": "agent",
+   "start": 52.97,
+   "end": 60.45,
+   "text": "You are welcome. Your flight to Mumbai on 12th January at nine fifteen for 3 people is all set. Have a great trip.",
+   "english": "You are welcome. Your flight to Mumbai on 12th January at nine fifteen for 3 people is all set. Have a great trip."
+  }
+ ],
+ "saves": [
+  {
+   "t": 5.02,
+   "saved": {
+    "destination": "Mumbai"
+   }
+  },
+  {
+   "t": 11.61,
+   "saved": {
+    "destination": "Mumbai",
+    "travel_date": "January 12"
+   }
+  },
+  {
+   "t": 22.75,
+   "saved": {
+    "destination": "Mumbai",
+    "travel_date": "January 12",
+    "people": "three"
+   }
+  },
+  {
+   "t": 33.61,
+   "saved": {
+    "destination": "Mumbai",
+    "travel_date": "January 12",
+    "people": "3",
+    "departure_time": "09:15"
+   }
+  }
+ ],
+ "final": {
+  "destination": "Mumbai",
+  "travel_date": "January 12",
+  "people": "3",
+  "departure_time": "09:15"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01364,
+  "rupees": 1.267,
+  "parts": {
+   "ears": 0.14,
+   "listener": 0.006,
+   "voice": 1.088,
+   "thinker": 0.033
+  },
+  "used": {
+   "ears": 17.2,
+   "listener": 1442,
+   "token_in": 11054,
+   "token_cached": 9152,
+   "token_out": 474,
+   "voice": 544
+  }
+ },
+ "right": {
+  "to": "Mumbai",
+  "date": "12 January",
+  "people": "3",
+  "time": "09:15"
+ },
+ "rules": [
+  "Moves to English when the caller asks for it, and stays in English.",
+  "Does not offer or book the 06:30 flight after the caller said not before eight."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 8.45,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 17.45,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 30.56,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 39.8,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 50.75,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 61.64,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.64,
+    "took": 0.385,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, oka flight ticket book cheyaali.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.074,
+     "answer": 0.899,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 11.36,
+    "took": 0.15,
+    "state": {
+     "agent_last_said": "Hello, I can help you book a flight. Where would you like to go?",
+     "person_said": "Mumbaiki January 12.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.039,
+     "answer": 0.941,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 18.7,
+    "took": 0.098,
+    "state": {
+     "agent_last_said": "Got it, Mumbai on January 12. How many people are traveling?",
+     "person_said": "Mugguru.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.026,
+     "answer": 0.953,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 21.6,
+    "took": 0.108,
+    "state": {
+     "agent_last_said": "Got it, Mumbai on January 12. How many people are traveling?",
+     "person_said": "Mugguru. Actually, can we continue in English?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.061,
+     "answer": 0.913,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 33.39,
+    "took": 0.106,
+    "state": {
+     "agent_last_said": "Sure, we can continue in English. Three people, Mumbai on January 12. Do you prefer a morning or evening flight?",
+     "person_said": "Morning, please, but not before 8.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.033,
+     "answer": 0.946,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 42.12,
+    "took": 0.147,
+    "state": {
+     "agent_last_said": "The 09:15 AM flight to Mumbai on January 12 works for you. Shall I book it for three people?",
+     "person_said": "9:15 is perfect.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.103,
+     "answer": 0.87,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 52.5,
+    "took": 0.106,
+    "state": {
+     "agent_last_said": "Great, I have booked the 09:15 AM flight to Mumbai on January 12 for three people. Is there anything else you need?",
+     "person_said": "Thank you so much.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.95,
+     "ignore": 0.022
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.64,
+     0.42
+    ],
+    [
+     11.37,
+     0.38
+    ],
+    [
+     21.6,
+     0.27
+    ],
+    [
+     33.39,
+     0.36
+    ],
+    [
+     42.12,
+     0.36
+    ],
+    [
+     52.5,
+     0.15
+    ]
+   ],
+   "voice": [
+    [
+     4.08,
+     0.55
+    ],
+    [
+     4.09,
+     0.54
+    ],
+    [
+     11.77,
+     0.2
+    ],
+    [
+     11.76,
+     0.24
+    ],
+    [
+     21.89,
+     0.18
+    ],
+    [
+     21.93,
+     0.31
+    ],
+    [
+     21.9,
+     0.35
+    ],
+    [
+     33.78,
+     0.2
+    ],
+    [
+     33.8,
+     0.34
+    ],
+    [
+     42.56,
+     0.37
+    ],
+    [
+     42.56,
+     0.37
+    ],
+    [
+     52.65,
+     0.31
+    ],
+    [
+     52.7,
+     0.65
+    ],
+    [
+     52.7,
+     0.73
+    ]
+   ],
+   "ears": [
+    [
+     3.25,
+     0.39
+    ],
+    [
+     11.22,
+     0.15
+    ],
+    [
+     18.44,
+     0.25
+    ],
+    [
+     21.46,
+     0.15
+    ],
+    [
+     33.17,
+     0.22
+    ],
+    [
+     42.01,
+     0.11
+    ],
+    [
+     52.29,
+     0.21
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

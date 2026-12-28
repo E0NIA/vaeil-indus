@@ -1,0 +1,471 @@
+{
+ "call": "86a_ta",
+ "recording": "86a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Medicine reminder",
+ "seconds": 60.3,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "ஹலோ, மாத்திரை எப்போ சாப்பிடணும்னு கேக்கணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.51,
+   "english": "Hello, I wanted to ask when to take my tablet."
+  },
+  {
+   "who": "agent",
+   "start": 4.25,
+   "end": 10.28,
+   "text": "Good morning. Your blue tablet is due now in the morning. Please take it while I stay on the line. Have you taken it?",
+   "english": "Good morning. Your blue tablet is due now in the morning. Please take it while I stay on the line. Have you taken it?"
+  },
+  {
+   "who": "agent",
+   "start": 16.55,
+   "end": 18.41,
+   "text": "Are you still there? Can you hear me?",
+   "english": "Are you still there? Can you hear me?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 19.0,
+   "text": "சாப்பிட்டேன். நீல மாத்திரை தானே?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 20.92,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 21.62,
+   "end": 27.11,
+   "text": "Yes, the blue tablet is for this morning. Please take it now while I am on the line. Have you taken it?",
+   "english": "Yes, the blue tablet is for this morning. Please take it now while I am on the line. Have you taken it?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 27.88,
+   "text": "சாப்பிட்டேன். நீல மாத்திரை தானே?",
+   "over_agent": false,
+   "planned_wait": 0.95,
+   "end": 29.84,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 30.67,
+   "end": 37.73,
+   "text": "Okay, I have noted that you took the blue tablet this morning. Your white tablet is for the night. I will remind you about that later.",
+   "english": "Okay, I have noted that you took the blue tablet this morning. Your white tablet is for the night. I will remind you about that later."
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 38.88,
+   "text": "வெள்ளை மாத்திரை ராத்திரிக்கு, சரியா?",
+   "over_agent": false,
+   "planned_wait": 1.28,
+   "end": 41.39,
+   "english": "The white tablet is for the night, right?"
+  },
+  {
+   "who": "agent",
+   "start": 42.21,
+   "end": 48.06,
+   "text": "Yes, that is right. The white tablet is for the night. Have you taken it or is it still for later?",
+   "english": "Yes, that is right. The white tablet is for the night. Have you taken it or is it still for later?"
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 48.95,
+   "text": "ரொம்ப நன்றி.",
+   "over_agent": false,
+   "planned_wait": 0.98,
+   "end": 49.84,
+   "english": "Thank you very much."
+  },
+  {
+   "who": "agent",
+   "start": 50.42,
+   "end": 57.74,
+   "text": "You are welcome. I have noted that you took the blue tablet this morning and the white tablet is for the night. Is there anything else you need help with?",
+   "english": "You are welcome. I have noted that you took the blue tablet this morning and the white tablet is for the night. Is there anything else you need help with?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 21.98,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue"
+   }
+  },
+  {
+   "t": 42.7,
+   "saved": {
+    "taken": "no",
+    "morning_tablet": "blue",
+    "night_tablet": "white"
+   }
+  },
+  {
+   "t": 51.05,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue",
+    "night_tablet": "white"
+   }
+  }
+ ],
+ "final": {
+  "taken": "yes",
+  "morning_tablet": "blue",
+  "night_tablet": "white"
+ },
+ "silences": [
+  {
+   "before": "6",
+   "since": 10.11,
+   "asked_after": 6.44,
+   "until": 19.0
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.01987,
+  "rupees": 1.846,
+  "parts": {
+   "ears": 0.102,
+   "listener": 0.006,
+   "voice": 1.71,
+   "thinker": 0.028
+  },
+  "used": {
+   "ears": 12.5,
+   "listener": 1444,
+   "token_in": 10040,
+   "token_cached": 8352,
+   "token_out": 368,
+   "voice": 855
+  }
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [
+  "3"
+ ],
+ "log": [
+  {
+   "t": 11.46,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 27.88,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 38.88,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 48.95,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 58.69,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 1.53,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.889,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 3.88,
+    "took": 0.149,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. Maathirai eppo saappidanumnu ketkanum.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.063,
+     "answer": 0.891,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 21.32,
+    "took": 0.077,
+    "state": {
+     "agent_last_said": "Are you still there? Can you hear me?",
+     "person_said": "Sabde. Neela maathre thaane.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.105,
+     "answer": 0.715,
+     "ignore": 0.18
+    }
+   },
+   {
+    "t": 30.25,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Yes, the blue tablet is for this morning. Please take it now while I am on the line. Have you taken it?",
+     "person_said": "Saappitta neela maathirai thaane.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.146,
+     "answer": 0.764,
+     "ignore": 0.09
+    }
+   },
+   {
+    "t": 40.87,
+    "took": 0.075,
+    "state": {
+     "agent_last_said": "Okay, I have noted that you took the blue tablet this morning. Your white tablet is for the night. I will remind you about that later.",
+     "person_said": "Ulla maathre raathrikku.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.059,
+     "answer": 0.795,
+     "ignore": 0.146
+    }
+   },
+   {
+    "t": 41.85,
+    "took": 0.135,
+    "state": {
+     "agent_last_said": "Okay, I have noted that you took the blue tablet this morning. Your white tablet is for the night. I will remind you about that later.",
+     "person_said": "Ulla maathre raathrikku. Sariya?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.047,
+     "answer": 0.897,
+     "ignore": 0.056
+    }
+   },
+   {
+    "t": 50.17,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Yes, that is right. The white tablet is for the night. Have you taken it, or is it still for later?",
+     "person_said": "Romba nandri.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.065,
+     "answer": 0.721,
+     "ignore": 0.214
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     1.53,
+     0.1
+    ],
+    [
+     3.88,
+     0.18
+    ],
+    [
+     16.29,
+     0.09
+    ],
+    [
+     21.32,
+     0.1
+    ],
+    [
+     30.26,
+     0.26
+    ],
+    [
+     40.87,
+     0.11
+    ],
+    [
+     41.85,
+     0.16
+    ],
+    [
+     50.18,
+     0.1
+    ]
+   ],
+   "voice": [
+    [
+     4.06,
+     0.19
+    ],
+    [
+     4.08,
+     0.3
+    ],
+    [
+     4.11,
+     0.27
+    ],
+    [
+     4.1,
+     0.29
+    ],
+    [
+     16.41,
+     0.14
+    ],
+    [
+     16.39,
+     0.16
+    ],
+    [
+     21.45,
+     0.15
+    ],
+    [
+     21.44,
+     0.18
+    ],
+    [
+     21.47,
+     0.24
+    ],
+    [
+     30.53,
+     0.14
+    ],
+    [
+     30.54,
+     0.2
+    ],
+    [
+     30.57,
+     0.23
+    ],
+    [
+     42.03,
+     0.18
+    ],
+    [
+     42.03,
+     0.25
+    ],
+    [
+     42.06,
+     0.24
+    ],
+    [
+     50.28,
+     0.14
+    ],
+    [
+     50.31,
+     0.14
+    ],
+    [
+     50.33,
+     0.26
+    ]
+   ],
+   "ears": [
+    [
+     1.43,
+     0.1
+    ],
+    [
+     3.74,
+     0.14
+    ],
+    [
+     19.69,
+     0.13
+    ],
+    [
+     21.17,
+     0.15
+    ],
+    [
+     30.13,
+     0.13
+    ],
+    [
+     40.73,
+     0.14
+    ],
+    [
+     41.69,
+     0.16
+    ],
+    [
+     50.05,
+     0.12
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

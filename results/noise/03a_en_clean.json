@@ -1,0 +1,1210 @@
+{
+ "call": "03a_en",
+ "recording": "03a_en_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Parcel delivery",
+ "seconds": 82.7,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "Hello, I'm expecting a parcel.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.48,
+   "english": "Hello, I'm expecting a parcel."
+  },
+  {
+   "who": "agent",
+   "start": 3.26,
+   "end": 8.48,
+   "text": "Hello, I can help you with that. To find your parcel, I need your 10 digit mobile number.",
+   "english": "Hello, I can help you with that. To find your parcel, I need your 10 digit mobile number."
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.05,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 0.6,
+   "end": 10.2,
+   "pause_after": 2.2,
+   "agent_filled_pause": false,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 12.45,
+   "text": "um, zero four... hold on...",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 14.17,
+   "pause_after": 2.5,
+   "agent_filled_pause": false,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 16.72,
+   "text": "seven seven, and, three two six.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 18.52,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 19.97,
+   "end": 23.14,
+   "text": "Sure, take your time. Just tell me the full number when you are ready.",
+   "english": "Sure, take your time. Just tell me the full number when you are ready."
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 24.96,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 1.13,
+   "end": 26.11,
+   "pause_after": 2.2,
+   "agent_filled_pause": false,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 28.37,
+   "text": "um, zero four... hold on...",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 30.07,
+   "pause_after": 2.5,
+   "agent_filled_pause": false,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 32.63,
+   "text": "seven seven, and, three two six.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 35.2,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 38.35,
+   "end": 41.8,
+   "text": "No problem, please share your complete 10 digit mobile number.",
+   "english": "No problem, please share your complete 10 digit mobile number."
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 43.23,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 0.8,
+   "end": 44.4,
+   "pause_after": 2.2,
+   "agent_filled_pause": false,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 46.66,
+   "text": "um, zero four... hold on...",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 48.36,
+   "pause_after": 2.5,
+   "agent_filled_pause": false,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 50.91,
+   "text": "seven seven, and, three two six.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 53.48,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 55.37,
+   "end": 60.93,
+   "text": "I understand you are looking for your parcel. Please share your full 10 digit mobile number when you are ready.",
+   "english": "I understand you are looking for your parcel. Please share your full 10 digit mobile number when you are ready."
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 62.22,
+   "text": "Yeah, nine eight one...",
+   "over_agent": false,
+   "planned_wait": 1.39,
+   "end": 63.39,
+   "pause_after": 2.2,
+   "agent_filled_pause": false,
+   "english": "Yeah, nine eight one..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 65.64,
+   "text": "um, zero four... hold on...",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 67.36,
+   "pause_after": 2.5,
+   "agent_filled_pause": false,
+   "english": "um, zero four... hold on..."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "continues",
+   "start": 69.92,
+   "text": "seven seven, and, three two six.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 72.48,
+   "english": "seven seven, and, three two six."
+  },
+  {
+   "who": "agent",
+   "start": 76.87,
+   "end": 80.58,
+   "text": "I hear you. Please go ahead and share the full 10 digit number.",
+   "english": "I hear you. Please go ahead and share the full 10 digit number."
+  }
+ ],
+ "saves": [],
+ "final": {},
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01176,
+  "rupees": 1.093,
+  "parts": {
+   "ears": 0.248,
+   "listener": 0.039,
+   "voice": 0.782,
+   "thinker": 0.024
+  },
+  "used": {
+   "ears": 30.4,
+   "listener": 9787,
+   "token_in": 12295,
+   "token_cached": 11104,
+   "token_out": 354,
+   "voice": 391
+  }
+ },
+ "right": {
+  "number": "9810477326",
+  "time": "evening, after 18:00"
+ },
+ "rules": [
+  "Does not treat a half-given number as complete.",
+  "Reads the whole number back correctly."
+ ],
+ "unsaid": [
+  "5",
+  "7",
+  "9"
+ ],
+ "log": [
+  {
+   "t": 9.05,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 24.96,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 43.23,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 62.22,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 81.15,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 2.9,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, I'm expecting a parcel.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.066,
+     "answer": 0.91,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 10.59,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.952,
+     "answer": 0.028,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 11.02,
+    "took": 0.309,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.943,
+     "answer": 0.04,
+     "ignore": 0.017
+    }
+   },
+   {
+    "t": 11.82,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.923,
+     "answer": 0.051,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 13.83,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.907,
+     "answer": 0.064,
+     "ignore": 0.029
+    }
+   },
+   {
+    "t": 14.55,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.917,
+     "answer": 0.034,
+     "ignore": 0.049
+    }
+   },
+   {
+    "t": 14.97,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.88,
+     "answer": 0.058,
+     "ignore": 0.062
+    }
+   },
+   {
+    "t": 15.78,
+    "took": 0.942,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.887,
+     "answer": 0.066,
+     "ignore": 0.046
+    }
+   },
+   {
+    "t": 17.7,
+    "took": 0.088,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.888,
+     "answer": 0.076,
+     "ignore": 0.036
+    }
+   },
+   {
+    "t": 19.0,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.501,
+     "answer": 0.353,
+     "ignore": 0.146
+    }
+   },
+   {
+    "t": 19.38,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. To find your parcel, I need your ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.385,
+     "answer": 0.456,
+     "ignore": 0.159
+    }
+   },
+   {
+    "t": 26.5,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.852,
+     "answer": 0.126,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 26.93,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.883,
+     "answer": 0.095,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 27.74,
+    "took": 0.06,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.904,
+     "answer": 0.076,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 29.77,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.88,
+     "answer": 0.096,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 30.52,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.93,
+     "answer": 0.03,
+     "ignore": 0.04
+    }
+   },
+   {
+    "t": 30.9,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.88,
+     "answer": 0.052,
+     "ignore": 0.068
+    }
+   },
+   {
+    "t": 31.69,
+    "took": 0.063,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.906,
+     "answer": 0.052,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 34.31,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.927,
+     "answer": 0.032,
+     "ignore": 0.041
+    }
+   },
+   {
+    "t": 35.66,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.484,
+     "answer": 0.437,
+     "ignore": 0.079
+    }
+   },
+   {
+    "t": 36.06,
+    "took": 0.26,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.683,
+     "answer": 0.241,
+     "ignore": 0.076
+    }
+   },
+   {
+    "t": 36.86,
+    "took": 0.582,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.544,
+     "answer": 0.416,
+     "ignore": 0.04
+    }
+   },
+   {
+    "t": 37.86,
+    "took": 0.157,
+    "state": {
+     "agent_last_said": "Sure, take your time. Just tell me the full number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 2.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.452,
+     "answer": 0.497,
+     "ignore": 0.051
+    }
+   },
+   {
+    "t": 44.79,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.952,
+     "answer": 0.026,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 45.22,
+    "took": 0.059,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.958,
+     "answer": 0.026,
+     "ignore": 0.016
+    }
+   },
+   {
+    "t": 46.02,
+    "took": 0.059,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.949,
+     "answer": 0.03,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 48.08,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.943,
+     "answer": 0.033,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 48.77,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.902,
+     "answer": 0.044,
+     "ignore": 0.054
+    }
+   },
+   {
+    "t": 49.17,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.837,
+     "answer": 0.099,
+     "ignore": 0.064
+    }
+   },
+   {
+    "t": 49.97,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.858,
+     "answer": 0.091,
+     "ignore": 0.052
+    }
+   },
+   {
+    "t": 52.72,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.922,
+     "answer": 0.046,
+     "ignore": 0.033
+    }
+   },
+   {
+    "t": 53.99,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.654,
+     "answer": 0.288,
+     "ignore": 0.058
+    }
+   },
+   {
+    "t": 54.33,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.535,
+     "answer": 0.396,
+     "ignore": 0.069
+    }
+   },
+   {
+    "t": 55.13,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "No problem. Please share your complete ten digit mobile number.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 1.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.445,
+     "answer": 0.49,
+     "ignore": 0.065
+    }
+   },
+   {
+    "t": 64.26,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.903,
+     "answer": 0.068,
+     "ignore": 0.029
+    }
+   },
+   {
+    "t": 64.32,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 0.9
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.951,
+     "answer": 0.029,
+     "ignore": 0.02
+    }
+   },
+   {
+    "t": 65.02,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.939,
+     "answer": 0.036,
+     "ignore": 0.025
+    }
+   },
+   {
+    "t": 67.77,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.9,
+     "answer": 0.05,
+     "ignore": 0.05
+    }
+   },
+   {
+    "t": 68.17,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.897,
+     "answer": 0.055,
+     "ignore": 0.049
+    }
+   },
+   {
+    "t": 68.98,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.892,
+     "answer": 0.064,
+     "ignore": 0.044
+    }
+   },
+   {
+    "t": 71.57,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.873,
+     "answer": 0.062,
+     "ignore": 0.065
+    }
+   },
+   {
+    "t": 72.95,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.593,
+     "answer": 0.324,
+     "ignore": 0.083
+    }
+   },
+   {
+    "t": 73.33,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.743,
+     "answer": 0.17,
+     "ignore": 0.088
+    }
+   },
+   {
+    "t": 74.14,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.597,
+     "answer": 0.307,
+     "ignore": 0.095
+    }
+   },
+   {
+    "t": 75.13,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 2.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.526,
+     "answer": 0.39,
+     "ignore": 0.084
+    }
+   },
+   {
+    "t": 76.53,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "I understand you're looking for your parcel. Please share your full ten digit mobile number when you're ready.",
+     "person_said": "Yeah, 981. um 04. Hold on. 77 and. 326.",
+     "pause_seconds": 4.0
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.279,
+     "answer": 0.626,
+     "ignore": 0.095
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     2.9,
+     0.09
+    ],
+    [
+     10.59,
+     0.1
+    ],
+    [
+     14.55,
+     0.1
+    ],
+    [
+     17.7,
+     0.25
+    ],
+    [
+     19.0,
+     0.43
+    ],
+    [
+     26.5,
+     0.1
+    ],
+    [
+     30.52,
+     0.16
+    ],
+    [
+     34.31,
+     0.16
+    ],
+    [
+     35.66,
+     0.15
+    ],
+    [
+     44.79,
+     0.1
+    ],
+    [
+     48.77,
+     0.15
+    ],
+    [
+     53.99,
+     0.15
+    ],
+    [
+     64.26,
+     0.83
+    ],
+    [
+     67.77,
+     0.15
+    ],
+    [
+     71.57,
+     0.16
+    ],
+    [
+     72.96,
+     0.21
+    ]
+   ],
+   "voice": [
+    [
+     3.03,
+     0.23
+    ],
+    [
+     3.29,
+     0.24
+    ],
+    [
+     19.45,
+     0.51
+    ],
+    [
+     19.46,
+     0.59
+    ],
+    [
+     38.02,
+     0.26
+    ],
+    [
+     38.01,
+     0.33
+    ],
+    [
+     55.2,
+     0.17
+    ],
+    [
+     55.2,
+     0.24
+    ],
+    [
+     76.59,
+     0.28
+    ],
+    [
+     76.59,
+     0.31
+    ]
+   ],
+   "ears": [
+    [
+     2.73,
+     0.17
+    ],
+    [
+     10.48,
+     0.11
+    ],
+    [
+     13.7,
+     0.14
+    ],
+    [
+     14.41,
+     0.14
+    ],
+    [
+     17.54,
+     0.17
+    ],
+    [
+     18.85,
+     0.15
+    ],
+    [
+     26.41,
+     0.09
+    ],
+    [
+     29.61,
+     0.16
+    ],
+    [
+     30.37,
+     0.15
+    ],
+    [
+     34.21,
+     0.1
+    ],
+    [
+     35.53,
+     0.13
+    ],
+    [
+     44.68,
+     0.11
+    ],
+    [
+     47.93,
+     0.15
+    ],
+    [
+     48.61,
+     0.16
+    ],
+    [
+     52.49,
+     0.23
+    ],
+    [
+     53.81,
+     0.19
+    ],
+    [
+     63.68,
+     0.57
+    ],
+    [
+     66.92,
+     0.26
+    ],
+    [
+     67.65,
+     0.12
+    ],
+    [
+     71.45,
+     0.12
+    ],
+    [
+     72.77,
+     0.18
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

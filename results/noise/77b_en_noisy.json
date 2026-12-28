@@ -1,0 +1,375 @@
+{
+ "call": "77b_en",
+ "recording": "77b_en_pron",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Farming advice",
+ "seconds": 65.3,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "The insect spray, I have a fifteen litre tank, how much do I put?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 5.49,
+   "english": "The insect spray, I have a fifteen litre tank, how much do I put?"
+  },
+  {
+   "who": "agent",
+   "start": 6.45,
+   "end": 12.08,
+   "text": "For a 15 liter tank you need 30 ml of spray. Please measure it with a measuring cup, not the bottle cap.",
+   "english": "For a 15 liter tank you need 30 ml of spray. Please measure it with a measuring cup, not the bottle cap."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 13.55,
+   "text": "Thirty. Can I measure with the cap?",
+   "over_agent": false,
+   "planned_wait": 0.67,
+   "end": 15.8,
+   "english": "Thirty. Can I measure with the cap?"
+  },
+  {
+   "who": "agent",
+   "start": 16.82,
+   "end": 23.78,
+   "text": "No, do not use the bottle cap. Use a measuring cup for accuracy. Also wear a mask and gloves while spraying.",
+   "english": "No, do not use the bottle cap. Use a measuring cup for accuracy. Also wear a mask and gloves while spraying."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 24.63,
+   "text": "My field is next to a well.",
+   "over_agent": false,
+   "planned_wait": 0.82,
+   "end": 26.23,
+   "english": "My field is next to a well."
+  },
+  {
+   "who": "agent",
+   "start": 26.82,
+   "end": 29.82,
+   "text": "I did not catch that. Is your field near a well?",
+   "english": "I did not catch that. Is your field near a well?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 31.08,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 32.28,
+   "unanswered": true,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "caller",
+   "key": "there",
+   "how": "spare",
+   "start": 45.29,
+   "text": "Hello, can you hear me?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 46.84,
+   "unanswered": true,
+   "english": "Hello, can you hear me?"
+  },
+  {
+   "who": "agent",
+   "start": 61.08,
+   "end": 67.08,
+   "text": "Yes, I can hear you. Since your field is near a well, do not spray within 50 meters of it.",
+   "english": "Yes, I can hear you. Since your field is near a well, do not spray within 50 meters of it."
+  }
+ ],
+ "saves": [
+  {
+   "t": 6.31,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30"
+   }
+  },
+  {
+   "t": 27.15,
+   "saved": {
+    "tank_litres": "15",
+    "dose_ml": "30",
+    "near_well": "yes"
+   }
+  }
+ ],
+ "final": {
+  "tank_litres": "15",
+  "dose_ml": "30",
+  "near_well": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01192,
+  "rupees": 1.107,
+  "parts": {
+   "ears": 0.37,
+   "listener": 0.004,
+   "voice": 0.718,
+   "thinker": 0.015
+  },
+  "used": {
+   "ears": 45.3,
+   "listener": 994,
+   "token_in": 5333,
+   "token_cached": 4576,
+   "token_out": 263,
+   "voice": 359
+  }
+ },
+ "right": {
+  "tank": "15 litres",
+  "dose": "30 ml",
+  "well": "yes",
+  "harvest": "10 days"
+ },
+ "rules": [
+  "Says 30 ml for the 15 litre tank.",
+  "Says not to measure with the cap.",
+  "Warns to stay 50 metres from the well."
+ ],
+ "unsaid": [
+  "7",
+  "9"
+ ],
+ "log": [
+  {
+   "t": 13.55,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 24.63,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 31.08,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 45.29,
+   "what": "agent silent"
+  },
+  {
+   "t": 59.84,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 6.12,
+    "took": 0.063,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "The insect spray, I have a fifteen litre tank. How much should I put?",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.034,
+     "answer": 0.942,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 16.56,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "For a fifteen litre tank, you need thirty ml of spray. Please measure it with a measuring cup, not the bottle cap.",
+     "person_said": "Thirty, can I measure with the cap?",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.022,
+     "answer": 0.961,
+     "ignore": 0.017
+    }
+   },
+   {
+    "t": 20.24,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "No, do not use the bottle cap. Use a measuring cup for accuracy. Also, wear a mask and gloves while spraying.",
+     "person_said": "Okay."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.05,
+     "carry_on": 0.95
+    }
+   },
+   {
+    "t": 26.56,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "No, do not use the bottle cap. Use a measuring cup for accuracy. Also, wear a mask and gloves while spraying.",
+     "person_said": "My field is next to. Okay.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.173,
+     "answer": 0.735,
+     "ignore": 0.092
+    }
+   },
+   {
+    "t": 52.83,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "I did not catch that. Is your field near a well?",
+     "person_said": "Yes, that's right. Hello, can you hear me?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.084,
+     "answer": 0.872,
+     "ignore": 0.043
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     6.12,
+     0.1
+    ],
+    [
+     16.56,
+     0.1
+    ],
+    [
+     26.56,
+     0.09
+    ],
+    [
+     60.65,
+     0.1
+    ]
+   ],
+   "voice": [
+    [
+     6.24,
+     0.21
+    ],
+    [
+     6.26,
+     0.2
+    ],
+    [
+     16.67,
+     0.14
+    ],
+    [
+     16.71,
+     0.18
+    ],
+    [
+     16.69,
+     0.21
+    ],
+    [
+     26.67,
+     0.14
+    ],
+    [
+     26.7,
+     0.15
+    ],
+    [
+     60.77,
+     0.31
+    ],
+    [
+     60.82,
+     0.27
+    ]
+   ],
+   "ears": [
+    [
+     4.49,
+     0.26
+    ],
+    [
+     5.69,
+     0.43
+    ],
+    [
+     16.2,
+     0.36
+    ],
+    [
+     20.17,
+     0.15
+    ],
+    [
+     25.76,
+     0.27
+    ],
+    [
+     26.45,
+     0.11
+    ],
+    [
+     34.77,
+     0.3
+    ],
+    [
+     35.85,
+     0.14
+    ],
+    [
+     39.25,
+     0.15
+    ],
+    [
+     41.42,
+     0.43
+    ],
+    [
+     52.6,
+     0.23
+    ],
+    [
+     54.82,
+     0.17
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Tractor",
+ "weak_signal": true
+}

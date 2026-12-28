@@ -1,0 +1,499 @@
+{
+ "call": "86a_ta",
+ "recording": "86a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Medicine reminder",
+ "seconds": 71.8,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "ஹலோ, மாத்திரை எப்போ சாப்பிடணும்னு கேக்கணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.48,
+   "then_quiet": true,
+   "english": "Hello, I wanted to ask when to take my tablet."
+  },
+  {
+   "who": "agent",
+   "start": 7.48,
+   "end": 15.63,
+   "text": "இப்போ காலை நேரம். நீங்க நீல நிற மாத்திரையை இப்போ சாப்பிடணும். நான் போனில் இருக்கேன். மாத்திரையை சாப்பிடுங்க. சாப்பிட்டதும் சொல்லுங்க.",
+   "english": "It's morning now. You need to take the blue pill now. I'm on the phone. Take the pill. Tell me once you've taken it."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 16.3,
+   "text": "ஆங்... இருக்கேன். தண்ணி எடுக்கப் போனேன்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 18.84,
+   "english": "Yes... I'm here. I went to get water."
+  },
+  {
+   "who": "agent",
+   "start": 17.75,
+   "end": 24.76,
+   "text": "சரிங்க, பரவாயில்லைங்க. நீல நிற மாத்திரையை இப்போ சாப்பிடுங்க. நான் லைனில் இருக்கேன், சாப்பிட்டதும் சொல்லுங்க.",
+   "english": "Okay, that's fine. Take the blue pill now. I'm on the line, tell me once you've taken it."
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 39.65,
+   "text": "சாப்பிட்டேன். நீல மாத்திரை தானே?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 41.6,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 43.78,
+   "end": 47.61,
+   "text": "ஆமாங்க, நீல மாத்திரை தான் சாப்பிட்டதாக பதிவு பண்ணிக்கிறேன்.",
+   "english": "Yes, I'm recording that you took the blue pill."
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 48.76,
+   "text": "வெள்ளை மாத்திரை ராத்திரிக்கு, சரியா?",
+   "over_agent": false,
+   "planned_wait": 1.28,
+   "end": 51.31,
+   "english": "The white tablet is for the night, right?"
+  },
+  {
+   "who": "agent",
+   "start": 53.19,
+   "end": 58.05,
+   "text": "ராத்திரிக்கு வெள்ளை மாத்திரை தான் சாப்பிடணும். இப்போ நீல மாத்திரை சாப்பிட்டு தான் பதிவு பண்றேன்.",
+   "english": "At night you need to take the white pill. I'm recording now that you took the blue pill."
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 58.95,
+   "text": "ரொம்ப நன்றி.",
+   "over_agent": false,
+   "planned_wait": 0.98,
+   "end": 59.88,
+   "english": "Thank you very much."
+  },
+  {
+   "who": "agent",
+   "start": 62.87,
+   "end": 69.18,
+   "text": "சரிங்க. இன்னிக்கு காலையில நீல மாத்திரையும், ராத்திரி வெள்ளை மாத்திரையும் சாப்பிடணும். வேற ஏதாவது உதவி வேணுமா?",
+   "english": "Okay. Today in the morning you need to take the blue pill, and at night the white pill. Do you need any other help?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 7.99,
+   "saved": {
+    "taken": "no",
+    "morning_tablet": "blue tablet",
+    "night_tablet": "white tablet"
+   }
+  },
+  {
+   "t": 43.7,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue"
+   }
+  },
+  {
+   "t": 53.2,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue",
+    "night_tablet": "white"
+   }
+  }
+ ],
+ "final": {
+  "taken": "yes",
+  "morning_tablet": "blue",
+  "night_tablet": "white"
+ },
+ "silences": [
+  {
+   "before": "3",
+   "since": 3.48,
+   "asked_after": 4.0,
+   "until": 16.3
+  },
+  {
+   "before": "6",
+   "since": 24.65,
+   "asked_after": null,
+   "until": 39.65
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.01843,
+  "rupees": 1.712,
+  "parts": {
+   "ears": 0.28,
+   "listener": 0.006,
+   "voice": 1.396,
+   "thinker": 0.03
+  },
+  "used": {
+   "ears": 34.3,
+   "listener": 1590,
+   "token_in": 10884,
+   "token_cached": 9376,
+   "token_out": 493,
+   "voice": 698
+  }
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 18.68,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 18.68,
+   "what": "agent stopped"
+  },
+  {
+   "t": 25.62,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 48.76,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 58.95,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 70.23,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 1.52,
+    "took": 0.075,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.889,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 7.14,
+    "took": 0.149,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. மாத்திரை எப்போ சாப்பிடணும்னு கேக்குறேன்.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.031,
+     "answer": 0.947,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 17.49,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "இப்போ காலை நேரம். நீங்க நீல நிற மாத்திரையை இப்போ சாப்பிடணும். நான் போனில் இருக்கேன், மாத்திரையை சாப்பிடுங்க. சாப்பிட்டதும் சொல்லுங்க.",
+     "person_said": "ஆ. இருக்கேன்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.276,
+     "answer": 0.597,
+     "ignore": 0.127
+    }
+   },
+   {
+    "t": 18.61,
+    "took": 0.062,
+    "state": {
+     "agent_is_saying": "சரிங்க. மாத்திரையை சாப்பிடுங்க. சாப்பிட்டு முடிச்சதும் சொல்லுங்க.",
+     "person_said": "தள்ளி"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.587,
+     "carry_on": 0.413
+    }
+   },
+   {
+    "t": 19.12,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "சரிங்க.",
+     "person_said": "தள்ளி எடுக்க போனேன்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.108,
+     "answer": 0.672,
+     "ignore": 0.22
+    }
+   },
+   {
+    "t": 43.46,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "பரவாயில்லைங்க. நீல நிற மாத்திரையை இப்போ சாப்பிடுங்க. நான் லைனில் இருக்கேன். சாப்பிட்டதும் சொல்லுங்க.",
+     "person_said": "(The caller has been silent for 6 seconds.) சாப்பிட்டேன், நீல மாத்திரை தானே?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.036,
+     "answer": 0.937,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 52.93,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "ஆமாங்க, நீல மாத்திரைதான். சாப்பிட்டதா பதிவு பண்ணிக்கிறேன்.",
+     "person_said": "உள்ள மாத்திரை ராத்திரிக்கு சரியா?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.041,
+     "answer": 0.93,
+     "ignore": 0.029
+    }
+   },
+   {
+    "t": 62.37,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "ராத்திரிக்கு வெள்ளை மாத்திரைதான் சாப்பிடணும். இப்போ நீல மாத்திரை சாப்பிட்டதா பதிவு பண்றேன்.",
+     "person_said": "ரொம்ப நன்றி.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.027,
+     "answer": 0.943,
+     "ignore": 0.031
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     1.52,
+     0.08
+    ],
+    [
+     7.14,
+     0.16
+    ],
+    [
+     17.5,
+     0.1
+    ],
+    [
+     19.12,
+     0.1
+    ],
+    [
+     39.52,
+     0.11
+    ],
+    [
+     43.47,
+     0.16
+    ],
+    [
+     52.93,
+     0.11
+    ],
+    [
+     62.37,
+     0.25
+    ]
+   ],
+   "voice": [
+    [
+     7.31,
+     0.17
+    ],
+    [
+     7.33,
+     0.21
+    ],
+    [
+     7.37,
+     0.23
+    ],
+    [
+     7.38,
+     0.22
+    ],
+    [
+     17.62,
+     0.13
+    ],
+    [
+     17.6,
+     0.15
+    ],
+    [
+     17.64,
+     0.12
+    ],
+    [
+     19.23,
+     0.12
+    ],
+    [
+     19.24,
+     0.12
+    ],
+    [
+     19.26,
+     0.22
+    ],
+    [
+     19.25,
+     0.23
+    ],
+    [
+     43.65,
+     0.13
+    ],
+    [
+     43.67,
+     0.22
+    ],
+    [
+     53.06,
+     0.13
+    ],
+    [
+     53.16,
+     0.26
+    ],
+    [
+     62.62,
+     0.25
+    ],
+    [
+     62.67,
+     0.23
+    ],
+    [
+     62.66,
+     0.26
+    ]
+   ],
+   "ears": [
+    [
+     1.42,
+     0.11
+    ],
+    [
+     6.97,
+     0.17
+    ],
+    [
+     14.77,
+     0.23
+    ],
+    [
+     16.84,
+     0.15
+    ],
+    [
+     17.34,
+     0.16
+    ],
+    [
+     19.01,
+     0.11
+    ],
+    [
+     24.21,
+     0.16
+    ],
+    [
+     33.74,
+     0.2
+    ],
+    [
+     43.25,
+     0.22
+    ],
+    [
+     52.77,
+     0.16
+    ],
+    [
+     62.24,
+     0.12
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Pressure cooker",
+ "weak_signal": false
+}

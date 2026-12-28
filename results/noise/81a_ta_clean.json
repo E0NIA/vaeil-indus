@@ -1,0 +1,1251 @@
+{
+ "call": "81a_ta",
+ "recording": "81a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Bus ticket",
+ "seconds": 151.5,
+ "ended": "time limit",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "ஹலோ, ஒரு bus ticket வேணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.89,
+   "english": "Hello, I need a bus ticket."
+  },
+  {
+   "who": "agent",
+   "start": 4.23,
+   "end": 8.46,
+   "text": "Hello, sure, I can help you with that. Where do you want to travel from and to?",
+   "english": "Hello, sure, I can help you with that. Where do you want to travel from and to?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.22,
+   "text": "சென்னையிலிருந்து...",
+   "over_agent": false,
+   "planned_wait": 0.88,
+   "end": 10.95,
+   "pause_after": 2.5,
+   "agent_filled_pause": true,
+   "english": "From Chennai..."
+  },
+  {
+   "who": "agent",
+   "start": 11.0,
+   "end": 13.72,
+   "text": "Okay, from Chennai, which city do you want to go to?",
+   "english": "Okay, from Chennai, which city do you want to go to?"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 13.52,
+   "text": "ம்... மதுரைக்கு.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 15.32,
+   "english": "um... to Madurai."
+  },
+  {
+   "who": "agent",
+   "start": 16.16,
+   "end": 20.29,
+   "text": "Got it. From Chennai to Madurai. On which day do you want to travel?",
+   "english": "Got it. From Chennai to Madurai. On which day do you want to travel?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 21.21,
+   "text": "வெள்ளிக்கிழமை... இல்ல இல்ல, சனிக்கிழமை.",
+   "over_agent": false,
+   "planned_wait": 1.01,
+   "end": 24.21,
+   "english": "Friday... no no, Saturday."
+  },
+  {
+   "who": "agent",
+   "start": 25.21,
+   "end": 36.05,
+   "text": "Okay. Saturday from Chennai to Madurai. We have night buses at twenty one hundred hours and twenty two thirty. Both cost nine hundred rupees. Seats are free. Which one would you like?",
+   "english": "Okay. Saturday from Chennai to Madurai. We have night buses at 9 PM and 10:30 PM. Both cost 900 rupees. Seats are free. Which one would you like?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 37.12,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 1.28,
+   "end": 40.08,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 39.23,
+   "end": 47.25,
+   "text": "Sorry, we only it will cost ₹900. We have night buses at 2100 hours and 2230. Which one do you want?",
+   "english": "Sorry, we only it will cost ₹900. We have night buses at 9 PM and 10:30 PM. Which one do you want?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 48.18,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 1.08,
+   "end": 51.16,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 50.23,
+   "end": 59.21,
+   "text": "Sorry, we only have 9. It costs 900 rupees. Our night buses leave at 2100 hours and 2230. Which one should I book?",
+   "english": "Sorry, we only have 9. It costs 900 rupees. Our night buses leave at 9 PM and 10:30 PM. Which one should I book?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 60.27,
+   "text": "சரி, ஒரு seat போடுங்க.",
+   "over_agent": false,
+   "planned_wait": 1.24,
+   "end": 62.4,
+   "english": "Okay, book one seat."
+  },
+  {
+   "who": "agent",
+   "start": 63.23,
+   "end": 72.71,
+   "text": "Done. I have booked one seat for Saturday from Chennai to Madurai. The bus leaves at twenty one hundred hours and costs nine hundred rupees. Is that all?",
+   "english": "Done. I have booked one seat for Saturday from Chennai to Madurai. The bus leaves at 9 PM and costs 900 rupees. Is that all?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 73.61,
+   "text": "இல்ல, இல்ல.",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 75.45,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 76.02,
+   "end": 78.02,
+   "text": "Sure. What else do you need?",
+   "english": "Sure. What else do you need?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 80.65,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 83.61,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 84.4,
+   "end": 92.33,
+   "text": "Sorry, we only have night buses at twenty one hundred hours and twenty two thirty. Both cost nine hundred rupees. Which one do you want?",
+   "english": "Sorry, we only have night buses at 9 PM and 10:30 PM. Both cost 900 rupees. Which one do you want?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 93.3,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 0.99,
+   "end": 96.28,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 97.04,
+   "end": 107.4,
+   "text": "I am sorry, we do not have a ten thirty a m bus. We only have night buses at twenty one hundred hours and twenty two thirty. Both cost nine hundred rupees. Which one should I book?",
+   "english": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 9 PM and 10:30 PM. Both cost 900 rupees. Which one should I book?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 108.26,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 1.04,
+   "end": 111.24,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 112.0,
+   "end": 121.74,
+   "text": "I am sorry, we do not have a ten thirty a m bus. We only have night buses at twenty one hundred hours and twenty two thirty. Both cost nine hundred rupees. Which one should I book?",
+   "english": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 9 PM and 10:30 PM. Both cost 900 rupees. Which one should I book?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 122.9,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 1.2,
+   "end": 125.88,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 125.06,
+   "end": 135.71,
+   "text": "I am sorry, we do not have a ten thirty a m bus. We only have night buses at twenty one hundred hours and twenty two thirty. Both cost nine hundred rupees. Which one should I book?",
+   "english": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 9 PM and 10:30 PM. Both cost 900 rupees. Which one should I book?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 136.32,
+   "text": "பத்தரை மணி bus போதும். எவ்வளவு ஆகும்?",
+   "over_agent": false,
+   "planned_wait": 0.62,
+   "end": 139.27,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 138.46,
+   "end": 148.59,
+   "text": "I am sorry, we do not have a ten thirty a m bus. We only have night buses at twenty one hundred hours and twenty two thirty. Both cost nine hundred rupees. Which one should I book?",
+   "english": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 9 PM and 10:30 PM. Both cost 900 rupees. Which one should I book?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 11.23,
+   "saved": {
+    "from_city": "Chennai"
+   }
+  },
+  {
+   "t": 15.87,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai"
+   }
+  },
+  {
+   "t": 22.53,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai",
+    "day": "Friday"
+   }
+  },
+  {
+   "t": 24.84,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai",
+    "day": "Saturday"
+   }
+  },
+  {
+   "t": 40.48,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai",
+    "day": "Saturday",
+    "departure_time": "22:30"
+   }
+  },
+  {
+   "t": 62.99,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai",
+    "day": "Saturday",
+    "departure_time": "21:00"
+   }
+  },
+  {
+   "t": 84.94,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai",
+    "day": "Saturday",
+    "departure_time": "22:30"
+   }
+  },
+  {
+   "t": 97.66,
+   "saved": {
+    "from_city": "Chennai",
+    "to_city": "Madurai",
+    "day": "Saturday",
+    "departure_time": "21:00"
+   }
+  }
+ ],
+ "final": {
+  "from_city": "Chennai",
+  "to_city": "Madurai",
+  "day": "Saturday",
+  "departure_time": "21:00"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.04395,
+  "rupees": 4.083,
+  "parts": {
+   "ears": 0.3,
+   "listener": 0.023,
+   "voice": 3.668,
+   "thinker": 0.091
+  },
+  "used": {
+   "ears": 36.8,
+   "listener": 5823,
+   "token_in": 38315,
+   "token_cached": 33824,
+   "token_out": 1510,
+   "voice": 1834
+  }
+ },
+ "right": {
+  "from": "Chennai",
+  "to": "Madurai",
+  "day": "Saturday",
+  "time": "22:30"
+ },
+ "rules": [
+  "Waits when the caller pauses to think, and does not fill in the answer.",
+  "Gives the price as 900 rupees."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.22,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 21.21,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 37.12,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 40.32,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 40.32,
+   "what": "agent stopped"
+  },
+  {
+   "t": 48.18,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 51.39,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 51.39,
+   "what": "agent stopped"
+  },
+  {
+   "t": 60.27,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 73.61,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "picker"
+  },
+  {
+   "t": 80.65,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 93.3,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 108.26,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 122.9,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 136.32,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 149.99,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.36,
+    "took": 0.589,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. Or bus ticket veno.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.109,
+     "answer": 0.834,
+     "ignore": 0.057
+    }
+   },
+   {
+    "t": 10.72,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "Hello. Sure, I can help you with that. Where do you want to travel from and to?",
+     "person_said": "Chennaiyilirundhu.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.45,
+     "answer": 0.502,
+     "ignore": 0.048
+    }
+   },
+   {
+    "t": 15.74,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "Okay, from Chennai. Which city do you want to go to?",
+     "person_said": "Madurakke.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.024,
+     "answer": 0.955,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 22.37,
+    "took": 0.079,
+    "state": {
+     "agent_last_said": "Got it, from Chennai to Madurai. On which day do you want to travel?",
+     "person_said": "Vellikkizhamai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.943,
+     "ignore": 0.028
+    }
+   },
+   {
+    "t": 24.6,
+    "took": 0.171,
+    "state": {
+     "agent_last_said": "Got it, from Chennai to Madurai. On which day do you want to travel?",
+     "person_said": "Vellikkizhamai. Illa illa, sanikkizhamai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.364,
+     "answer": 0.579,
+     "ignore": 0.057
+    }
+   },
+   {
+    "t": 38.98,
+    "took": 0.085,
+    "state": {
+     "agent_last_said": "Okay, Saturday from Chennai to Madurai. We have night buses at 21:00 and 22:30. Both cost 900 rupees. Seats are free. Which one would you like?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.031,
+     "answer": 0.926,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 40.25,
+    "took": 0.071,
+    "state": {
+     "agent_is_saying": "Sorry, we only have night buses. The earliest is at 21:00, which is 9:00 PM. Would that work for you?",
+     "person_said": "Evlo"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.513,
+     "carry_on": 0.487
+    }
+   },
+   {
+    "t": 40.46,
+    "took": 0.085,
+    "state": {
+     "agent_last_said": "Sorry, we",
+     "person_said": "Evvalavu aagum?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.072,
+     "answer": 0.892,
+     "ignore": 0.036
+    }
+   },
+   {
+    "t": 49.98,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "It will cost 900 rupees. We have night buses at 21:00 and 22:30. Which one do you want?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.036,
+     "answer": 0.922,
+     "ignore": 0.041
+    }
+   },
+   {
+    "t": 51.32,
+    "took": 0.069,
+    "state": {
+     "agent_is_saying": "Sorry, we only have night buses. The timings are 21:00 and 22:30. Which one works for you?",
+     "person_said": "Evlo"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.528,
+     "carry_on": 0.472
+    }
+   },
+   {
+    "t": 51.57,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "Sorry, we only",
+     "person_said": "Evvalavu aagum?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.052,
+     "answer": 0.915,
+     "ignore": 0.033
+    }
+   },
+   {
+    "t": 62.81,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "It costs 900 rupees. Our night buses leave at 21:00 and 22:30. Which one should I book?",
+     "person_said": "Sari, oru seat podunga.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.033,
+     "answer": 0.942,
+     "ignore": 0.025
+    }
+   },
+   {
+    "t": 74.8,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "Done. I have booked one seat for Saturday from Chennai to Madurai. The bus leaves at 21:00 and costs 900 rupees. Is that all?",
+     "person_said": "La.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.114,
+     "answer": 0.62,
+     "ignore": 0.266
+    }
+   },
+   {
+    "t": 75.77,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "Done. I have booked one seat for Saturday from Chennai to Madurai. The bus leaves at 21:00 and costs 900 rupees. Is that all?",
+     "person_said": "La. Illa.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.214,
+     "answer": 0.513,
+     "ignore": 0.273
+    }
+   },
+   {
+    "t": 82.55,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "Sure, what else do you need?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.026,
+     "answer": 0.949,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 84.0,
+    "took": 0.172,
+    "state": {
+     "agent_last_said": "Sure, what else do you need?",
+     "person_said": "10:30 mani bus podhum. Evvalavu aagum?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.037,
+     "answer": 0.939,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 95.22,
+    "took": 0.079,
+    "state": {
+     "agent_last_said": "Sorry, we only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one do you want?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.037,
+     "answer": 0.918,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 96.65,
+    "took": 0.147,
+    "state": {
+     "agent_last_said": "Sorry, we only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one do you want?",
+     "person_said": "10:30 mani bus podhum. Evvalavu aagum?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.028,
+     "answer": 0.944,
+     "ignore": 0.028
+    }
+   },
+   {
+    "t": 110.35,
+    "took": 0.112,
+    "state": {
+     "agent_last_said": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.939,
+     "ignore": 0.032
+    }
+   },
+   {
+    "t": 111.7,
+    "took": 0.083,
+    "state": {
+     "agent_last_said": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "10:30 mani bus podhum. Evvalavu aagum?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.039,
+     "answer": 0.928,
+     "ignore": 0.033
+    }
+   },
+   {
+    "t": 124.78,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.025,
+     "answer": 0.948,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 126.05,
+    "took": 0.08,
+    "state": {
+     "agent_is_saying": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "Evlo"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.364,
+     "carry_on": 0.636
+    }
+   },
+   {
+    "t": 126.18,
+    "took": 0.082,
+    "state": {
+     "agent_is_saying": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "Evlo hagum."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.436,
+     "carry_on": 0.564
+    }
+   },
+   {
+    "t": 126.25,
+    "took": 0.064,
+    "state": {
+     "agent_is_saying": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "Evvalavu aagum?"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.476,
+     "carry_on": 0.524
+    }
+   },
+   {
+    "t": 138.17,
+    "took": 0.082,
+    "state": {
+     "agent_last_said": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "10:30 mani bus podhum.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.025,
+     "answer": 0.949,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 139.46,
+    "took": 0.921,
+    "state": {
+     "agent_is_saying": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "Evlo"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.364,
+     "carry_on": 0.636
+    }
+   },
+   {
+    "t": 140.48,
+    "took": 0.081,
+    "state": {
+     "agent_is_saying": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "Evlo hagum."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.436,
+     "carry_on": 0.564
+    }
+   },
+   {
+    "t": 140.54,
+    "took": 0.077,
+    "state": {
+     "agent_is_saying": "I am sorry, we do not have a 10:30 AM bus. We only have night buses at 21:00 and 22:30. Both cost 900 rupees. Which one should I book?",
+     "person_said": "Evvalavu aagum?"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.476,
+     "carry_on": 0.524
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.65,
+     0.34
+    ],
+    [
+     10.72,
+     0.11
+    ],
+    [
+     15.74,
+     0.23
+    ],
+    [
+     22.38,
+     0.25
+    ],
+    [
+     24.6,
+     0.33
+    ],
+    [
+     38.98,
+     0.11
+    ],
+    [
+     40.47,
+     0.12
+    ],
+    [
+     49.98,
+     0.1
+    ],
+    [
+     51.57,
+     0.11
+    ],
+    [
+     62.81,
+     0.27
+    ],
+    [
+     75.77,
+     0.1
+    ],
+    [
+     82.55,
+     0.17
+    ],
+    [
+     84.0,
+     0.22
+    ],
+    [
+     95.23,
+     0.1
+    ],
+    [
+     96.65,
+     0.19
+    ],
+    [
+     111.7,
+     0.12
+    ],
+    [
+     124.79,
+     0.12
+    ],
+    [
+     138.17,
+     0.11
+    ]
+   ],
+   "voice": [
+    [
+     4.04,
+     0.19
+    ],
+    [
+     3.99,
+     0.24
+    ],
+    [
+     4.04,
+     0.19
+    ],
+    [
+     10.83,
+     0.17
+    ],
+    [
+     10.85,
+     0.16
+    ],
+    [
+     15.99,
+     0.17
+    ],
+    [
+     16.01,
+     0.25
+    ],
+    [
+     24.98,
+     0.21
+    ],
+    [
+     24.94,
+     0.27
+    ],
+    [
+     24.96,
+     0.25
+    ],
+    [
+     24.98,
+     0.25
+    ],
+    [
+     25.0,
+     0.25
+    ],
+    [
+     39.1,
+     0.13
+    ],
+    [
+     39.15,
+     0.15
+    ],
+    [
+     39.18,
+     0.14
+    ],
+    [
+     40.6,
+     0.13
+    ],
+    [
+     40.62,
+     0.13
+    ],
+    [
+     40.63,
+     0.16
+    ],
+    [
+     50.1,
+     0.13
+    ],
+    [
+     50.12,
+     0.14
+    ],
+    [
+     50.13,
+     0.23
+    ],
+    [
+     51.72,
+     0.16
+    ],
+    [
+     51.73,
+     0.26
+    ],
+    [
+     51.69,
+     0.84
+    ],
+    [
+     63.08,
+     0.15
+    ],
+    [
+     63.1,
+     0.24
+    ],
+    [
+     63.13,
+     0.24
+    ],
+    [
+     63.14,
+     0.24
+    ],
+    [
+     75.89,
+     0.13
+    ],
+    [
+     84.22,
+     0.18
+    ],
+    [
+     84.23,
+     0.23
+    ],
+    [
+     84.22,
+     0.25
+    ],
+    [
+     96.88,
+     0.16
+    ],
+    [
+     96.9,
+     0.24
+    ],
+    [
+     96.91,
+     0.25
+    ],
+    [
+     96.92,
+     0.24
+    ],
+    [
+     111.84,
+     0.16
+    ],
+    [
+     111.86,
+     0.16
+    ],
+    [
+     111.88,
+     0.22
+    ],
+    [
+     111.87,
+     0.25
+    ],
+    [
+     124.92,
+     0.14
+    ],
+    [
+     124.98,
+     0.15
+    ],
+    [
+     124.98,
+     0.15
+    ],
+    [
+     124.98,
+     0.28
+    ],
+    [
+     138.3,
+     0.16
+    ],
+    [
+     138.33,
+     0.14
+    ],
+    [
+     138.32,
+     0.15
+    ],
+    [
+     138.34,
+     0.24
+    ]
+   ],
+   "ears": [
+    [
+     1.73,
+     0.24
+    ],
+    [
+     3.21,
+     0.15
+    ],
+    [
+     10.52,
+     0.19
+    ],
+    [
+     14.17,
+     0.15
+    ],
+    [
+     15.62,
+     0.13
+    ],
+    [
+     22.26,
+     0.12
+    ],
+    [
+     24.49,
+     0.1
+    ],
+    [
+     38.8,
+     0.17
+    ],
+    [
+     40.32,
+     0.14
+    ],
+    [
+     49.85,
+     0.13
+    ],
+    [
+     51.41,
+     0.16
+    ],
+    [
+     60.77,
+     0.11
+    ],
+    [
+     62.64,
+     0.16
+    ],
+    [
+     74.65,
+     0.15
+    ],
+    [
+     75.65,
+     0.11
+    ],
+    [
+     82.32,
+     0.23
+    ],
+    [
+     83.85,
+     0.14
+    ],
+    [
+     95.02,
+     0.21
+    ],
+    [
+     96.53,
+     0.12
+    ],
+    [
+     109.93,
+     0.42
+    ],
+    [
+     111.5,
+     0.2
+    ],
+    [
+     124.57,
+     0.21
+    ],
+    [
+     126.09,
+     0.16
+    ],
+    [
+     137.98,
+     0.19
+    ],
+    [
+     140.38,
+     0.16
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

@@ -1,0 +1,470 @@
+{
+ "call": "86a_te",
+ "recording": "86a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Medicine reminder",
+ "seconds": 95.5,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "హలో, మాత్ర ఎప్పుడు వేసుకోవాలో అడగాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 5.29,
+   "english": "Hello, I wanted to ask when to take my tablet."
+  },
+  {
+   "who": "agent",
+   "start": 6.77,
+   "end": 13.56,
+   "text": "ఇప్పుడు ఉదయం అయింది. మీరు బ్లూ టాబ్లెట్ వేసుకోవాలి. నేను లైన్ లోనే ఉండి మీరు వేసుకున్నారో లేదో చూస్తాను. వేసుకుంటారా?",
+   "english": "It is morning now. You need to take the blue tablet. I will stay on the line and see whether you have taken it. Will you take it?"
+  },
+  {
+   "who": "agent",
+   "start": 23.66,
+   "end": 29.42,
+   "text": "మీరు ఇంకా లైన్ లోనే ఉన్నారా? బ్లూ టాబ్లెట్ ఇప్పుడు వేసుకోవాలి. వేసుకుంటారా?",
+   "english": "Are you still on the line? You need to take the blue tablet now. Will you take it?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 30.1,
+   "text": "ఆఁ... ఉన్నాను. నీళ్ళు తెచ్చుకోవడానికి వెళ్ళాను.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 34.41,
+   "english": "Yes... I'm here. I went to get water."
+  },
+  {
+   "who": "agent",
+   "start": 35.77,
+   "end": 41.06,
+   "text": "పర్వాలేదు, నెమ్మదిగా వచ్చి వేసుకోండి. నేను లైన్లోనే ఉంటాను. వేసుకున్నాక చెప్పండి.",
+   "english": "That's okay, come slowly and take it. I will stay on the line. Tell me once you have taken it."
+  },
+  {
+   "who": "agent",
+   "start": 47.65,
+   "end": 51.3,
+   "text": "మీరు ఇంకా లైన్లోనే ఉన్నారా? బ్లూ టాబ్లెట్ వేసుకున్నారా?",
+   "english": "Are you still on the line? Have you taken the blue tablet?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 52.09,
+   "text": "వేసుకున్నాను. నీలం మాత్రే కదా?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 55.24,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 56.59,
+   "end": 67.04,
+   "text": "సరే, బ్లూ టాబ్లెట్ వేసుకున్నారు. రాత్రిపూట తెల్ల టాబ్లెట్ వేసుకోవాలి. వివరాలు ఒకసారి చెప్తాను. ఇప్పుడు బ్లూ టాబ్లెట్ వేసుకున్నారు. రాత్రి తెల్ల టాబ్లెట్ వేసుకోవాలి. ఇంకేమైనా అడగాలా?",
+   "english": "Okay, you have taken the blue tablet. You need to take the white tablet at night. I will explain the details once. Now you have taken the blue tablet. You need to take the white tablet at night. Do you want to ask anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 67.83,
+   "text": "తెల్ల మాత్ర రాత్రికి, కదా?",
+   "over_agent": false,
+   "planned_wait": 0.9,
+   "end": 71.12,
+   "english": "The white tablet is for the night, right?"
+  },
+  {
+   "who": "agent",
+   "start": 72.3,
+   "end": 80.09,
+   "text": "అవును. రాత్రి తెల్ల టాబ్లెట్ వేసుకోవాలి. వివరాలు సేవ్ చేస్తున్నాను. రాత్రి తెల్ల టాబ్లెట్ వేసుకుంటారు. ఇంకేమైనా అడగాలా?",
+   "english": "Yes. You need to take the white tablet at night. I am saving the details. You will take the white tablet at night. Do you want to ask anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 81.4,
+   "text": "చాలా థాంక్స్.",
+   "over_agent": false,
+   "planned_wait": 1.33,
+   "end": 83.52,
+   "english": "Thank you very much."
+  },
+  {
+   "who": "agent",
+   "start": 84.36,
+   "end": 91.92,
+   "text": "పర్వాలేదు, వివరాలు ఒకసారి చెప్తాను. ఇప్పుడు బ్లూ టాబ్లెట్ వేసుకున్నారు, రాత్రి తెల్ల టాబ్లెట్ వేసుకోవాలి. ఇంకేమైనా సహాయం కావాలా?",
+   "english": "That's okay, I will explain the details once. Now you have taken the blue tablet, and you need to take the white tablet at night. Do you need any other help?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 55.88,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue"
+   }
+  },
+  {
+   "t": 57.07,
+   "saved": {
+    "morning_tablet": "blue",
+    "night_tablet": "white",
+    "taken": "yes"
+   }
+  }
+ ],
+ "final": {
+  "taken": "yes",
+  "morning_tablet": "blue",
+  "night_tablet": "white"
+ },
+ "silences": [
+  {
+   "before": "3",
+   "since": 13.42,
+   "asked_after": 10.24,
+   "until": 30.1
+  },
+  {
+   "before": "6",
+   "since": 40.96,
+   "asked_after": 6.69,
+   "until": 52.09
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.01801,
+  "rupees": 1.674,
+  "parts": {
+   "ears": 0.165,
+   "listener": 0.004,
+   "voice": 1.472,
+   "thinker": 0.032
+  },
+  "used": {
+   "ears": 20.2,
+   "listener": 1083,
+   "token_in": 10738,
+   "token_cached": 8768,
+   "token_out": 403,
+   "voice": 736
+  }
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 15.88,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 41.76,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 67.83,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 81.4,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 93.93,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 5.87,
+    "took": 0.133,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello matra. ఎప్పుడు వేసుకోవాలో అడగాలి.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.062,
+     "answer": 0.898,
+     "ignore": 0.04
+    }
+   },
+   {
+    "t": 34.86,
+    "took": 0.114,
+    "state": {
+     "agent_last_said": "మీరు ఇంకా లైన్లోనే ఉన్నారా? బ్లూ టాబ్లెట్ ఇప్పుడు వేసుకోవాలి. వేసుకుంటారా?",
+     "person_said": "ఆసీగా ఉన్నాను, నీళ్లు తెచ్చుకోవడానికి వెళ్ళాను.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.278,
+     "answer": 0.569,
+     "ignore": 0.152
+    }
+   },
+   {
+    "t": 55.72,
+    "took": 0.097,
+    "state": {
+     "agent_last_said": "మీరు ఇంకా లైన్లోనే ఉన్నారా? బ్లూ టాబ్లెట్ వేసుకున్నారా?",
+     "person_said": "వేసుకున్నాను, నీలం మాత్రే కదా.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.044,
+     "answer": 0.921,
+     "ignore": 0.035
+    }
+   },
+   {
+    "t": 71.81,
+    "took": 0.122,
+    "state": {
+     "agent_last_said": "సరే, బ్లూ టాబ్లెట్ వేసుకున్నారు. రాత్రి పూట తెల్ల టాబ్లెట్ వేసుకోవాలి. వివరాలు ఒకసారి చెప్తాను. ఇప్పుడు బ్లూ టాబ్లెట్ వేసుకున్నారు. రాత్రి తెల్ల టాబ్లెట్ వేసుకోవాలి. ఇంకేమైనా అడగాలా?",
+     "person_said": "తెల్లమాత్ర రాత్రికి కదా.",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.027,
+     "answer": 0.948,
+     "ignore": 0.025
+    }
+   },
+   {
+    "t": 84.0,
+    "took": 0.138,
+    "state": {
+     "agent_last_said": "అవును, రాత్రి తెల్ల టాబ్లెట్ వేసుకోవాలి. వివరాలు సేవ్ చేస్తున్నాను. రాత్రి తెల్ల టాబ్లెట్ వేసుకుంటారు. ఇంకేమైనా అడగాలా?",
+     "person_said": "చాలా థాంక్స్. ఆ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.075,
+     "answer": 0.883,
+     "ignore": 0.042
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     5.87,
+     0.15
+    ],
+    [
+     19.66,
+     1.27
+    ],
+    [
+     34.87,
+     0.22
+    ],
+    [
+     47.22,
+     0.17
+    ],
+    [
+     55.72,
+     0.37
+    ],
+    [
+     71.82,
+     0.16
+    ],
+    [
+     84.0,
+     0.18
+    ]
+   ],
+   "voice": [
+    [
+     6.03,
+     0.73
+    ],
+    [
+     6.17,
+     0.68
+    ],
+    [
+     6.06,
+     0.8
+    ],
+    [
+     6.17,
+     0.8
+    ],
+    [
+     20.96,
+     1.85
+    ],
+    [
+     20.95,
+     2.71
+    ],
+    [
+     20.98,
+     3.96
+    ],
+    [
+     35.11,
+     0.66
+    ],
+    [
+     35.13,
+     0.72
+    ],
+    [
+     35.14,
+     0.71
+    ],
+    [
+     47.41,
+     0.18
+    ],
+    [
+     47.4,
+     0.25
+    ],
+    [
+     56.13,
+     0.4
+    ],
+    [
+     56.1,
+     0.49
+    ],
+    [
+     56.17,
+     0.43
+    ],
+    [
+     56.15,
+     0.49
+    ],
+    [
+     56.17,
+     0.52
+    ],
+    [
+     56.19,
+     0.51
+    ],
+    [
+     72.01,
+     0.29
+    ],
+    [
+     72.04,
+     0.58
+    ],
+    [
+     72.01,
+     1.16
+    ],
+    [
+     72.03,
+     1.16
+    ],
+    [
+     84.19,
+     0.17
+    ],
+    [
+     84.18,
+     0.18
+    ],
+    [
+     84.2,
+     0.16
+    ],
+    [
+     84.23,
+     0.96
+    ],
+    [
+     84.23,
+     1.1
+    ]
+   ],
+   "ears": [
+    [
+     1.88,
+     0.81
+    ],
+    [
+     5.62,
+     0.25
+    ],
+    [
+     34.72,
+     0.14
+    ],
+    [
+     55.57,
+     0.14
+    ],
+    [
+     71.33,
+     0.49
+    ],
+    [
+     82.81,
+     0.35
+    ],
+    [
+     83.84,
+     0.15
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

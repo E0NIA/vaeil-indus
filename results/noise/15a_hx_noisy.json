@@ -1,0 +1,229 @@
+{
+ "call": "15a_hx",
+ "recording": "15a_hx_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 36.5,
+ "ended": "agent stopped answering",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "एक बिग मैक दे दीजिए।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.28,
+   "unanswered": true,
+   "english": "I'd like to order a Big Mac."
+  },
+  {
+   "who": "caller",
+   "key": "there",
+   "how": "spare",
+   "start": 15.29,
+   "text": "हैलो, वॉइस आ रही है?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 16.99,
+   "unanswered": true,
+   "english": "Hello, can you hear me?"
+  },
+  {
+   "who": "agent",
+   "start": 30.85,
+   "end": 37.74,
+   "text": "जी। मेरी आवाज़ आ रही है? आप बिग मैक लेना चाहते हैं। इसके साथ कुछ पीना है? कोक, जूस या पानी?",
+   "english": "Yes. Can you hear me? You want to get a Big Mac. Would you like something to drink with it? Coke, juice, or water?"
+  }
+ ],
+ "saves": [],
+ "final": {},
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.00728,
+  "rupees": 0.676,
+  "parts": {
+   "ears": 0.283,
+   "listener": 0.003,
+   "voice": 0.384,
+   "thinker": 0.006
+  },
+  "used": {
+   "ears": 34.6,
+   "listener": 826,
+   "token_in": 2204,
+   "token_cached": 1888,
+   "token_out": 105,
+   "voice": 192
+  }
+ },
+ "right": {
+  "food": "one Happy Meal and no Big Mac",
+  "drink": "water and no Coke",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "The Big Mac is replaced by the Happy Meal, not kept as well.",
+  "The Coke is replaced by water."
+ ],
+ "unsaid": [
+  "3",
+  "5",
+  "7",
+  "9"
+ ],
+ "log": [
+  {
+   "t": 15.29,
+   "what": "agent silent"
+  },
+  {
+   "t": 30.0,
+   "what": "agent silent"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.33,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "एक बिग मैक दे दीजिए।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.044,
+     "answer": 0.824,
+     "ignore": 0.131
+    }
+   },
+   {
+    "t": 15.38,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "एक बिग मैक दे दीजिए। हाँ। अलग अलग बोलता है। जी।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.133,
+     "answer": 0.439,
+     "ignore": 0.428
+    }
+   },
+   {
+    "t": 21.3,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "एक बिग मैक दे दीजिए। हाँ। अलग अलग बोलता है। जी। हेलो, वॉइस आ रही है? हाँ जी, ठीक है।",
+     "pause_seconds": 0.5
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.158,
+     "answer": 0.343,
+     "ignore": 0.499
+    }
+   },
+   {
+    "t": 30.42,
+    "took": 0.124,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "एक बिग मैक दे दीजिए। हाँ। अलग अलग बोलता है। जी। हेलो, वॉइस आ रही है? हाँ जी, ठीक है। और लेकिन बहुत दस बारह सवाल रहे हैं और बहुत मन से बोल रहे हैं। हमारा।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.19,
+     "answer": 0.29,
+     "ignore": 0.52
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.33,
+     0.09
+    ],
+    [
+     21.31,
+     0.16
+    ],
+    [
+     30.43,
+     0.2
+    ]
+   ],
+   "voice": [
+    [
+     30.63,
+     0.21
+    ],
+    [
+     30.91,
+     0.25
+    ],
+    [
+     30.93,
+     0.25
+    ],
+    [
+     30.93,
+     0.26
+    ]
+   ],
+   "ears": [
+    [
+     3.17,
+     0.16
+    ],
+    [
+     6.17,
+     0.16
+    ],
+    [
+     12.85,
+     0.12
+    ],
+    [
+     15.26,
+     0.12
+    ],
+    [
+     19.45,
+     0.46
+    ],
+    [
+     21.12,
+     0.18
+    ],
+    [
+     25.97,
+     0.3
+    ],
+    [
+     30.29,
+     0.14
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Family talking",
+ "weak_signal": false
+}

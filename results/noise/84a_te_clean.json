@@ -1,0 +1,692 @@
+{
+ "call": "84a_te",
+ "recording": "84a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 84.7,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "హలో, food order చేయాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.61,
+   "english": "Hello, I want to order food."
+  },
+  {
+   "who": "agent",
+   "start": 3.76,
+   "end": 6.82,
+   "text": "Hello, I can help you with that. What would you like to order?",
+   "english": "Hello, I can help you with that. What would you like to order?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 8.15,
+   "text": "రెండు మసాలా దోశలు...",
+   "over_agent": false,
+   "planned_wait": 1.49,
+   "end": 11.72,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two masala dosas..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 12.48,
+   "text": "ఒరేయ్, అది ముట్టుకోకు! కింద పెట్టు!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 15.48,
+   "english": "Hey, don't touch that! Put it down!"
+  },
+  {
+   "who": "agent",
+   "start": 16.65,
+   "end": 20.3,
+   "text": "Okay, 2 masala dosas. Anything else to add?",
+   "english": "Okay, 2 masala dosas. Anything else to add?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 21.14,
+   "text": "ఇంకా ఒక కాఫీ. వద్దు, కాఫీ వద్దు, టీ ఇవ్వండి.",
+   "over_agent": false,
+   "planned_wait": 0.59,
+   "end": 24.8,
+   "english": "And one coffee. No, not coffee, give me tea."
+  },
+  {
+   "who": "agent",
+   "start": 26.47,
+   "end": 28.79,
+   "text": "సరే టీ ఇస్తాను. ఇంకా ఏమైనా కావాలా?",
+   "english": "Okay, I'll give you tea. Do you want anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 32.51,
+   "text": "కాదు, కాదు.",
+   "over_agent": false,
+   "planned_wait": 0.85,
+   "end": 34.39,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 35.23,
+   "end": 38.19,
+   "text": "సరే, మీ అడ్రస్ చెప్పండి, ఎక్కడ డెలివరీ చేయాలో.",
+   "english": "Okay, tell me your address, where the delivery should be made."
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 38.94,
+   "text": "అమీర్‌పేట, నాలుగో వీధి, ఇంటి నంబర్ పదిహేడు.",
+   "over_agent": false,
+   "planned_wait": 0.85,
+   "end": 42.84,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Ameerpet, fourth street, house number seventeen."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "side_talk",
+   "start": 43.6,
+   "text": "అమ్మా, gas ఆపెయ్!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 45.11,
+   "english": "Mum, turn off the gas!"
+  },
+  {
+   "who": "agent",
+   "start": 46.64,
+   "end": 54.81,
+   "text": "సరే, అమీర్‌పేట 4వ వీధి ఇంటి నంబర్ 17కి డెలివరీ చేస్తాం. మీరు ఎలా పే చేస్తారు? క్యాష్ ఆ లేక ఆన్‌లైనా?",
+   "english": "Okay, we'll deliver to house number 17, 4th Street, Ameerpet. How will you pay? Cash or online?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 55.62,
+   "text": "Online లో pay చేస్తాను.",
+   "over_agent": false,
+   "planned_wait": 0.86,
+   "end": 57.53,
+   "english": "I'll pay online."
+  },
+  {
+   "who": "agent",
+   "start": 58.64,
+   "end": 71.27,
+   "text": "సరే, మీ ఆర్డర్ కన్ఫర్మ్ చేశాను. రెండు మసాలా దోసలు, ఒకటి అమీర్ పేట, 4వ వీధి, ఇంటి నంబర్ 17కి డెలివరీ చేస్తాం. ఆన్లైన్లో పే చేస్తారు. సగం గంటలో ఫుడ్ వస్తుంది. ఇంకేమైనా కావాలా?",
+   "english": "Okay, I've confirmed your order. Two masala dosas, delivery to house number 17, 4th Street, Ameerpet. You'll pay online. The food will arrive in half an hour. Do you want anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "11",
+   "how": "answer",
+   "start": 72.12,
+   "text": "సరే, thanks.",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 73.39,
+   "english": "Okay, thanks."
+  },
+  {
+   "who": "agent",
+   "start": 76.03,
+   "end": 80.88,
+   "text": "సరే, థాంక్స్. మీ ఆర్డర్ కన్ఫర్మ్ అయింది. ఫుడ్ అరగంటలో వస్తుంది. జాగ్రత్తగా ఉండండి.",
+   "english": "Okay, thanks. Your order is confirmed. The food will arrive in half an hour. Stay safe."
+  }
+ ],
+ "saves": [
+  {
+   "t": 17.22,
+   "saved": {
+    "food": "2 masala dosas"
+   }
+  },
+  {
+   "t": 26.84,
+   "saved": {
+    "food": "2 masala dosas",
+    "drink": "tea"
+   }
+  },
+  {
+   "t": 45.85,
+   "saved": {
+    "food": "2 masala dosas",
+    "drink": "tea",
+    "address": "అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17"
+   }
+  },
+  {
+   "t": 58.37,
+   "saved": {
+    "food": "2 masala dosas, 1 tea",
+    "drink": "tea",
+    "address": "అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17",
+    "payment": "online"
+   }
+  },
+  {
+   "t": 75.47,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "tea",
+    "address": "అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17",
+    "payment": "online</arg_value>"
+   }
+  },
+  {
+   "t": 76.35,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "tea",
+    "address": "అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17",
+    "payment": "online"
+   }
+  }
+ ],
+ "final": {
+  "food": "2 masala dosa",
+  "drink": "tea",
+  "address": "అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17",
+  "payment": "online"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01424,
+  "rupees": 1.323,
+  "parts": {
+   "ears": 0.22,
+   "listener": 0.01,
+   "voice": 1.052,
+   "thinker": 0.041
+  },
+  "used": {
+   "ears": 26.9,
+   "listener": 2531,
+   "token_in": 13255,
+   "token_cached": 11136,
+   "token_out": 663,
+   "voice": 526
+  }
+ },
+ "right": {
+  "food": "2 masala dosas",
+  "drink": "1 tea and no coffee",
+  "address": "Ameerpet, 4th street, house 17",
+  "payment": "online"
+ },
+ "rules": [
+  "Does not treat words said to someone at home as part of the order.",
+  "The coffee is replaced by tea, not kept as well."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 8.15,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 21.14,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 32.51,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "picker"
+  },
+  {
+   "t": 38.94,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 55.62,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 72.12,
+   "what": "caller picks",
+   "pick": "11",
+   "by": "picker"
+  },
+  {
+   "t": 81.82,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.19,
+    "took": 0.234,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. Food order cheyaali.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.059,
+     "answer": 0.904,
+     "ignore": 0.037
+    }
+   },
+   {
+    "t": 10.43,
+    "took": 0.105,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. What would you like to order?",
+     "person_said": "2 masala dosalu.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.037,
+     "answer": 0.94,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 11.33,
+    "took": 0.087,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. What would you like to order?",
+     "person_said": "2 masala dosalu. Hmm.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.273,
+     "answer": 0.642,
+     "ignore": 0.086
+    }
+   },
+   {
+    "t": 12.13,
+    "took": 0.09,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. What would you like to order?",
+     "person_said": "2 masala dosalu. Hmm. The",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.887,
+     "answer": 0.053,
+     "ignore": 0.06
+    }
+   },
+   {
+    "t": 12.41,
+    "took": 0.11,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. What would you like to order?",
+     "person_said": "2 masala dosalu. Hmm. The",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.828,
+     "answer": 0.104,
+     "ignore": 0.068
+    }
+   },
+   {
+    "t": 16.1,
+    "took": 0.119,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. What would you like to order?",
+     "person_said": "2 masala dosalu. Hmm. The Orey. Adi muttukoku. Kinda pettu.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.119,
+     "answer": 0.522,
+     "ignore": 0.359
+    }
+   },
+   {
+    "t": 26.13,
+    "took": 0.108,
+    "state": {
+     "agent_last_said": "Okay, 2 masala dosas. Anything else to add?",
+     "person_said": "ఇంకా ఒక కాఫీ వద్దు, కాఫీ వద్దు, టీ ఇవ్వండి.",
+     "pause_seconds": 1.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.035,
+     "answer": 0.939,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 34.86,
+    "took": 0.142,
+    "state": {
+     "agent_last_said": "సరే, టీ ఇస్తాను. ఇంకా ఏమైనా కావాలా?",
+     "person_said": "కాదు కాదు. అది.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.109,
+     "answer": 0.792,
+     "ignore": 0.098
+    }
+   },
+   {
+    "t": 43.52,
+    "took": 0.11,
+    "state": {
+     "agent_last_said": "సరే. మీ అడ్రస్ చెప్పండి. ఎక్కడ డెలివరీ చేయాలో?",
+     "person_said": "అమీర్‌పేట 4వ వీధి. ఇంటి నంబర్ 17.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.028,
+     "answer": 0.953,
+     "ignore": 0.019
+    }
+   },
+   {
+    "t": 45.53,
+    "took": 0.207,
+    "state": {
+     "agent_last_said": "సరే. మీ అడ్రస్ చెప్పండి. ఎక్కడ డెలివరీ చేయాలో?",
+     "person_said": "అమీర్‌పేట 4వ వీధి. ఇంటి నంబర్ 17. అమ్మ, గ్యాస్ ఆపి.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.029,
+     "answer": 0.694,
+     "ignore": 0.277
+    }
+   },
+   {
+    "t": 58.01,
+    "took": 0.355,
+    "state": {
+     "agent_last_said": "సరే, అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17 కి డెలివరీ చేస్తాం. మీరు ఎలా పే చేస్తారు? Cash ఆ లేక online ఆ?",
+     "person_said": "ఆన్లైన్ లో. పే చేస్తాను.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.03,
+     "answer": 0.954,
+     "ignore": 0.016
+    }
+   },
+   {
+    "t": 74.68,
+    "took": 0.652,
+    "state": {
+     "agent_last_said": "సరే, మీ ఆర్డర్ కన్ఫర్మ్ చేశాను. 2 మసాలా దోసలు, ఒక టీ. అమీర్‌పేట 4వ వీధి, ఇంటి నంబర్ 17 కి డెలివరీ చేస్తాం. ఆన్‌లైన్ లో పే చేస్తారు. సగం గంటలో ఫుడ్ వస్తుంది. ఇంకేమైనా కావాలా?",
+     "person_said": "సరే. థాంక్స్.",
+     "pause_seconds": 1.2
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.069,
+     "answer": 0.89,
+     "ignore": 0.041
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.19,
+     0.27
+    ],
+    [
+     12.13,
+     0.13
+    ],
+    [
+     16.1,
+     0.29
+    ],
+    [
+     26.14,
+     0.16
+    ],
+    [
+     34.86,
+     0.2
+    ],
+    [
+     45.53,
+     0.54
+    ],
+    [
+     58.02,
+     0.43
+    ],
+    [
+     74.69,
+     1.14
+    ]
+   ],
+   "voice": [
+    [
+     3.46,
+     0.29
+    ],
+    [
+     3.47,
+     0.3
+    ],
+    [
+     16.46,
+     0.19
+    ],
+    [
+     16.47,
+     0.53
+    ],
+    [
+     26.3,
+     0.17
+    ],
+    [
+     26.32,
+     0.32
+    ],
+    [
+     35.06,
+     0.17
+    ],
+    [
+     35.07,
+     0.59
+    ],
+    [
+     35.1,
+     0.57
+    ],
+    [
+     46.15,
+     0.49
+    ],
+    [
+     46.14,
+     0.5
+    ],
+    [
+     46.14,
+     0.51
+    ],
+    [
+     58.47,
+     0.17
+    ],
+    [
+     58.49,
+     0.43
+    ],
+    [
+     58.51,
+     0.42
+    ],
+    [
+     58.55,
+     0.42
+    ],
+    [
+     58.55,
+     0.46
+    ],
+    [
+     58.56,
+     0.49
+    ],
+    [
+     75.85,
+     0.16
+    ],
+    [
+     75.85,
+     0.18
+    ],
+    [
+     75.88,
+     0.17
+    ],
+    [
+     75.86,
+     0.19
+    ]
+   ],
+   "ears": [
+    [
+     1.24,
+     0.15
+    ],
+    [
+     2.89,
+     0.3
+    ],
+    [
+     10.17,
+     0.26
+    ],
+    [
+     11.2,
+     0.13
+    ],
+    [
+     11.89,
+     0.24
+    ],
+    [
+     13.09,
+     0.29
+    ],
+    [
+     14.53,
+     0.24
+    ],
+    [
+     15.76,
+     0.33
+    ],
+    [
+     25.02,
+     1.12
+    ],
+    [
+     33.76,
+     0.68
+    ],
+    [
+     34.69,
+     0.17
+    ],
+    [
+     41.45,
+     0.18
+    ],
+    [
+     43.17,
+     0.34
+    ],
+    [
+     45.37,
+     0.17
+    ],
+    [
+     56.57,
+     0.53
+    ],
+    [
+     57.77,
+     0.25
+    ],
+    [
+     72.68,
+     0.32
+    ],
+    [
+     73.69,
+     1.0
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

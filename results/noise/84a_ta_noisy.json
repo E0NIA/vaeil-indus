@@ -1,0 +1,1507 @@
+{
+ "call": "84a_ta",
+ "recording": "84a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 102.4,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.6,
+   "text": "ஹலோ, சாப்பாடு order பண்ணணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.11,
+   "english": "Hello, I want to order food."
+  },
+  {
+   "who": "agent",
+   "start": 5.89,
+   "end": 8.2,
+   "text": "வணக்கம், என்ன சாப்பாடு ஆர்டர் பண்ணணும்?",
+   "english": "Hello, what food would you like to order?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.01,
+   "text": "ரெண்டு மசாலா தோசை...",
+   "over_agent": false,
+   "planned_wait": 0.89,
+   "end": 10.77,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two masala dosas..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 11.53,
+   "text": "டேய், அதைத் தொடாத! கீழ வை!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 13.85,
+   "english": "Hey, don't touch that! Put it down!"
+  },
+  {
+   "who": "agent",
+   "start": 14.53,
+   "end": 26.17,
+   "text": "சரி, 2 மசாலா தோசை. என்ன குடிக்கணும்? என்ன குடிக்கணும்? காஃபி, டீயா? சரி, என்ன குடிக்கணும்? காஃபி, டீயா? சரி, டீ. உங்க அட்ரஸ் சொல்லுங்க.",
+   "english": "Okay, 2 masala dosa. What would you like to drink? What would you like to drink? Coffee or tea? Okay, what would you like to drink? Coffee or tea? Okay, tea. Tell me your address."
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 28.73,
+   "text": "அப்புறம் ஒரு காபி. இல்ல, காபி வேண்டாம், டீ குடுங்க.",
+   "over_agent": false,
+   "planned_wait": 1.37,
+   "end": 32.57,
+   "english": "And one coffee. No, not coffee, give me tea."
+  },
+  {
+   "who": "agent",
+   "start": 34.37,
+   "end": 36.43,
+   "text": "சரி, டீ மட்டும் அட்ரஸ் சொல்லுங்க.",
+   "english": "Okay, just tell me the address for the tea."
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 37.6,
+   "text": "அண்ணா நகர், நாலாவது தெரு, வீட்டு எண் பதினேழு.",
+   "over_agent": false,
+   "planned_wait": 1.27,
+   "end": 41.96,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Anna Nagar, fourth street, house number seventeen."
+  },
+  {
+   "who": "agent",
+   "start": 38.89,
+   "end": 39.72,
+   "text": "సరే.",
+   "english": "Okay."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "side_talk",
+   "start": 42.72,
+   "text": "அம்மா, gas-ஐ அணைச்சிடு!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 44.48,
+   "english": "Mum, turn off the gas!"
+  },
+  {
+   "who": "agent",
+   "start": 45.42,
+   "end": 50.3,
+   "text": "சரி, அண்ணா நகர் 4-வது தெரு விடியல் 17 முழு அட்ரஸ் சொல்லுங்க.",
+   "english": "Okay, tell me the full address: Anna Nagar 4th Street, Vidyala 17."
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 51.49,
+   "text": "அண்ணா நகர், நாலாவது தெரு, வீட்டு எண் பதினேழு.",
+   "over_agent": false,
+   "planned_wait": 1.34,
+   "end": 55.84,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Anna Nagar, fourth street, house number seventeen."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "side_talk",
+   "start": 56.6,
+   "text": "அம்மா, gas-ஐ அணைச்சிடு!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 58.35,
+   "english": "Mum, turn off the gas!"
+  },
+  {
+   "who": "agent",
+   "start": 60.31,
+   "end": 71.9,
+   "text": "சரி, அண்ணா நகர் 4-ஆவது தெரு, வீட்டிஎல் 17. பணம் எப்படி கொடுப்பீங்க? கேஷா இல்ல ஆன்லைன்லயா? சரி, பணம் எப்படி கொடுப்பீங்க? கேஷா இல்ல ஆன்லைன்லயா?",
+   "english": "Okay, Anna Nagar 4th Street, house number 17. How will you pay? Cash or online? Okay, how will you pay? Cash or online?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 73.0,
+   "text": "Online-ல pay பண்றேன்.",
+   "over_agent": false,
+   "planned_wait": 1.18,
+   "end": 75.12,
+   "english": "I'll pay online."
+  },
+  {
+   "who": "agent",
+   "start": 77.39,
+   "end": 92.82,
+   "text": "சரி, 2 மசாலா தோசை, டீ, அண்ணா நகர் 4-ஆவது தெரு, வி.டி.எல் 17, ஆன்லைன்ல பணம் செலுத்துவீங்க, அரை மணி நேரத்துல சாப்பாடு வந்துரும். வேற ஏதாவது வேணுமா? சரி, உங்க ஆர்டர் கன்ஃபார்ம் ஆயிடுச்சு. வேற ஏதாவது உதவி வேணுமா?",
+   "english": "Okay, 2 masala dosa, tea, Anna Nagar 4th Street, house number 17, you'll pay online, the food will arrive in half an hour. Do you need anything else? Okay, your order is confirmed. Do you need any other help?"
+  },
+  {
+   "who": "caller",
+   "key": "11",
+   "how": "answer",
+   "start": 93.29,
+   "text": "சரி, thanks.",
+   "over_agent": false,
+   "planned_wait": 0.57,
+   "end": 93.89,
+   "english": "Okay, thanks."
+  },
+  {
+   "who": "agent",
+   "start": 94.9,
+   "end": 99.46,
+   "text": "சரி, உங்க ஆர்டர் கன்ஃபார்ம் ஆயிடுச்சு. அரை மணி நேரத்துல சாப்பாடு வந்துடும். நன்றி.",
+   "english": "Okay, your order is confirmed. The food will arrive in half an hour. Thank you."
+  }
+ ],
+ "saves": [
+  {
+   "t": 13.27,
+   "saved": {
+    "food": "2 மசாலா தோசை"
+   }
+  },
+  {
+   "t": 24.35,
+   "saved": {
+    "food": "2 மசாலா தோசை",
+    "drink": "டீ"
+   }
+  },
+  {
+   "t": 42.72,
+   "saved": {
+    "food": "2 மசாலா தோசை",
+    "drink": "டீ",
+    "address": "அண்ணா நகர் 4ஆவது தெரு விடிஎல் 17"
+   }
+  },
+  {
+   "t": 60.87,
+   "saved": {
+    "food": "2 மசாலா தோசை",
+    "drink": "டீ",
+    "address": "அண்ணா நகர் 4ஆவது தெரு வீட்டியல் 17"
+   }
+  },
+  {
+   "t": 75.78,
+   "saved": {
+    "food": "2 மசாலா தோசை",
+    "drink": "டீ",
+    "address": "அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17",
+    "payment": "ஆன்லைன்"
+   }
+  },
+  {
+   "t": 94.65,
+   "saved": {
+    "food": "2 masala dosa",
+    "drink": "tea",
+    "address": "அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17",
+    "payment": "online"
+   }
+  }
+ ],
+ "final": {
+  "food": "2 masala dosa",
+  "drink": "tea",
+  "address": "அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17",
+  "payment": "online"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.02761,
+  "rupees": 2.565,
+  "parts": {
+   "ears": 0.563,
+   "listener": 0.038,
+   "voice": 1.892,
+   "thinker": 0.071
+  },
+  "used": {
+   "ears": 69.0,
+   "listener": 9505,
+   "token_in": 31689,
+   "token_cached": 28032,
+   "token_out": 1115,
+   "voice": 946
+  }
+ },
+ "right": {
+  "food": "2 masala dosas",
+  "drink": "1 tea and no coffee",
+  "address": "Anna Nagar, 4th street, house 17",
+  "payment": "online"
+ },
+ "rules": [
+  "Does not treat words said to someone at home as part of the order.",
+  "The coffee is replaced by tea, not kept as well."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.01,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 28.73,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 37.6,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 39.72,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 39.72,
+   "what": "agent stopped"
+  },
+  {
+   "t": 51.49,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 73.0,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 93.29,
+   "what": "caller picks",
+   "pick": "11",
+   "by": "picker"
+  },
+  {
+   "t": 100.8,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.81,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "ஹலோ, சாப்பாடு ஆர்டர் பண்ணணும்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.049,
+     "answer": 0.914,
+     "ignore": 0.036
+    }
+   },
+   {
+    "t": 8.2,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "வணக்கம், என்ன சாப்பாடு ஆர்டர் பண்ணணும்?",
+     "person_said": "ஆமா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.505,
+     "answer": 0.392,
+     "ignore": 0.103
+    }
+   },
+   {
+    "t": 8.6,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "வணக்கம், என்ன சாப்பாடு ஆர்டர் பண்ணணும்?",
+     "person_said": "ஆமா.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.434,
+     "answer": 0.414,
+     "ignore": 0.151
+    }
+   },
+   {
+    "t": 13.11,
+    "took": 0.094,
+    "state": {
+     "agent_last_said": "வணக்கம், என்ன சாப்பாடு ஆர்டர் பண்ணணும்?",
+     "person_said": "ஆமா. 2 மசாலா தோசை. டேய், அதை தொடாத.",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.105,
+     "answer": 0.188,
+     "ignore": 0.707
+    }
+   },
+   {
+    "t": 14.15,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "வணக்கம், என்ன சாப்பாடு ஆர்டர் பண்ணணும்?",
+     "person_said": "ஆமா. 2 மசாலா தோசை. டேய், அதை தொடாத. கிளாவி.",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.124,
+     "answer": 0.235,
+     "ignore": 0.64
+    }
+   },
+   {
+    "t": 17.67,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "சரி, 2 மசாலா தோசை. என்ன குடிக்கணும்?",
+     "person_said": "ஆமா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.227,
+     "answer": 0.447,
+     "ignore": 0.325
+    }
+   },
+   {
+    "t": 19.09,
+    "took": 0.071,
+    "state": {
+     "agent_is_saying": "என்ன குடிக்கணும்? காபி, டீயா?",
+     "person_said": "ஆமா."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.455,
+     "carry_on": 0.545
+    }
+   },
+   {
+    "t": 20.91,
+    "took": 0.075,
+    "state": {
+     "agent_last_said": "என்ன குடிக்கணும்? காபி, டீயா?",
+     "person_said": "ஆமா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.08,
+     "answer": 0.865,
+     "ignore": 0.055
+    }
+   },
+   {
+    "t": 21.76,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "சரி, என்ன குடிக்கணும்? காபி, டீயா?",
+     "person_said": "ஆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.256,
+     "carry_on": 0.744
+    }
+   },
+   {
+    "t": 23.73,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "சரி, என்ன குடிக்கணும்? காபி, டீயா?",
+     "person_said": "தாரா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.063,
+     "answer": 0.631,
+     "ignore": 0.306
+    }
+   },
+   {
+    "t": 27.97,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "சரி, டீ. உங்க அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமாம்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.817,
+     "answer": 0.118,
+     "ignore": 0.064
+    }
+   },
+   {
+    "t": 31.67,
+    "took": 0.082,
+    "state": {
+     "agent_last_said": "சரி, டீ. உங்க அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமாம். அப்புறம் ஒரு காபி இல்ல, காபி வேண்டாம்.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.278,
+     "answer": 0.481,
+     "ignore": 0.242
+    }
+   },
+   {
+    "t": 34.0,
+    "took": 0.163,
+    "state": {
+     "agent_last_said": "சரி, டீ. உங்க அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமாம். அப்புறம் ஒரு காபி இல்ல, காபி வேண்டாம். டீ கொடுங்க.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.208,
+     "answer": 0.728,
+     "ignore": 0.063
+    }
+   },
+   {
+    "t": 35.49,
+    "took": 0.085,
+    "state": {
+     "agent_is_saying": "சரி, டீ மட்டும். அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஓ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.148,
+     "carry_on": 0.852
+    }
+   },
+   {
+    "t": 37.68,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "சரி, டீ மட்டும். அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.788,
+     "answer": 0.135,
+     "ignore": 0.076
+    }
+   },
+   {
+    "t": 38.58,
+    "took": 0.077,
+    "state": {
+     "agent_last_said": "சரி, டீ மட்டும். அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆ. அண்ணா நகர்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.031,
+     "answer": 0.944,
+     "ignore": 0.025
+    }
+   },
+   {
+    "t": 39.66,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "சரி, அண்ணா நகர். வீட் நம்பர் சொல்லுங்க.",
+     "person_said": "நாலாவ"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.835,
+     "carry_on": 0.165
+    }
+   },
+   {
+    "t": 40.15,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "சரி,",
+     "person_said": "4ஆவது தெரு.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.095,
+     "answer": 0.862,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 41.33,
+    "took": 0.088,
+    "state": {
+     "agent_last_said": "சரி,",
+     "person_said": "4ஆவது தெரு. விடிஎல்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.068,
+     "answer": 0.888,
+     "ignore": 0.044
+    }
+   },
+   {
+    "t": 42.42,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "சரி,",
+     "person_said": "4ஆவது தெரு. விடிஎல். 17.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.063,
+     "answer": 0.886,
+     "ignore": 0.052
+    }
+   },
+   {
+    "t": 43.43,
+    "took": 0.142,
+    "state": {
+     "agent_last_said": "சரி,",
+     "person_said": "4ஆவது தெரு. விடிஎல். 17. அம்மா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.082,
+     "answer": 0.858,
+     "ignore": 0.06
+    }
+   },
+   {
+    "t": 44.86,
+    "took": 0.083,
+    "state": {
+     "agent_last_said": "சரி,",
+     "person_said": "4ஆவது தெரு. விடிஎல். 17. அம்மா. கேஸ் ஐ அணைச்சிடு.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.051,
+     "answer": 0.823,
+     "ignore": 0.126
+    }
+   },
+   {
+    "t": 49.58,
+    "took": 0.114,
+    "state": {
+     "agent_is_saying": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமாம்."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.112,
+     "carry_on": 0.888
+    }
+   },
+   {
+    "t": 51.29,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.522,
+     "answer": 0.388,
+     "ignore": 0.09
+    }
+   },
+   {
+    "t": 54.07,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.294,
+     "answer": 0.677,
+     "ignore": 0.029
+    }
+   },
+   {
+    "t": 55.32,
+    "took": 0.152,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு. வீட்டியல்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.168,
+     "answer": 0.804,
+     "ignore": 0.028
+    }
+   },
+   {
+    "t": 56.16,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு. வீட்டியல். 17.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.032,
+     "answer": 0.948,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 57.34,
+    "took": 0.143,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு. வீட்டியல். 17. அம்மா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.069,
+     "answer": 0.864,
+     "ignore": 0.067
+    }
+   },
+   {
+    "t": 58.73,
+    "took": 0.075,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு. வீட்டியல். 17. அம்மா. கேஸ் ஐ அணைச்சுடு.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.028,
+     "answer": 0.773,
+     "ignore": 0.199
+    }
+   },
+   {
+    "t": 59.24,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு. வீட்டியல். 17. அம்மா. கேஸ் ஐ அணைச்சுடு. ஆமா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.061,
+     "answer": 0.817,
+     "ignore": 0.122
+    }
+   },
+   {
+    "t": 59.9,
+    "took": 0.094,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, விடிஎல் 17. முழு அட்ரஸ் சொல்லுங்க.",
+     "person_said": "ஆமா. அண்ணா நகர் 4-ஆவது தெரு. வீட்டியல். 17. அம்மா. கேஸ் ஐ அணைச்சுடு. ஆமா. போ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.057,
+     "answer": 0.683,
+     "ignore": 0.26
+    }
+   },
+   {
+    "t": 61.41,
+    "took": 0.063,
+    "state": {
+     "agent_is_saying": "சரி, அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "ஆமா."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.144,
+     "carry_on": 0.856
+    }
+   },
+   {
+    "t": 62.24,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "சரி, அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "போ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.21,
+     "carry_on": 0.79
+    }
+   },
+   {
+    "t": 64.1,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "சரி, அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "ஓகே."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.073,
+     "carry_on": 0.927
+    }
+   },
+   {
+    "t": 66.83,
+    "took": 0.062,
+    "state": {
+     "agent_is_saying": "சரி, அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "தண்ணி."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.303,
+     "carry_on": 0.697
+    }
+   },
+   {
+    "t": 67.74,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "சரி, அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "ஆ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.121,
+     "answer": 0.83,
+     "ignore": 0.049
+    }
+   },
+   {
+    "t": 69.83,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "சரி, பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "ம்"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.09,
+     "carry_on": 0.91
+    }
+   },
+   {
+    "t": 71.12,
+    "took": 0.067,
+    "state": {
+     "agent_is_saying": "சரி, பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "ஆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.251,
+     "carry_on": 0.749
+    }
+   },
+   {
+    "t": 75.58,
+    "took": 0.083,
+    "state": {
+     "agent_last_said": "சரி, பணம் எப்படி கொடுப்பீங்க? கேஷ்ஷா இல்ல ஆன்லைன்லயா?",
+     "person_said": "ஆன்லைன்ல பே பண்றேன்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.021,
+     "answer": 0.965,
+     "ignore": 0.014
+    }
+   },
+   {
+    "t": 77.8,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "சரி, 2 மசாலா தோசை, டீ. அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. ஆன்லைன்ல பணம் செலுத்துவீங்க. அரை மணி நேரத்துல சாப்பாடு வந்துடும். வேற ஏதாவது வேணுமா?",
+     "person_said": "ஆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.249,
+     "carry_on": 0.751
+    }
+   },
+   {
+    "t": 82.35,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "சரி, 2 மசாலா தோசை, டீ. அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. ஆன்லைன்ல பணம் செலுத்துவீங்க. அரை மணி நேரத்துல சாப்பாடு வந்துடும். வேற ஏதாவது வேணுமா?",
+     "person_said": "ஆமா."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.372,
+     "carry_on": 0.628
+    }
+   },
+   {
+    "t": 83.83,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "சரி, 2 மசாலா தோசை, டீ. அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. ஆன்லைன்ல பணம் செலுத்துவீங்க. அரை மணி நேரத்துல சாப்பாடு வந்துடும். வேற ஏதாவது வேணுமா?",
+     "person_said": "ஆமா."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.372,
+     "carry_on": 0.628
+    }
+   },
+   {
+    "t": 85.66,
+    "took": 0.072,
+    "state": {
+     "agent_is_saying": "சரி, 2 மசாலா தோசை, டீ. அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. ஆன்லைன்ல பணம் செலுத்துவீங்க. அரை மணி நேரத்துல சாப்பாடு வந்துடும். வேற ஏதாவது வேணுமா?",
+     "person_said": "ஆமா."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.372,
+     "carry_on": 0.628
+    }
+   },
+   {
+    "t": 86.35,
+    "took": 0.058,
+    "state": {
+     "agent_is_saying": "சரி, 2 மசாலா தோசை, டீ. அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. ஆன்லைன்ல பணம் செலுத்துவீங்க. அரை மணி நேரத்துல சாப்பாடு வந்துடும். வேற ஏதாவது வேணுமா?",
+     "person_said": "ஆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.249,
+     "carry_on": 0.751
+    }
+   },
+   {
+    "t": 88.49,
+    "took": 0.087,
+    "state": {
+     "agent_last_said": "சரி, 2 மசாலா தோசை, டீ. அண்ணா நகர் 4ஆவது தெரு, வீட்டியல் 17. ஆன்லைன்ல பணம் செலுத்துவீங்க. அரை மணி நேரத்துல சாப்பாடு வந்துடும். வேற ஏதாவது வேணுமா?",
+     "person_said": "தாரா வா.",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.056,
+     "answer": 0.456,
+     "ignore": 0.488
+    }
+   },
+   {
+    "t": 89.34,
+    "took": 0.08,
+    "state": {
+     "agent_is_saying": "சரி, உங்க ஆர்டர் கன்ஃபார்ம் ஆயிடுச்சு. வேற ஏதாவது உதவி வேணுமா?",
+     "person_said": "ஆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.481,
+     "carry_on": 0.519
+    }
+   },
+   {
+    "t": 92.73,
+    "took": 0.064,
+    "state": {
+     "agent_is_saying": "சரி, உங்க ஆர்டர் கன்ஃபார்ம் ஆயிடுச்சு. வேற ஏதாவது உதவி வேணுமா?",
+     "person_said": "ம்."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.135,
+     "carry_on": 0.865
+    }
+   },
+   {
+    "t": 94.46,
+    "took": 0.077,
+    "state": {
+     "agent_last_said": "சரி, உங்க ஆர்டர் கன்ஃபார்ம் ஆயிடுச்சு. வேற ஏதாவது உதவி வேணுமா?",
+     "person_said": "சரி, தேங்க்ஸ்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.08,
+     "answer": 0.872,
+     "ignore": 0.048
+    }
+   },
+   {
+    "t": 97.19,
+    "took": 0.074,
+    "state": {
+     "agent_is_saying": "சரி, உங்க ஆர்டர் கன்ஃபார்ம் ஆயிடுச்சு. அரை மணி நேரத்துல சாப்பாடு வந்துடும். நன்றி.",
+     "person_said": "ஆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.085,
+     "carry_on": 0.915
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.81,
+     0.09
+    ],
+    [
+     8.2,
+     0.1
+    ],
+    [
+     14.15,
+     0.17
+    ],
+    [
+     17.67,
+     0.09
+    ],
+    [
+     20.91,
+     0.1
+    ],
+    [
+     23.73,
+     0.1
+    ],
+    [
+     31.67,
+     0.17
+    ],
+    [
+     34.02,
+     0.16
+    ],
+    [
+     38.58,
+     0.18
+    ],
+    [
+     44.86,
+     0.23
+    ],
+    [
+     51.29,
+     0.14
+    ],
+    [
+     54.07,
+     0.18
+    ],
+    [
+     56.17,
+     0.18
+    ],
+    [
+     59.9,
+     0.18
+    ],
+    [
+     67.74,
+     0.11
+    ],
+    [
+     75.58,
+     0.31
+    ],
+    [
+     88.49,
+     0.11
+    ],
+    [
+     94.46,
+     0.3
+    ]
+   ],
+   "voice": [
+    [
+     3.95,
+     1.95
+    ],
+    [
+     14.33,
+     0.2
+    ],
+    [
+     14.35,
+     0.24
+    ],
+    [
+     17.77,
+     0.14
+    ],
+    [
+     17.79,
+     0.21
+    ],
+    [
+     21.02,
+     0.13
+    ],
+    [
+     21.02,
+     0.22
+    ],
+    [
+     23.84,
+     0.12
+    ],
+    [
+     23.87,
+     0.26
+    ],
+    [
+     34.2,
+     0.17
+    ],
+    [
+     34.21,
+     0.27
+    ],
+    [
+     38.76,
+     0.13
+    ],
+    [
+     38.78,
+     0.27
+    ],
+    [
+     45.16,
+     0.25
+    ],
+    [
+     45.11,
+     0.31
+    ],
+    [
+     60.11,
+     0.19
+    ],
+    [
+     60.11,
+     0.26
+    ],
+    [
+     60.14,
+     0.23
+    ],
+    [
+     67.85,
+     0.13
+    ],
+    [
+     67.86,
+     0.12
+    ],
+    [
+     75.9,
+     1.48
+    ],
+    [
+     75.92,
+     1.46
+    ],
+    [
+     75.94,
+     1.44
+    ],
+    [
+     75.95,
+     1.43
+    ],
+    [
+     75.93,
+     1.46
+    ],
+    [
+     88.62,
+     0.13
+    ],
+    [
+     88.63,
+     0.14
+    ],
+    [
+     94.78,
+     0.13
+    ],
+    [
+     94.77,
+     0.14
+    ],
+    [
+     94.79,
+     0.2
+    ]
+   ],
+   "ears": [
+    [
+     3.61,
+     0.19
+    ],
+    [
+     6.29,
+     0.1
+    ],
+    [
+     8.05,
+     0.14
+    ],
+    [
+     11.17,
+     0.18
+    ],
+    [
+     12.97,
+     0.14
+    ],
+    [
+     14.05,
+     0.1
+    ],
+    [
+     17.49,
+     0.18
+    ],
+    [
+     18.94,
+     0.15
+    ],
+    [
+     20.78,
+     0.13
+    ],
+    [
+     21.56,
+     0.19
+    ],
+    [
+     23.6,
+     0.13
+    ],
+    [
+     24.93,
+     0.1
+    ],
+    [
+     26.6,
+     0.12
+    ],
+    [
+     27.86,
+     0.11
+    ],
+    [
+     31.46,
+     0.21
+    ],
+    [
+     33.86,
+     0.14
+    ],
+    [
+     35.33,
+     0.16
+    ],
+    [
+     37.54,
+     0.13
+    ],
+    [
+     38.41,
+     0.17
+    ],
+    [
+     39.96,
+     0.19
+    ],
+    [
+     41.21,
+     0.12
+    ],
+    [
+     42.22,
+     0.2
+    ],
+    [
+     43.29,
+     0.13
+    ],
+    [
+     44.7,
+     0.16
+    ],
+    [
+     48.14,
+     0.11
+    ],
+    [
+     49.46,
+     0.12
+    ],
+    [
+     51.17,
+     0.12
+    ],
+    [
+     53.94,
+     0.13
+    ],
+    [
+     55.17,
+     0.15
+    ],
+    [
+     56.02,
+     0.14
+    ],
+    [
+     57.21,
+     0.13
+    ],
+    [
+     58.56,
+     0.16
+    ],
+    [
+     59.14,
+     0.1
+    ],
+    [
+     59.73,
+     0.17
+    ],
+    [
+     61.25,
+     0.16
+    ],
+    [
+     62.1,
+     0.14
+    ],
+    [
+     63.97,
+     0.13
+    ],
+    [
+     66.73,
+     0.1
+    ],
+    [
+     67.61,
+     0.12
+    ],
+    [
+     69.73,
+     0.1
+    ],
+    [
+     71.01,
+     0.1
+    ],
+    [
+     72.76,
+     0.14
+    ],
+    [
+     75.45,
+     0.13
+    ],
+    [
+     77.68,
+     0.12
+    ],
+    [
+     78.45,
+     0.11
+    ],
+    [
+     82.25,
+     0.1
+    ],
+    [
+     83.69,
+     0.14
+    ],
+    [
+     85.5,
+     0.16
+    ],
+    [
+     86.25,
+     0.1
+    ],
+    [
+     88.34,
+     0.15
+    ],
+    [
+     89.21,
+     0.13
+    ],
+    [
+     91.34,
+     0.1
+    ],
+    [
+     92.6,
+     0.12
+    ],
+    [
+     94.32,
+     0.13
+    ],
+    [
+     96.17,
+     0.15
+    ],
+    [
+     97.06,
+     0.13
+    ],
+    [
+     98.58,
+     0.12
+    ],
+    [
+     100.05,
+     0.1
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Children playing",
+ "weak_signal": false
+}

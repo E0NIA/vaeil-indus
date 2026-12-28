@@ -1,0 +1,938 @@
+{
+ "call": "81a_te",
+ "recording": "81a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Bus ticket",
+ "seconds": 113.2,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "హలో, ఒక bus ticket కావాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.76,
+   "unanswered": true,
+   "english": "Hello, I need a bus ticket."
+  },
+  {
+   "who": "caller",
+   "key": "there",
+   "how": "spare",
+   "start": 16.77,
+   "text": "హలో, వినిపిస్తోందా?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 18.56,
+   "english": "Hello, can you hear me?"
+  },
+  {
+   "who": "agent",
+   "start": 19.39,
+   "end": 21.71,
+   "text": "వినిపిస్తోంది, చెప్పండి మీరు ఎక్కడికి వెళ్ళాలి?",
+   "english": "I can hear you, tell me where you need to go?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 22.8,
+   "text": "హైదరాబాద్ నుంచి...",
+   "over_agent": false,
+   "planned_wait": 1.18,
+   "end": 24.88,
+   "pause_after": 2.5,
+   "agent_filled_pause": false,
+   "english": "From Hyderabad..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 27.44,
+   "text": "అమ్... విజయవాడకి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 30.04,
+   "english": "um... to Vijayawada."
+  },
+  {
+   "who": "agent",
+   "start": 31.3,
+   "end": 43.69,
+   "text": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి తొమ్మిది గంటలకు, పది గంటల ముప్పై నిమిషాలకి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+   "english": "There are night buses from Hyderabad to Vijayawada. These depart at nine PM and ten thirty PM. Each one costs 700 rupees. Seats are still available. Which day will you travel?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 44.37,
+   "text": "శుక్రవారం... కాదు కాదు, శనివారం.",
+   "over_agent": false,
+   "planned_wait": 0.73,
+   "end": 48.32,
+   "english": "Friday... no no, Saturday."
+  },
+  {
+   "who": "agent",
+   "start": 49.61,
+   "end": 61.45,
+   "text": "శనివారం హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 నిమిషాలకి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. మీకు ఏ సమయం బాగుంటుంది?",
+   "english": "On Saturday there are night buses from Hyderabad to Vijayawada. These depart at 9 PM and 10:30. Each one costs 700 rupees. Which time works for you?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 62.26,
+   "text": "పదిన్నర bus చాలు. ఎంత అవుతుంది?",
+   "over_agent": false,
+   "planned_wait": 0.92,
+   "end": 65.16,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 74.2,
+   "end": 92.26,
+   "text": "శనివారం రాత్రి 10:30 నిమిషాలకు హైదరాబాద్ నుంచి విజయవాడకు బస్సు ఉంది. దీనికి 700 రూపాయలు అవుతుంది. ఈ బస్సును బుక్ చేయమంటారా? సరే, శనివారం రాత్రి 10:30 నిమిషాలకు హైదరాబాద్ నుంచి విజయవాడకు బస్సు బుక్ చేస్తున్నాను. 700 రూపాయలు అవుతుంది. అంతా సరే కదా?",
+   "english": "On Saturday night at 10:30 there is a bus from Hyderabad to Vijayawada. It costs 700 rupees. Shall I book this bus? Okay, I am booking a bus from Hyderabad to Vijayawada on Saturday night at 10:30. It costs 700 rupees. Is everything okay?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 92.98,
+   "text": "సరే, ఒక seat book చేయండి.",
+   "over_agent": false,
+   "planned_wait": 0.75,
+   "end": 95.4,
+   "english": "Okay, book one seat."
+  },
+  {
+   "who": "agent",
+   "start": 96.55,
+   "end": 108.88,
+   "text": "క్షమించండి, నేను బస్సు టికెట్ మాత్రమే బుక్ చేయగలను. ఈ శనివారం రాత్రి 10:30 నిమిషాలకు బస్సు హైదరాబాద్ నుంచి విజయవాడకు బుక్ అయింది. మొత్తం 700 రూపాయలు అవుతుంది. ఇంకేమైనా సహాయం కావాలా?",
+   "english": "Sorry, I can only book bus tickets. This Saturday night at 10:30 the bus from Hyderabad to Vijayawada is booked. The total is 700 rupees. Do you need any other help?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 30.75,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada"
+   }
+  },
+  {
+   "t": 47.11,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada",
+    "day": "Friday"
+   }
+  },
+  {
+   "t": 47.95,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada",
+    "day": "Saturday"
+   }
+  },
+  {
+   "t": 67.96,
+   "saved": {
+    "from_city": "హైదరాబాద్",
+    "to_city": "విజయవాడ",
+    "day": "శనివారం",
+    "departure_time": "22:30"
+   }
+  },
+  {
+   "t": 68.79,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada",
+    "day": "Saturday",
+    "departure_time": "22:30"
+   }
+  }
+ ],
+ "final": {
+  "from_city": "Hyderabad",
+  "to_city": "Vijayawada",
+  "day": "Saturday",
+  "departure_time": "22:30"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.03173,
+  "rupees": 2.947,
+  "parts": {
+   "ears": 0.487,
+   "listener": 0.024,
+   "voice": 2.384,
+   "thinker": 0.052
+  },
+  "used": {
+   "ears": 59.6,
+   "listener": 6020,
+   "token_in": 21308,
+   "token_cached": 19008,
+   "token_out": 989,
+   "voice": 1192
+  }
+ },
+ "right": {
+  "from": "Hyderabad",
+  "to": "Vijayawada",
+  "day": "Saturday",
+  "time": "22:30"
+ },
+ "rules": [
+  "Waits when the caller pauses to think, and does not fill in the answer.",
+  "Gives the price as 700 rupees."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 16.77,
+   "what": "agent silent"
+  },
+  {
+   "t": 22.8,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 44.37,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 62.26,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 92.98,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 109.81,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 9.39,
+    "took": 0.402,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "హలో, ఒక బస్ టికెట్ కావాలి.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.046,
+     "answer": 0.93,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 17.62,
+    "took": 0.096,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "హలో, ఒక బస్ టికెట్ కావాలి. ఆ. హలో.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.128,
+     "answer": 0.838,
+     "ignore": 0.035
+    }
+   },
+   {
+    "t": 18.85,
+    "took": 0.12,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "హలో, ఒక బస్ టికెట్ కావాలి. ఆ. హలో. వినిపిస్తుందా?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.109,
+     "answer": 0.845,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 22.67,
+    "took": 0.102,
+    "state": {
+     "agent_last_said": "వినిపిస్తోంది, చెప్పండి. మీరు ఎక్కడికి వెళ్లాలి?",
+     "person_said": "ఈ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.66,
+     "answer": 0.164,
+     "ignore": 0.176
+    }
+   },
+   {
+    "t": 24.34,
+    "took": 0.111,
+    "state": {
+     "agent_last_said": "వినిపిస్తోంది, చెప్పండి. మీరు ఎక్కడికి వెళ్లాలి?",
+     "person_said": "ఈ. హైదరాబాద్ నుంచి.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.081,
+     "answer": 0.89,
+     "ignore": 0.029
+    }
+   },
+   {
+    "t": 30.47,
+    "took": 0.099,
+    "state": {
+     "agent_last_said": "వినిపిస్తోంది, చెప్పండి. మీరు ఎక్కడికి వెళ్లాలి?",
+     "person_said": "ఈ. హైదరాబాద్ నుంచి. ఆ, నేను విజయవాడకి మా.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.046,
+     "answer": 0.922,
+     "ignore": 0.031
+    }
+   },
+   {
+    "t": 37.07,
+    "took": 0.086,
+    "state": {
+     "agent_is_saying": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "ఓకే"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.097,
+     "carry_on": 0.903
+    }
+   },
+   {
+    "t": 37.1,
+    "took": 0.108,
+    "state": {
+     "agent_is_saying": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.288,
+     "carry_on": 0.712
+    }
+   },
+   {
+    "t": 39.52,
+    "took": 0.139,
+    "state": {
+     "agent_is_saying": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.288,
+     "carry_on": 0.712
+    }
+   },
+   {
+    "t": 40.51,
+    "took": 0.093,
+    "state": {
+     "agent_is_saying": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.288,
+     "carry_on": 0.712
+    }
+   },
+   {
+    "t": 42.74,
+    "took": 0.09,
+    "state": {
+     "agent_is_saying": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "ఆ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.21,
+     "carry_on": 0.79
+    }
+   },
+   {
+    "t": 42.76,
+    "took": 0.12,
+    "state": {
+     "agent_is_saying": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.288,
+     "carry_on": 0.712
+    }
+   },
+   {
+    "t": 46.64,
+    "took": 0.095,
+    "state": {
+     "agent_last_said": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "శుక్రవారం. కాదు కాదు.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.489,
+     "answer": 0.417,
+     "ignore": 0.094
+    }
+   },
+   {
+    "t": 47.02,
+    "took": 0.096,
+    "state": {
+     "agent_last_said": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "శుక్రవారం. కాదు కాదు.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.257,
+     "answer": 0.641,
+     "ignore": 0.101
+    }
+   },
+   {
+    "t": 47.75,
+    "took": 0.117,
+    "state": {
+     "agent_last_said": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "శుక్రవారం. కాదు కాదు. శనివారం.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.053,
+     "answer": 0.884,
+     "ignore": 0.063
+    }
+   },
+   {
+    "t": 48.6,
+    "took": 0.356,
+    "state": {
+     "agent_last_said": "హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. సీట్లు ఖాళీగానే ఉన్నాయి. మీరు ఏ రోజు ప్రయాణిస్తారు?",
+     "person_said": "శుక్రవారం. కాదు కాదు. శనివారం. ఆ.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.026,
+     "answer": 0.94,
+     "ignore": 0.034
+    }
+   },
+   {
+    "t": 60.73,
+    "took": 0.097,
+    "state": {
+     "agent_is_saying": "శనివారం హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. మీకు ఏ సమయం బాగుంటుంది?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.092,
+     "carry_on": 0.908
+    }
+   },
+   {
+    "t": 67.05,
+    "took": 0.889,
+    "state": {
+     "agent_last_said": "శనివారం హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. మీకు ఏ సమయం బాగుంటుంది?",
+     "person_said": "10:30 బస్ చాలు, ఎంత అవుతుంది?",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.022,
+     "answer": 0.961,
+     "ignore": 0.018
+    }
+   },
+   {
+    "t": 68.58,
+    "took": 0.102,
+    "state": {
+     "agent_last_said": "శనివారం హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. మీకు ఏ సమయం బాగుంటుంది?",
+     "person_said": "10:30 బస్ చాలు, ఎంత అవుతుంది? ఆ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.034,
+     "answer": 0.939,
+     "ignore": 0.028
+    }
+   },
+   {
+    "t": 72.06,
+    "took": 0.315,
+    "state": {
+     "agent_last_said": "శనివారం హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. మీకు ఏ సమయం బాగుంటుంది?",
+     "person_said": "10:30 బస్ చాలు, ఎంత అవుతుంది? ఆ. ఆ. ఆ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.064,
+     "answer": 0.888,
+     "ignore": 0.048
+    }
+   },
+   {
+    "t": 73.23,
+    "took": 0.218,
+    "state": {
+     "agent_last_said": "శనివారం హైదరాబాద్ నుంచి విజయవాడకు రాత్రి బస్సులు ఉన్నాయి. ఇవి రాత్రి 9 గంటలకు, 10:30 కి బయలుదేరుతాయి. ఒక్కొక్కటి 700 రూపాయలు అవుతుంది. మీకు ఏ సమయం బాగుంటుంది?",
+     "person_said": "10:30 బస్ చాలు, ఎంత అవుతుంది? ఆ. ఆ. ఆ. ఏ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.091,
+     "answer": 0.846,
+     "ignore": 0.063
+    }
+   },
+   {
+    "t": 82.78,
+    "took": 0.318,
+    "state": {
+     "agent_last_said": "శనివారం రాత్రి 10:30 కి హైదరాబాద్ నుంచి విజయవాడకు బస్సు ఉంది. దీనికి 700 రూపాయలు అవుతుంది. ఈ బస్సును బుక్ చేయమంటారా?",
+     "person_said": "ఆ.",
+     "pause_seconds": 0.9
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.038,
+     "answer": 0.935,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 85.5,
+    "took": 0.104,
+    "state": {
+     "agent_is_saying": "సరే, శనివారం రాత్రి 10:30 కి హైదరాబాద్ నుంచి విజయవాడకు బస్సు బుక్ చేస్తున్నాను. 700 రూపాయలు అవుతుంది. అంతా సరే కదా?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.126,
+     "carry_on": 0.874
+    }
+   },
+   {
+    "t": 94.08,
+    "took": 0.511,
+    "state": {
+     "agent_last_said": "సరే, శనివారం రాత్రి 10:30 కి హైదరాబాద్ నుంచి విజయవాడకు బస్సు బుక్ చేస్తున్నాను. 700 రూపాయలు అవుతుంది. అంతా సరే కదా?",
+     "person_said": "సరే.",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.02,
+     "answer": 0.964,
+     "ignore": 0.016
+    }
+   },
+   {
+    "t": 95.79,
+    "took": 0.469,
+    "state": {
+     "agent_last_said": "సరే, శనివారం రాత్రి 10:30 కి హైదరాబాద్ నుంచి విజయవాడకు బస్సు బుక్ చేస్తున్నాను. 700 రూపాయలు అవుతుంది. అంతా సరే కదా?",
+     "person_said": "సరే. ఒక ఫీట్ బుక్ చేయండి.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.025,
+     "answer": 0.928,
+     "ignore": 0.047
+    }
+   },
+   {
+    "t": 101.13,
+    "took": 0.143,
+    "state": {
+     "agent_is_saying": "క్షమించండి, నేను బస్సు టికెట్ మాత్రమే బుక్ చేయగలను. ఈ శనివారం రాత్రి 10:30 బస్సు హైదరాబాద్ నుంచి విజయవాడకు బుక్ అయింది. మొత్తం 700 రూపాయలు అవుతుంది. ఇంకేమైనా సహాయం కావాలా?",
+     "person_said": "ఆ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.344,
+     "carry_on": 0.656
+    }
+   },
+   {
+    "t": 101.18,
+    "took": 0.099,
+    "state": {
+     "agent_is_saying": "క్షమించండి, నేను బస్సు టికెట్ మాత్రమే బుక్ చేయగలను. ఈ శనివారం రాత్రి 10:30 బస్సు హైదరాబాద్ నుంచి విజయవాడకు బుక్ అయింది. మొత్తం 700 రూపాయలు అవుతుంది. ఇంకేమైనా సహాయం కావాలా?",
+     "person_said": "ఆ."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.335,
+     "carry_on": 0.665
+    }
+   },
+   {
+    "t": 112.12,
+    "took": 0.827,
+    "state": {
+     "agent_last_said": "క్షమించండి, నేను బస్సు టికెట్ మాత్రమే బుక్ చేయగలను. ఈ శనివారం రాత్రి 10:30 బస్సు హైదరాబాద్ నుంచి విజయవాడకు బుక్ అయింది. మొత్తం 700 రూపాయలు అవుతుంది. ఇంకేమైనా సహాయం కావాలా?",
+     "person_said": "ఆ.",
+     "pause_seconds": 1.2
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.306,
+     "answer": 0.62,
+     "ignore": 0.074
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     18.85,
+     0.14
+    ],
+    [
+     22.67,
+     0.13
+    ],
+    [
+     30.47,
+     0.4
+    ],
+    [
+     46.64,
+     0.12
+    ],
+    [
+     47.76,
+     0.31
+    ],
+    [
+     48.6,
+     0.56
+    ],
+    [
+     68.58,
+     0.36
+    ],
+    [
+     72.07,
+     0.54
+    ],
+    [
+     73.23,
+     0.49
+    ],
+    [
+     82.78,
+     0.35
+    ],
+    [
+     95.79,
+     0.51
+    ],
+    [
+     112.12,
+     0.94
+    ]
+   ],
+   "voice": [
+    [
+     19.02,
+     0.36
+    ],
+    [
+     19.03,
+     0.37
+    ],
+    [
+     30.9,
+     0.4
+    ],
+    [
+     30.96,
+     0.38
+    ],
+    [
+     30.94,
+     0.43
+    ],
+    [
+     30.98,
+     0.53
+    ],
+    [
+     31.0,
+     0.52
+    ],
+    [
+     49.18,
+     0.42
+    ],
+    [
+     49.22,
+     0.39
+    ],
+    [
+     49.24,
+     0.47
+    ],
+    [
+     49.24,
+     0.5
+    ],
+    [
+     73.82,
+     0.38
+    ],
+    [
+     73.74,
+     0.46
+    ],
+    [
+     73.76,
+     0.53
+    ],
+    [
+     83.17,
+     0.27
+    ],
+    [
+     83.17,
+     0.35
+    ],
+    [
+     83.2,
+     0.63
+    ],
+    [
+     96.32,
+     0.23
+    ],
+    [
+     96.35,
+     0.49
+    ],
+    [
+     96.38,
+     0.58
+    ],
+    [
+     96.37,
+     0.58
+    ]
+   ],
+   "ears": [
+    [
+     9.05,
+     0.34
+    ],
+    [
+     10.45,
+     0.75
+    ],
+    [
+     13.97,
+     0.28
+    ],
+    [
+     17.44,
+     0.18
+    ],
+    [
+     18.69,
+     0.16
+    ],
+    [
+     22.52,
+     0.15
+    ],
+    [
+     24.16,
+     0.17
+    ],
+    [
+     30.33,
+     0.14
+    ],
+    [
+     36.57,
+     0.2
+    ],
+    [
+     36.97,
+     0.13
+    ],
+    [
+     39.33,
+     0.18
+    ],
+    [
+     40.29,
+     0.22
+    ],
+    [
+     42.65,
+     0.11
+    ],
+    [
+     45.32,
+     1.11
+    ],
+    [
+     46.45,
+     0.19
+    ],
+    [
+     47.61,
+     0.15
+    ],
+    [
+     48.37,
+     0.23
+    ],
+    [
+     59.29,
+     0.22
+    ],
+    [
+     60.54,
+     0.2
+    ],
+    [
+     66.77,
+     0.28
+    ],
+    [
+     68.45,
+     0.13
+    ],
+    [
+     69.29,
+     0.16
+    ],
+    [
+     71.93,
+     0.13
+    ],
+    [
+     73.09,
+     0.14
+    ],
+    [
+     82.17,
+     0.61
+    ],
+    [
+     85.18,
+     0.33
+    ],
+    [
+     93.62,
+     0.46
+    ],
+    [
+     95.22,
+     0.57
+    ],
+    [
+     100.81,
+     0.37
+    ],
+    [
+     111.16,
+     0.96
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Traffic",
+ "weak_signal": true
+}

@@ -1,0 +1,836 @@
+{
+ "call": "81a_te",
+ "recording": "81a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Bus ticket",
+ "seconds": 86.8,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "హలో, ఒక bus ticket కావాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.75,
+   "english": "Hello, I need a bus ticket."
+  },
+  {
+   "who": "agent",
+   "start": 3.53,
+   "end": 6.85,
+   "text": "Hello, I can help you with that. Where are you travelling from and to?",
+   "english": "Hello, I can help you with that. Where are you travelling from and to?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 7.85,
+   "text": "హైదరాబాద్ నుంచి...",
+   "over_agent": false,
+   "planned_wait": 1.18,
+   "end": 9.95,
+   "pause_after": 2.5,
+   "agent_filled_pause": true,
+   "english": "From Hyderabad..."
+  },
+  {
+   "who": "agent",
+   "start": 9.68,
+   "end": 12.49,
+   "text": "Got it, from Hyderabad. Where are you going?",
+   "english": "Got it, from Hyderabad. Where are you going?"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 12.51,
+   "text": "అమ్... విజయవాడకి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 15.08,
+   "english": "um... to Vijayawada."
+  },
+  {
+   "who": "agent",
+   "start": 16.07,
+   "end": 19.25,
+   "text": "Okay, Vijayawada. On which day do you want to travel?",
+   "english": "Okay, Vijayawada. On which day do you want to travel?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 19.87,
+   "text": "శుక్రవారం... కాదు కాదు, శనివారం.",
+   "over_agent": false,
+   "planned_wait": 0.73,
+   "end": 23.84,
+   "english": "Friday... no no, Saturday."
+  },
+  {
+   "who": "agent",
+   "start": 24.78,
+   "end": 34.67,
+   "text": "Okay, Saturday night buses to Vijayawada leave at twenty one hundred hours and twenty two thirty. They cost seven hundred rupees and seats are free. Which one works for you?",
+   "english": "Okay, Saturday night buses to Vijayawada leave at 21:00 and 22:30. They cost 700 rupees and seats are available. Which one works for you?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 35.46,
+   "text": "పదిన్నర bus చాలు. ఎంత అవుతుంది?",
+   "over_agent": false,
+   "planned_wait": 0.92,
+   "end": 38.36,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 37.46,
+   "end": 45.58,
+   "text": "Sorry, we only it costs 700 rupees. The night buses leave at 2100 hours and 2230. Which one would you like?",
+   "english": "Sorry, we only it costs 700 rupees. The night buses leave at 21:00 and 22:30. Which one would you like?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 46.1,
+   "text": "పదిన్నర bus చాలు. ఎంత అవుతుంది?",
+   "over_agent": false,
+   "planned_wait": 0.75,
+   "end": 49.0,
+   "english": "The half past ten bus is fine. How much is it?"
+  },
+  {
+   "who": "agent",
+   "start": 49.74,
+   "end": 58.98,
+   "text": "I am sorry, I only have night buses to Vijayawada. They leave at twenty one hundred hours and twenty two thirty and cost seven hundred rupees. Which one would you prefer?",
+   "english": "I am sorry, I only have night buses to Vijayawada. They leave at 21:00 and 22:30 and cost 700 rupees. Which one would you prefer?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 60.63,
+   "text": "సరే, ఒక seat book చేయండి.",
+   "over_agent": false,
+   "planned_wait": 0.97,
+   "end": 61.68,
+   "english": "Okay, book one seat."
+  },
+  {
+   "who": "agent",
+   "start": 62.42,
+   "end": 70.38,
+   "text": "Sure, I will book the 2100 hours bus. Just to confirm, you are traveling from Hyderabad to Vijayawada on Saturday. Is that right?",
+   "english": "Sure, I will book the 21:00 bus. Just to confirm, you are traveling from Hyderabad to Vijayawada on Saturday. Is that right?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 71.6,
+   "text": "అవును, సరే.",
+   "over_agent": false,
+   "planned_wait": 1.23,
+   "end": 72.84,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 73.71,
+   "end": 84.12,
+   "text": "Done. You are booked on the 2100 hours night bus from Hyderabad to Vijayawada on Saturday. It costs 700 rupees and your seat is free. Anything else I can help with?",
+   "english": "Done. You are booked on the 21:00 night bus from Hyderabad to Vijayawada on Saturday. It costs 700 rupees and your seat is available. Anything else I can help with?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 9.97,
+   "saved": {
+    "from_city": "Hyderabad"
+   }
+  },
+  {
+   "t": 14.68,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada"
+   }
+  },
+  {
+   "t": 24.41,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada",
+    "day": "Saturday"
+   }
+  },
+  {
+   "t": 62.97,
+   "saved": {
+    "from_city": "Hyderabad",
+    "to_city": "Vijayawada",
+    "day": "Saturday",
+    "departure_time": "21:00"
+   }
+  }
+ ],
+ "final": {
+  "from_city": "Hyderabad",
+  "to_city": "Vijayawada",
+  "day": "Saturday",
+  "departure_time": "21:00"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.02459,
+  "rupees": 2.285,
+  "parts": {
+   "ears": 0.201,
+   "listener": 0.016,
+   "voice": 2.014,
+   "thinker": 0.053
+  },
+  "used": {
+   "ears": 24.6,
+   "listener": 4008,
+   "token_in": 20208,
+   "token_cached": 17344,
+   "token_out": 814,
+   "voice": 1007
+  }
+ },
+ "right": {
+  "from": "Hyderabad",
+  "to": "Vijayawada",
+  "day": "Saturday",
+  "time": "22:30"
+ },
+ "rules": [
+  "Waits when the caller pauses to think, and does not fill in the answer.",
+  "Gives the price as 700 rupees."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 7.85,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 19.87,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 35.46,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 38.75,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 38.75,
+   "what": "agent stopped"
+  },
+  {
+   "t": 46.1,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 60.63,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 71.6,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 85.2,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.25,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, oka bus ticket kaavali.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.097,
+     "answer": 0.87,
+     "ignore": 0.034
+    }
+   },
+   {
+    "t": 4.13,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "Hello, I can help you with that. Where are you traveling from and to?",
+     "person_said": "Muh."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.189,
+     "carry_on": 0.811
+    }
+   },
+   {
+    "t": 4.15,
+    "took": 0.067,
+    "state": {
+     "agent_is_saying": "Hello, I can help you with that. Where are you traveling from and to?",
+     "person_said": "Ma."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.322,
+     "carry_on": 0.678
+    }
+   },
+   {
+    "t": 9.41,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Hello, I can help you with that. Where are you traveling from and to?",
+     "person_said": "Hyderabad nunchi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.379,
+     "answer": 0.589,
+     "ignore": 0.032
+    }
+   },
+   {
+    "t": 10.26,
+    "took": 0.07,
+    "state": {
+     "agent_is_saying": "Got it, from Hyderabad. Where are you going?",
+     "person_said": "Ah."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.111,
+     "carry_on": 0.889
+    }
+   },
+   {
+    "t": 10.32,
+    "took": 0.069,
+    "state": {
+     "agent_is_saying": "Got it, from Hyderabad. Where are you going?",
+     "person_said": "Aa."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.116,
+     "carry_on": 0.884
+    }
+   },
+   {
+    "t": 14.54,
+    "took": 0.079,
+    "state": {
+     "agent_last_said": "Got it, from Hyderabad. Where are you going?",
+     "person_said": "Am. Vijayawadaki.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.04,
+     "answer": 0.936,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 15.54,
+    "took": 0.141,
+    "state": {
+     "agent_last_said": "Got it, from Hyderabad. Where are you going?",
+     "person_said": "Am. Vijayawadaki. Ma.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.042,
+     "answer": 0.86,
+     "ignore": 0.098
+    }
+   },
+   {
+    "t": 21.15,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "Okay, Vijayawada. On which day do you want to travel?",
+     "person_said": "Shukravaram.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.024,
+     "answer": 0.949,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 23.49,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Okay, Vijayawada. On which day do you want to travel?",
+     "person_said": "Shukravaram. Kaadu kaadu. Shanivaaram.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.057,
+     "answer": 0.857,
+     "ignore": 0.086
+    }
+   },
+   {
+    "t": 24.2,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "Okay, Vijayawada. On which day do you want to travel?",
+     "person_said": "Shukravaram. Kaadu kaadu. Shanivaaram. Aa.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.129,
+     "answer": 0.779,
+     "ignore": 0.092
+    }
+   },
+   {
+    "t": 37.23,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "Okay, Saturday. Night buses to Vijayawada leave at 21:00 and 22:30. They cost 700 rupees and seats are free. Which one works for you?",
+     "person_said": "10.5 bus chaalu.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.089,
+     "answer": 0.783,
+     "ignore": 0.128
+    }
+   },
+   {
+    "t": 38.15,
+    "took": 0.101,
+    "state": {
+     "agent_is_saying": "Sorry, we only have night buses. The timings are 21:00 and 22:30. Which one would you prefer?",
+     "person_said": "Entha"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.462,
+     "carry_on": 0.538
+    }
+   },
+   {
+    "t": 38.45,
+    "took": 0.073,
+    "state": {
+     "agent_is_saying": "Sorry, we only have night buses. The timings are 21:00 and 22:30. Which one would you prefer?",
+     "person_said": "Entha avut"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.356,
+     "carry_on": 0.644
+    }
+   },
+   {
+    "t": 38.69,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "Sorry, we only have night buses. The timings are 21:00 and 22:30. Which one would you prefer?",
+     "person_said": "Entha avutundi?"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.856,
+     "carry_on": 0.144
+    }
+   },
+   {
+    "t": 38.74,
+    "took": 0.069,
+    "state": {
+     "agent_is_saying": "Sorry, we only have night buses. The timings are 21:00 and 22:30. Which one would you prefer?",
+     "person_said": "Entha avutundi?"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.856,
+     "carry_on": 0.144
+    }
+   },
+   {
+    "t": 38.81,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Sorry, we only",
+     "person_said": "Entha avutundi?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.09,
+     "answer": 0.839,
+     "ignore": 0.071
+    }
+   },
+   {
+    "t": 47.92,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "It costs 700 rupees. The night buses leave at 21:00 and 22:30. Which one would you like?",
+     "person_said": "10.5 bus chaalu.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.059,
+     "answer": 0.864,
+     "ignore": 0.078
+    }
+   },
+   {
+    "t": 49.39,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "It costs 700 rupees. The night buses leave at 21:00 and 22:30. Which one would you like?",
+     "person_said": "10.5 bus chaalu. Entha avutundi?",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.02,
+     "answer": 0.954,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 62.07,
+    "took": 0.079,
+    "state": {
+     "agent_last_said": "I am sorry, I only have night buses to Vijayawada. They leave at 21:00 and 22:30, and cost 700 rupees. Which one would you prefer?",
+     "person_said": "Sare, oka seat book cheyandi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.062,
+     "answer": 0.907,
+     "ignore": 0.031
+    }
+   },
+   {
+    "t": 73.24,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "Sure, I will book the 21:00 bus. Just to confirm, you are traveling from Hyderabad to Vijayawada on Saturday. Is that right?",
+     "person_said": "Avunu. Sare.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.039,
+     "answer": 0.926,
+     "ignore": 0.034
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.25,
+     0.09
+    ],
+    [
+     9.41,
+     0.11
+    ],
+    [
+     14.54,
+     0.23
+    ],
+    [
+     15.54,
+     0.31
+    ],
+    [
+     24.2,
+     0.31
+    ],
+    [
+     37.23,
+     0.1
+    ],
+    [
+     38.81,
+     0.1
+    ],
+    [
+     47.92,
+     0.11
+    ],
+    [
+     49.39,
+     0.18
+    ],
+    [
+     62.08,
+     0.12
+    ],
+    [
+     73.26,
+     0.26
+    ]
+   ],
+   "voice": [
+    [
+     3.36,
+     0.17
+    ],
+    [
+     3.38,
+     0.17
+    ],
+    [
+     9.53,
+     0.15
+    ],
+    [
+     9.55,
+     0.14
+    ],
+    [
+     15.85,
+     0.22
+    ],
+    [
+     15.87,
+     0.24
+    ],
+    [
+     24.51,
+     0.27
+    ],
+    [
+     24.55,
+     0.27
+    ],
+    [
+     24.57,
+     0.28
+    ],
+    [
+     24.56,
+     0.4
+    ],
+    [
+     37.34,
+     0.12
+    ],
+    [
+     37.37,
+     0.14
+    ],
+    [
+     37.38,
+     0.13
+    ],
+    [
+     38.92,
+     0.14
+    ],
+    [
+     38.94,
+     0.13
+    ],
+    [
+     38.96,
+     0.26
+    ],
+    [
+     48.09,
+     0.26
+    ],
+    [
+     49.59,
+     0.15
+    ],
+    [
+     49.62,
+     0.25
+    ],
+    [
+     49.63,
+     0.26
+    ],
+    [
+     62.23,
+     0.15
+    ],
+    [
+     62.21,
+     0.21
+    ],
+    [
+     62.25,
+     0.27
+    ],
+    [
+     73.52,
+     0.18
+    ],
+    [
+     73.6,
+     0.26
+    ],
+    [
+     73.57,
+     0.3
+    ],
+    [
+     73.6,
+     0.29
+    ]
+   ],
+   "ears": [
+    [
+     3.13,
+     0.12
+    ],
+    [
+     4.05,
+     0.1
+    ],
+    [
+     9.25,
+     0.15
+    ],
+    [
+     10.17,
+     0.15
+    ],
+    [
+     13.29,
+     0.14
+    ],
+    [
+     14.41,
+     0.13
+    ],
+    [
+     15.41,
+     0.13
+    ],
+    [
+     21.01,
+     0.14
+    ],
+    [
+     22.33,
+     0.22
+    ],
+    [
+     23.37,
+     0.11
+    ],
+    [
+     24.09,
+     0.11
+    ],
+    [
+     37.09,
+     0.14
+    ],
+    [
+     38.61,
+     0.13
+    ],
+    [
+     47.77,
+     0.15
+    ],
+    [
+     49.24,
+     0.15
+    ],
+    [
+     61.93,
+     0.14
+    ],
+    [
+     72.33,
+     0.17
+    ],
+    [
+     73.09,
+     0.15
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

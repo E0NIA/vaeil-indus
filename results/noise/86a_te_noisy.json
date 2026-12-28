@@ -1,0 +1,520 @@
+{
+ "call": "86a_te",
+ "recording": "86a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Medicine reminder",
+ "seconds": 84.9,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "హలో, మాత్ర ఎప్పుడు వేసుకోవాలో అడగాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 4.72,
+   "then_quiet": true,
+   "english": "Hello, I wanted to ask when to take my tablet."
+  },
+  {
+   "who": "agent",
+   "start": 10.62,
+   "end": 20.12,
+   "text": "నమస్కారం. ఇప్పుడు ఉదయం కాబట్టి నీలి రంగు మాత్ర వేసుకోవాలి. మీరు అది వేసుకునే వరకు నేను లైన్లో ఉంటాను. వేసుకున్నారా?",
+   "english": "Hello. Since it is morning now, you should take the blue pill. I will stay on the line until you take it. Have you taken it?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 20.86,
+   "text": "ఆఁ... ఉన్నాను. నీళ్ళు తెచ్చుకోవడానికి వెళ్ళాను.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 25.2,
+   "english": "Yes... I'm here. I went to get water."
+  },
+  {
+   "who": "agent",
+   "start": 26.68,
+   "end": 30.81,
+   "text": "పర్లేదు, మీరు నెమ్మదిగా వచ్చి వేసుకోండి. నేను లైన్ లోనే ఉంటాను.",
+   "english": "No problem, come slowly and take it. I will stay on the line."
+  },
+  {
+   "who": "agent",
+   "start": 39.75,
+   "end": 43.51,
+   "text": "మీరు ఇంకా అక్కడే ఉన్నారా? నీలి రంగు మాత్ర వేసుకున్నారా?",
+   "english": "Are you still there? Have you taken the blue pill?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 44.22,
+   "text": "వేసుకున్నాను. నీలం మాత్రే కదా?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 47.44,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 48.8,
+   "end": 59.83,
+   "text": "సరే, నీలి రంగు మాత్ర వేసుకున్నారు. రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. వివరాలు ఒకసారి చెప్తాను. ఈ ఉదయం నీలి మాత్ర వేశారు. రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. ఇంకేమైనా అడగాలా?",
+   "english": "Okay, you have taken the blue pill. At night you should take the white pill. I will tell you the details once. This morning you took the blue pill. At night you should take the white pill. Do you want to ask anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 60.61,
+   "text": "తెల్ల మాత్ర రాత్రికి, కదా?",
+   "over_agent": false,
+   "planned_wait": 0.9,
+   "end": 63.92,
+   "english": "The white tablet is for the night, right?"
+  },
+  {
+   "who": "agent",
+   "start": 64.71,
+   "end": 70.92,
+   "text": "అవును. రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. వివరాలు సరిగ్గా ఉన్నాయి. ఇంకేమైనా అడగాలా?",
+   "english": "Yes. At night you should take the white pill. The details are correct. Do you want to ask anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 72.13,
+   "text": "చాలా థాంక్స్.",
+   "over_agent": false,
+   "planned_wait": 1.33,
+   "end": 74.28,
+   "english": "Thank you very much."
+  },
+  {
+   "who": "agent",
+   "start": 75.59,
+   "end": 81.98,
+   "text": "సరే, వివరాలు మళ్ళీ చెప్తాను. ఈ ఉదయం నీలి మాత్ర వేశారు, రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. ఇంకేమైనా అడగాలా?",
+   "english": "Okay, I will tell you the details again. This morning you took the blue pill, at night you should take the white pill. Do you want to ask anything else?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 17.19,
+   "saved": {
+    "taken": "no",
+    "morning_tablet": "blue tablet",
+    "night_tablet": "white tablet"
+   }
+  },
+  {
+   "t": 45.83,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue"
+   }
+  },
+  {
+   "t": 50.04,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue",
+    "night_tablet": "white"
+   }
+  }
+ ],
+ "final": {
+  "taken": "yes",
+  "morning_tablet": "blue",
+  "night_tablet": "white"
+ },
+ "silences": [
+  {
+   "before": "3",
+   "since": 4.72,
+   "asked_after": 5.9,
+   "until": 20.86
+  },
+  {
+   "before": "6",
+   "since": 30.67,
+   "asked_after": 9.08,
+   "until": 44.22
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.0204,
+  "rupees": 1.895,
+  "parts": {
+   "ears": 0.349,
+   "listener": 0.007,
+   "voice": 1.51,
+   "thinker": 0.029
+  },
+  "used": {
+   "ears": 42.7,
+   "listener": 1824,
+   "token_in": 10491,
+   "token_cached": 9056,
+   "token_out": 497,
+   "voice": 755
+  }
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 31.48,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 60.61,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 72.13,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 83.36,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 7.98,
+    "took": 0.733,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "హలో మాత్ర, ఎప్పుడు వేడుకోవాలో అడగాలి.",
+     "pause_seconds": 1.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.058,
+     "answer": 0.811,
+     "ignore": 0.131
+    }
+   },
+   {
+    "t": 15.98,
+    "took": 0.367,
+    "state": {
+     "agent_is_saying": "నమస్కారం, ఇప్పుడు ఉదయం కాబట్టి నీలి రంగు మాత్ర వేసుకోవాలి.",
+     "person_said": "ఆ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.054,
+     "carry_on": 0.946
+    }
+   },
+   {
+    "t": 26.36,
+    "took": 0.093,
+    "state": {
+     "agent_last_said": "నమస్కారం, ఇప్పుడు ఉదయం కాబట్టి నీలి రంగు మాత్ర వేసుకోవాలి. మీరు అది వేసుకునే వరకు నేను లైన్‌లో ఉంటాను. వేసుకున్నారా?",
+     "person_said": "పాతిమా ఉన్నాను, నీళ్లు తెచ్చుకోవడానికి వెళ్ళాను.",
+     "pause_seconds": 1.0
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.087,
+     "answer": 0.871,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 45.62,
+    "took": 0.118,
+    "state": {
+     "agent_last_said": "మీరు ఇంకా అక్కడే ఉన్నారా? నీలి రంగు మాత్ర వేసుకున్నారా?",
+     "person_said": "పేల్చున్నాను.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.107,
+     "answer": 0.769,
+     "ignore": 0.125
+    }
+   },
+   {
+    "t": 47.94,
+    "took": 0.306,
+    "state": {
+     "agent_last_said": "మీరు ఇంకా అక్కడే ఉన్నారా? నీలి రంగు మాత్ర వేసుకున్నారా?",
+     "person_said": "పేల్చున్నాను. నీలం మాత్రమే కదా.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.039,
+     "answer": 0.931,
+     "ignore": 0.03
+    }
+   },
+   {
+    "t": 52.66,
+    "took": 0.111,
+    "state": {
+     "agent_is_saying": "సరే, నీలి రంగు మాత్ర వేసుకున్నారు. రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. వివరాలు ఒకసారి చెప్తాను, ఈ ఉదయం నీలి మాత్ర వేశారు, రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. ఇంకేమైనా అడగాలా?",
+     "person_said": "ఆ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.138,
+     "carry_on": 0.862
+    }
+   },
+   {
+    "t": 64.29,
+    "took": 0.135,
+    "state": {
+     "agent_last_said": "సరే, నీలి రంగు మాత్ర వేసుకున్నారు. రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. వివరాలు ఒకసారి చెప్తాను, ఈ ఉదయం నీలి మాత్ర వేశారు, రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. ఇంకేమైనా అడగాలా?",
+     "person_said": "తెల్లమాత్ర రాత్రికి కదా.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.051,
+     "answer": 0.919,
+     "ignore": 0.031
+    }
+   },
+   {
+    "t": 73.48,
+    "took": 0.092,
+    "state": {
+     "agent_last_said": "అవును, రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. వివరాలు సరిగ్గా ఉన్నాయి. ఇంకేమైనా అడగాలా?",
+     "person_said": "చాలా టైం.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.165,
+     "answer": 0.755,
+     "ignore": 0.08
+    }
+   },
+   {
+    "t": 74.61,
+    "took": 0.684,
+    "state": {
+     "agent_last_said": "అవును, రాత్రికి తెల్ల మాత్ర వేసుకోవాలి. వివరాలు సరిగ్గా ఉన్నాయి. ఇంకేమైనా అడగాలా?",
+     "person_said": "చాలా టైం. ఆ.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.156,
+     "answer": 0.783,
+     "ignore": 0.061
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     7.98,
+     0.81
+    ],
+    [
+     26.36,
+     0.12
+    ],
+    [
+     39.32,
+     0.22
+    ],
+    [
+     45.62,
+     0.33
+    ],
+    [
+     47.94,
+     0.49
+    ],
+    [
+     64.29,
+     0.16
+    ],
+    [
+     73.48,
+     0.14
+    ],
+    [
+     74.61,
+     0.73
+    ]
+   ],
+   "voice": [
+    [
+     9.82,
+     0.77
+    ],
+    [
+     8.82,
+     1.79
+    ],
+    [
+     9.68,
+     1.24
+    ],
+    [
+     26.5,
+     0.18
+    ],
+    [
+     26.52,
+     0.23
+    ],
+    [
+     39.54,
+     0.21
+    ],
+    [
+     39.56,
+     0.29
+    ],
+    [
+     48.44,
+     0.35
+    ],
+    [
+     48.47,
+     0.41
+    ],
+    [
+     48.52,
+     0.37
+    ],
+    [
+     48.54,
+     0.5
+    ],
+    [
+     64.47,
+     0.25
+    ],
+    [
+     64.5,
+     0.3
+    ],
+    [
+     64.5,
+     1.48
+    ],
+    [
+     73.67,
+     1.02
+    ],
+    [
+     75.36,
+     0.24
+    ],
+    [
+     75.36,
+     0.25
+    ],
+    [
+     75.37,
+     0.54
+    ]
+   ],
+   "ears": [
+    [
+     6.68,
+     1.3
+    ],
+    [
+     14.53,
+     1.58
+    ],
+    [
+     25.57,
+     0.79
+    ],
+    [
+     33.53,
+     0.69
+    ],
+    [
+     43.09,
+     0.25
+    ],
+    [
+     45.5,
+     0.12
+    ],
+    [
+     47.65,
+     0.3
+    ],
+    [
+     52.57,
+     0.19
+    ],
+    [
+     64.09,
+     0.19
+    ],
+    [
+     71.57,
+     0.22
+    ],
+    [
+     73.33,
+     0.15
+    ],
+    [
+     74.33,
+     0.28
+    ],
+    [
+     81.09,
+     0.16
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Pressure cooker",
+ "weak_signal": false
+}

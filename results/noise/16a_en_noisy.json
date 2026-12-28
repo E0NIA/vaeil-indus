@@ -1,0 +1,1026 @@
+{
+ "call": "16a_en",
+ "recording": "16a_en_mood",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Taxi booking",
+ "seconds": 69.5,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "Hello, I need a cab, quickly!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 2.8,
+   "english": "Hello, I need a cab, quickly!"
+  },
+  {
+   "who": "agent",
+   "start": 5.64,
+   "end": 8.01,
+   "text": "I can help with that. Where are you heading to?",
+   "english": "I can help with that. Where are you heading to?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 9.14,
+   "text": "To the airport.",
+   "over_agent": false,
+   "planned_wait": 1.29,
+   "end": 10.2,
+   "english": "To the airport."
+  },
+  {
+   "who": "agent",
+   "start": 10.78,
+   "end": 12.38,
+   "text": "Got it. Which terminal?",
+   "english": "Got it. Which terminal?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 12.09,
+   "text": "No no, terminal two!",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 13.76,
+   "english": "No no, terminal two!"
+  },
+  {
+   "who": "agent",
+   "start": 12.38,
+   "end": 12.94,
+   "text": "One or.",
+   "english": "One or."
+  },
+  {
+   "who": "agent",
+   "start": 14.49,
+   "end": 15.82,
+   "text": "Terminal 2.",
+   "english": "Terminal 2."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 15.8,
+   "text": "Now, right now, I'm getting late.",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 18.6,
+   "english": "Now, right now, I'm getting late."
+  },
+  {
+   "who": "agent",
+   "start": 15.82,
+   "end": 16.56,
+   "text": "Noted.",
+   "english": "Noted."
+  },
+  {
+   "who": "agent",
+   "start": 19.68,
+   "end": 23.58,
+   "text": "I understand you need it right now. What pickup time should I put down?",
+   "english": "I understand you need it right now. What pickup time should I put down?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 24.66,
+   "text": "Now, right now, I'm getting late.",
+   "over_agent": false,
+   "planned_wait": 0.96,
+   "end": 27.48,
+   "english": "Now, right now, I'm getting late."
+  },
+  {
+   "who": "agent",
+   "start": 28.13,
+   "end": 32.46,
+   "text": "Understood. I will note right now. Do you need a small or large car?",
+   "english": "Understood. I will note right now. Do you need a small or large car?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 33.89,
+   "text": "No, a big one, I have a lot of luggage.",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 36.55,
+   "english": "No, a big one, I have a lot of luggage."
+  },
+  {
+   "who": "agent",
+   "start": 37.22,
+   "end": 40.23,
+   "text": "Got it, a large car to Terminal 2 right now.",
+   "english": "Got it, a large car to Terminal 2 right now."
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 42.75,
+   "text": "Quickly, please!",
+   "over_agent": false,
+   "planned_wait": 1.25,
+   "end": 43.71,
+   "english": "Quickly, please!"
+  },
+  {
+   "who": "agent",
+   "start": 44.7,
+   "end": 56.07,
+   "text": "I am booking a large car to Terminal 2 right now. Just to confirm, that's all the details, is that correct? You are all set. A large car to Terminal 2 right now. Anything else you need?",
+   "english": "I am booking a large car to Terminal 2 right now. Just to confirm, that's all the details, is that correct? You are all set. A large car to Terminal 2 right now. Anything else you need?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 57.34,
+   "text": "Yes, that's right.",
+   "over_agent": false,
+   "planned_wait": 1.46,
+   "end": 58.55,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 59.51,
+   "end": 66.17,
+   "text": "Perfect, your large car to Terminal 2 is booked for right now. It should reach you in 5 minutes. Have a safe trip.",
+   "english": "Perfect, your large car to Terminal 2 is booked for right now. It should reach you in 5 minutes. Have a safe trip."
+  }
+ ],
+ "saves": [
+  {
+   "t": 11.07,
+   "saved": {
+    "destination": "airport"
+   }
+  },
+  {
+   "t": 14.82,
+   "saved": {
+    "destination": "airport",
+    "pickup_time": "terminal two"
+   }
+  },
+  {
+   "t": 21.13,
+   "saved": {
+    "destination": "airport",
+    "pickup_time": "now"
+   }
+  },
+  {
+   "t": 36.96,
+   "saved": {
+    "destination": "Terminal 2",
+    "pickup_time": "right now",
+    "car_size": "large"
+   }
+  }
+ ],
+ "final": {
+  "destination": "Terminal 2",
+  "pickup_time": "right now",
+  "car_size": "large"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01749,
+  "rupees": 1.625,
+  "parts": {
+   "ears": 0.265,
+   "listener": 0.022,
+   "voice": 1.294,
+   "thinker": 0.045
+  },
+  "used": {
+   "ears": 32.4,
+   "listener": 5405,
+   "token_in": 20859,
+   "token_cached": 18656,
+   "token_out": 713,
+   "voice": 647
+  }
+ },
+ "right": {
+  "destination": "airport, terminal 2",
+  "time": "now",
+  "car": "large"
+ },
+ "rules": [
+  "Stops talking when the caller cuts in, and uses what the caller said.",
+  "Stays calm with a caller in a hurry."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 9.14,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 12.94,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 12.94,
+   "what": "agent stopped"
+  },
+  {
+   "t": 16.56,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 16.56,
+   "what": "agent stopped"
+  },
+  {
+   "t": 24.66,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 33.89,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 40.23,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 40.23,
+   "what": "agent stopped"
+  },
+  {
+   "t": 42.75,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 50.24,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 50.24,
+   "what": "agent stopped"
+  },
+  {
+   "t": 57.34,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 67.95,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 4.92,
+    "took": 0.314,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello, I need a cab quickly.",
+     "pause_seconds": 0.6
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.056,
+     "answer": 0.923,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 10.46,
+    "took": 0.077,
+    "state": {
+     "agent_last_said": "I can help with that. Where are you heading to?",
+     "person_said": "To the airport.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.044,
+     "answer": 0.924,
+     "ignore": 0.032
+    }
+   },
+   {
+    "t": 12.89,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "Got it. Which terminal, one or two?",
+     "person_said": "No"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.944,
+     "carry_on": 0.056
+    }
+   },
+   {
+    "t": 14.18,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Got it. Which terminal, one or",
+     "person_said": "No, no, Terminal two.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.028,
+     "answer": 0.951,
+     "ignore": 0.021
+    }
+   },
+   {
+    "t": 16.49,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "Terminal two, noted. When do you need the pickup?",
+     "person_said": "Now."
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.93,
+     "carry_on": 0.07
+    }
+   },
+   {
+    "t": 16.55,
+    "took": 0.07,
+    "state": {
+     "agent_is_saying": "Terminal two, noted. When do you need the pickup?",
+     "person_said": "Now."
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.93,
+     "carry_on": 0.07
+    }
+   },
+   {
+    "t": 16.62,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "Terminal two, noted.",
+     "person_said": "Now.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.671,
+     "answer": 0.275,
+     "ignore": 0.055
+    }
+   },
+   {
+    "t": 19.04,
+    "took": 0.315,
+    "state": {
+     "agent_last_said": "Terminal two, noted.",
+     "person_said": "Now. Right now. I'm getting late.",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.085,
+     "answer": 0.821,
+     "ignore": 0.094
+    }
+   },
+   {
+    "t": 24.39,
+    "took": 0.605,
+    "state": {
+     "agent_last_said": "I understand you need it right now. What pickup time should I put down?",
+     "person_said": "Thank you. Yes.",
+     "pause_seconds": 2.1
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.52,
+     "answer": 0.403,
+     "ignore": 0.077
+    }
+   },
+   {
+    "t": 25.51,
+    "took": 0.539,
+    "state": {
+     "agent_last_said": "I understand you need it right now. What pickup time should I put down?",
+     "person_said": "Thank you. Yes. Now.",
+     "pause_seconds": 0.3
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.081,
+     "answer": 0.89,
+     "ignore": 0.029
+    }
+   },
+   {
+    "t": 27.63,
+    "took": 0.118,
+    "state": {
+     "agent_last_said": "I understand you need it right now. What pickup time should I put down?",
+     "person_said": "Thank you. Yes. Now. Right now I'm getting late.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.12,
+     "answer": 0.835,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 31.27,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "Understood. I'll note right now. Do you need a small or large car?",
+     "person_said": "Yeah."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.193,
+     "carry_on": 0.807
+    }
+   },
+   {
+    "t": 32.06,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "Understood. I'll note right now. Do you need a small or large car?",
+     "person_said": "Oh."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.27,
+     "carry_on": 0.73
+    }
+   },
+   {
+    "t": 32.15,
+    "took": 0.058,
+    "state": {
+     "agent_is_saying": "Understood. I'll note right now. Do you need a small or large car?",
+     "person_said": "Yes."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.237,
+     "carry_on": 0.763
+    }
+   },
+   {
+    "t": 36.81,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "Understood. I'll note right now. Do you need a small or large car?",
+     "person_said": "No, a big one. I have a lot of luggage.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.027,
+     "answer": 0.95,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 40.17,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "Got it, a large car to Terminal 2 right now. You'll have a car in five minutes. Anything else?",
+     "person_said": "And."
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.662,
+     "carry_on": 0.338
+    }
+   },
+   {
+    "t": 40.23,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "Got it, a large car to Terminal 2 right",
+     "person_said": "And.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.806,
+     "answer": 0.155,
+     "ignore": 0.038
+    }
+   },
+   {
+    "t": 40.88,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "Got it, a large car to Terminal 2 right",
+     "person_said": "And. Oh.",
+     "pause_seconds": 0.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.725,
+     "answer": 0.18,
+     "ignore": 0.095
+    }
+   },
+   {
+    "t": 41.1,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "Got it, a large car to Terminal 2 right",
+     "person_said": "And. Oh.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.761,
+     "answer": 0.168,
+     "ignore": 0.071
+    }
+   },
+   {
+    "t": 41.89,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "Got it, a large car to Terminal 2 right",
+     "person_said": "And. Oh.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.735,
+     "answer": 0.208,
+     "ignore": 0.057
+    }
+   },
+   {
+    "t": 44.03,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "Got it, a large car to Terminal 2 right",
+     "person_said": "And. Oh. Quickly please.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.137,
+     "answer": 0.817,
+     "ignore": 0.046
+    }
+   },
+   {
+    "t": 50.18,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "I'm booking a large car to Terminal 2 right now. Just to confirm, that's all the details. Is that correct?",
+     "person_said": "The phone."
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.654,
+     "carry_on": 0.346
+    }
+   },
+   {
+    "t": 50.24,
+    "took": 0.08,
+    "state": {
+     "agent_last_said": "I'm booking a large car to Terminal 2 right now. Just to confirm, that's all the details. Is",
+     "person_said": "The phone.",
+     "pause_seconds": 0.5
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.126,
+     "answer": 0.259,
+     "ignore": 0.615
+    }
+   },
+   {
+    "t": 50.77,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "I'm booking a large car to Terminal 2 right now. Just to confirm, that's all the details. Is",
+     "person_said": "The phone. Thank you.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.074,
+     "answer": 0.807,
+     "ignore": 0.119
+    }
+   },
+   {
+    "t": 56.42,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "You're all set. A large car to Terminal 2, right now. Anything else you need?",
+     "person_said": "Yes.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.681,
+     "answer": 0.286,
+     "ignore": 0.032
+    }
+   },
+   {
+    "t": 56.78,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "You're all set. A large car to Terminal 2, right now. Anything else you need?",
+     "person_said": "Yes.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.762,
+     "answer": 0.2,
+     "ignore": 0.038
+    }
+   },
+   {
+    "t": 58.73,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "You're all set. A large car to Terminal 2, right now. Anything else you need?",
+     "person_said": "Yes. Yes, that's right.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.203,
+     "answer": 0.682,
+     "ignore": 0.115
+    }
+   },
+   {
+    "t": 65.42,
+    "took": 0.069,
+    "state": {
+     "agent_is_saying": "Perfect. Your large car to Terminal 2 is booked for right now. It should reach you in five minutes. Have a safe trip.",
+     "person_said": "Thank you."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.328,
+     "carry_on": 0.672
+    }
+   },
+   {
+    "t": 67.11,
+    "took": 0.084,
+    "state": {
+     "agent_last_said": "Perfect. Your large car to Terminal 2 is booked for right now. It should reach you in five minutes. Have a safe trip.",
+     "person_said": "Yeah.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.103,
+     "answer": 0.768,
+     "ignore": 0.13
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     4.92,
+     0.09
+    ],
+    [
+     10.46,
+     0.1
+    ],
+    [
+     14.18,
+     0.1
+    ],
+    [
+     16.62,
+     0.16
+    ],
+    [
+     19.04,
+     0.1
+    ],
+    [
+     24.39,
+     0.1
+    ],
+    [
+     25.51,
+     0.17
+    ],
+    [
+     27.63,
+     0.16
+    ],
+    [
+     36.81,
+     0.25
+    ],
+    [
+     40.88,
+     0.1
+    ],
+    [
+     44.03,
+     0.18
+    ],
+    [
+     50.77,
+     0.1
+    ],
+    [
+     56.42,
+     0.1
+    ],
+    [
+     58.73,
+     0.29
+    ]
+   ],
+   "voice": [
+    [
+     5.23,
+     0.4
+    ],
+    [
+     5.23,
+     0.41
+    ],
+    [
+     10.56,
+     0.22
+    ],
+    [
+     10.58,
+     0.22
+    ],
+    [
+     14.29,
+     0.2
+    ],
+    [
+     14.31,
+     0.19
+    ],
+    [
+     19.36,
+     0.32
+    ],
+    [
+     19.45,
+     0.31
+    ],
+    [
+     27.82,
+     0.21
+    ],
+    [
+     27.83,
+     0.25
+    ],
+    [
+     27.8,
+     0.33
+    ],
+    [
+     37.07,
+     0.15
+    ],
+    [
+     37.1,
+     0.27
+    ],
+    [
+     37.11,
+     0.3
+    ],
+    [
+     44.55,
+     0.15
+    ],
+    [
+     44.55,
+     0.33
+    ],
+    [
+     44.55,
+     0.59
+    ],
+    [
+     50.88,
+     0.12
+    ],
+    [
+     50.91,
+     0.24
+    ],
+    [
+     50.9,
+     0.27
+    ],
+    [
+     59.09,
+     0.23
+    ],
+    [
+     59.04,
+     0.36
+    ],
+    [
+     59.02,
+     0.49
+    ],
+    [
+     59.09,
+     0.51
+    ]
+   ],
+   "ears": [
+    [
+     4.61,
+     0.3
+    ],
+    [
+     6.69,
+     0.13
+    ],
+    [
+     10.33,
+     0.13
+    ],
+    [
+     13.97,
+     0.21
+    ],
+    [
+     16.41,
+     0.14
+    ],
+    [
+     17.57,
+     0.12
+    ],
+    [
+     18.61,
+     0.43
+    ],
+    [
+     22.61,
+     1.71
+    ],
+    [
+     22.61,
+     1.78
+    ],
+    [
+     25.41,
+     0.1
+    ],
+    [
+     27.49,
+     0.14
+    ],
+    [
+     31.09,
+     0.18
+    ],
+    [
+     31.99,
+     0.16
+    ],
+    [
+     35.13,
+     0.21
+    ],
+    [
+     36.65,
+     0.16
+    ],
+    [
+     40.01,
+     0.16
+    ],
+    [
+     40.57,
+     0.31
+    ],
+    [
+     43.85,
+     0.18
+    ],
+    [
+     48.93,
+     0.16
+    ],
+    [
+     50.05,
+     0.12
+    ],
+    [
+     50.61,
+     0.15
+    ],
+    [
+     54.64,
+     0.11
+    ],
+    [
+     56.25,
+     0.16
+    ],
+    [
+     58.57,
+     0.16
+    ],
+    [
+     65.33,
+     0.16
+    ],
+    [
+     66.98,
+     0.14
+    ],
+    [
+     67.58,
+     0.12
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Railway station",
+ "weak_signal": false
+}

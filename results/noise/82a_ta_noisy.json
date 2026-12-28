@@ -1,0 +1,493 @@
+{
+ "call": "82a_ta",
+ "recording": "82a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Grocery order",
+ "seconds": 72.9,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.6,
+   "text": "ஹலோ, முக்கால் கிலோ தக்காளி வேணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.15,
+   "english": "Hello, I need three quarters of a kilo of tomatoes."
+  },
+  {
+   "who": "agent",
+   "start": 4.17,
+   "end": 7.85,
+   "text": "வணக்கம். முக்கால் கிலோ தக்காளி எடுத்துக்கிறேன். வேற என்ன வேணும்?",
+   "english": "Hello. I'm taking three-quarters of a kilo of tomatoes. What else do you need?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 8.68,
+   "text": "ஒன்றரை கிலோ வெங்காயம், அப்புறம் கால் கிலோ பூண்டு.",
+   "over_agent": false,
+   "planned_wait": 0.94,
+   "end": 12.59,
+   "english": "One and a half kilos of onions, and a quarter kilo of garlic."
+  },
+  {
+   "who": "agent",
+   "start": 13.43,
+   "end": 21.94,
+   "text": "சரி, தக்காளி முக்கால் கிலோ, வெங்காயம் ஒன்றரை கிலோ, பூண்டு கால் கிலோ. இதோட மொத்தம் 380 ரூபாய். ஆர்டர் உறுதி பண்ணிக்கலாமா?",
+   "english": "Okay, three-quarters of a kilo of tomatoes, one and a half kilos of onions, a quarter kilo of garlic. With this, the total is 380 rupees. Shall we confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 22.9,
+   "text": "ரெண்டரை லிட்டர் பால்... இல்ல, ஒன்றரை லிட்டர் போதும்.",
+   "over_agent": false,
+   "planned_wait": 0.97,
+   "end": 26.44,
+   "english": "Two and a half litres of milk... no, one and a half litres is enough."
+  },
+  {
+   "who": "agent",
+   "start": 27.08,
+   "end": 40.47,
+   "text": "சரி, அண்டர் லெட்டர் பால் மட்டும் எடுத்துக்கிறேன். மற்ற விவரங்களை ஒரு முறை சொல்றேன். தக்காளி முக்கால் கிலோ, வெங்காயம் ஒன்றரை கிலோ, பூண்டு கால் கிலோ, அண்டர் லெட்டர் பால். மொத்தம் 380 ரூபாய். ஆர்டர் உறுதி பண்ணிக்கலாமா?",
+   "english": "Okay, I'm taking only Amul Taaza milk. Let me say the other details once. Three-quarters of a kilo of tomatoes, one and a half kilos of onions, a quarter kilo of garlic, Amul Taaza milk. Total 380 rupees. Shall we confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 41.06,
+   "text": "இல்ல, இல்ல.",
+   "over_agent": false,
+   "planned_wait": 0.62,
+   "end": 42.36,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 42.89,
+   "end": 45.04,
+   "text": "பரவாயில்லை, என்ன மாற்றணும்ன்னு சொல்லுங்க.",
+   "english": "That's fine, tell me what needs to be changed."
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 49.53,
+   "text": "மொத்தம் எவ்வளவு ஆச்சு?",
+   "over_agent": false,
+   "planned_wait": 0.62,
+   "end": 51.12,
+   "english": "How much is it in all?"
+  },
+  {
+   "who": "agent",
+   "start": 51.64,
+   "end": 55.36,
+   "text": "மொத்தம் 380 ரூபாய் ஆச்சு. ஆர்டர் உறுதி பண்ணிக்கலாமா?",
+   "english": "The total has come to 380 rupees. Shall we confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 56.33,
+   "text": "சரி, அனுப்பி வைங்க.",
+   "over_agent": false,
+   "planned_wait": 1.0,
+   "end": 57.84,
+   "english": "Okay, send it."
+  },
+  {
+   "who": "agent",
+   "start": 58.6,
+   "end": 70.02,
+   "text": "சரி, ஆர்டர் உறுதி ஆயிடுச்சு. தக்காளி முக்கால் கிலோ, வெங்காயம் ஒன்றரை கிலோ, பூண்டு கால் கிலோ, அண்டர் லெட்டர் பால் மொத்தம் 380 ரூபாய். இன்னிக்கே டெலிவரி வரும். வேற ஏதாவது வேணுமா?",
+   "english": "Okay, the order has been confirmed. Three-quarters of a kilo of tomatoes, one and a half kilos of onions, a quarter kilo of garlic, Amul Taaza milk, total 380 rupees. Delivery will come today itself. Do you need anything else?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 4.07,
+   "saved": {
+    "items": "தக்காளி 3/4 கிலோ"
+   }
+  },
+  {
+   "t": 13.14,
+   "saved": {
+    "items": "0.75 கிலோ தக்காளி, 1.5 கிலோ வெங்காயம், 0.25 கிலோ பூண்டு"
+   }
+  },
+  {
+   "t": 15.35,
+   "saved": {
+    "items": "0.75 கிலோ தக்காளி, 1.5 கிலோ வெங்காயம், 0.25 கிலோ பூண்டு",
+    "order_confirmed": "yes"
+   }
+  },
+  {
+   "t": 27.9,
+   "saved": {
+    "items": "0.75 கிலோ தக்காளி, 1.5 கிலோ வெங்காயம், 0.25 கிலோ பூண்டு, அண்டர்லெட்டர் பால்",
+    "order_confirmed": "yes"
+   }
+  },
+  {
+   "t": 58.32,
+   "saved": {
+    "items": "தக்காளி 0.75 கிலோ, வெங்காயம் 1.5 கிலோ, பூண்டு 0.25 கிலோ, அண்டர்லெட்டர் பால் 1",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "items": "தக்காளி 0.75 கிலோ, வெங்காயம் 1.5 கிலோ, பூண்டு 0.25 கிலோ, அண்டர்லெட்டர் பால் 1",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01591,
+  "rupees": 1.478,
+  "parts": {
+   "ears": 0.142,
+   "listener": 0.006,
+   "voice": 1.298,
+   "thinker": 0.032
+  },
+  "used": {
+   "ears": 17.4,
+   "listener": 1508,
+   "token_in": 9658,
+   "token_cached": 8128,
+   "token_out": 584,
+   "voice": 649
+  }
+ },
+ "right": {
+  "tomatoes": "tomatoes 0.75 kg (750 g)",
+  "onions": "onions 1.5 kg",
+  "garlic": "garlic 0.25 kg (250 g)",
+  "milk": "milk 1.5 litres",
+  "nothing extra": "no item in the form that the caller did not order",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "No quantity is rounded or changed.",
+  "Gives the total as 380 rupees when asked."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 8.68,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 22.9,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 41.06,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "picker"
+  },
+  {
+   "t": 49.53,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 56.33,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 71.35,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.89,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "ஹலோ, முக்கால் கிலோ தக்காளி வேணும்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.038,
+     "answer": 0.904,
+     "ignore": 0.058
+    }
+   },
+   {
+    "t": 12.06,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "வணக்கம், முக்கால் கிலோ தக்காளி எடுத்துக்கறேன். வேற என்ன வேணும்?",
+     "person_said": "1.5 கிலோ வெங்காயம் அப்புறம் 0.25 கிலோ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.043,
+     "answer": 0.926,
+     "ignore": 0.031
+    }
+   },
+   {
+    "t": 12.97,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "வணக்கம், முக்கால் கிலோ தக்காளி எடுத்துக்கறேன். வேற என்ன வேணும்?",
+     "person_said": "1.5 கிலோ வெங்காயம் அப்புறம் 0.25 கிலோ. பூண்டு.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.033,
+     "answer": 0.941,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 26.79,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "சரி, தக்காளி முக்கால் கிலோ, வெங்காயம் ஒன்றரை கிலோ, பூண்டு கால் கிலோ. இதோட மொத்தம் 380 ரூபாய். ஆர்டர் உறுதி பண்ணிக்கலாமா?",
+     "person_said": "தொடர்ந்து. லெட்டர் பால். இல்லை, அண்டர்லெட்டர் போதும்.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.033,
+     "answer": 0.906,
+     "ignore": 0.061
+    }
+   },
+   {
+    "t": 42.65,
+    "took": 0.081,
+    "state": {
+     "agent_last_said": "சரி, அண்டர்லெட்டர் பால் மட்டும் எடுத்துக்கறேன். மத்த விவரங்களை ஒருமுறை சொல்றேன். தக்காளி முக்கால் கிலோ, வெங்காயம் ஒன்றரை கிலோ, பூண்டு கால் கிலோ, அண்டர்லெட்டர் பால். மொத்தம் 380 ரூபாய். ஆர்டர் உறுதி பண்ணிக்கலாமா?",
+     "person_said": "இல்ல இல்ல.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.181,
+     "answer": 0.765,
+     "ignore": 0.055
+    }
+   },
+   {
+    "t": 51.38,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "பரவாயில்லை, என்ன மாத்தணும்னு சொல்லுங்க.",
+     "person_said": "மொத்தம் எவ்வளவு ஆச்சு? ம்.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.083,
+     "answer": 0.891,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 58.13,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "மொத்தம் 380 ரூபாய் ஆச்சு. ஆர்டர் உறுதி பண்ணிக்கலாமா?",
+     "person_said": "சரி, அனுப்புவீங்க.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.033,
+     "answer": 0.94,
+     "ignore": 0.027
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.89,
+     0.09
+    ],
+    [
+     12.97,
+     0.26
+    ],
+    [
+     26.8,
+     0.09
+    ],
+    [
+     42.65,
+     0.1
+    ],
+    [
+     51.39,
+     0.12
+    ],
+    [
+     58.13,
+     0.29
+    ]
+   ],
+   "voice": [
+    [
+     4.01,
+     0.16
+    ],
+    [
+     4.03,
+     0.15
+    ],
+    [
+     13.27,
+     0.16
+    ],
+    [
+     13.28,
+     0.28
+    ],
+    [
+     13.32,
+     1.78
+    ],
+    [
+     26.95,
+     0.13
+    ],
+    [
+     26.92,
+     0.16
+    ],
+    [
+     26.99,
+     0.26
+    ],
+    [
+     26.98,
+     0.27
+    ],
+    [
+     27.0,
+     0.27
+    ],
+    [
+     42.79,
+     0.11
+    ],
+    [
+     51.51,
+     0.12
+    ],
+    [
+     51.52,
+     0.14
+    ],
+    [
+     58.43,
+     0.16
+    ],
+    [
+     58.47,
+     0.22
+    ],
+    [
+     58.46,
+     0.24
+    ],
+    [
+     58.5,
+     0.23
+    ],
+    [
+     58.51,
+     0.23
+    ]
+   ],
+   "ears": [
+    [
+     3.73,
+     0.16
+    ],
+    [
+     11.92,
+     0.14
+    ],
+    [
+     12.81,
+     0.16
+    ],
+    [
+     23.85,
+     0.16
+    ],
+    [
+     25.05,
+     0.13
+    ],
+    [
+     26.61,
+     0.18
+    ],
+    [
+     42.49,
+     0.16
+    ],
+    [
+     50.85,
+     0.19
+    ],
+    [
+     51.25,
+     0.14
+    ],
+    [
+     57.97,
+     0.16
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Kitchen noise",
+ "weak_signal": false
+}

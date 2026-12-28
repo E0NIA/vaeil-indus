@@ -1,0 +1,1316 @@
+{
+ "call": "27a_hi",
+ "recording": "27a_hi_pron",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Bus ticket",
+ "seconds": 107.7,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, एक टिकट चाहिए थी।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 4.23,
+   "english": "Hello, I need a ticket."
+  },
+  {
+   "who": "agent",
+   "start": 6.08,
+   "end": 10.51,
+   "text": "नमस्ते, दिल्ली से जयपुर की बस का टिकट चाहिए। किस दिन सफ़र करना है?",
+   "english": "Hello, I need a bus ticket from Delhi to Jaipur. Which day do you want to travel?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 11.6,
+   "text": "मुझे जाना है...",
+   "over_agent": false,
+   "planned_wait": 1.28,
+   "end": 14.68,
+   "pause_after": 3.0,
+   "agent_filled_pause": true,
+   "english": "I need to go..."
+  },
+  {
+   "who": "agent",
+   "start": 15.44,
+   "end": 17.85,
+   "text": "जी, जयपुर जाना है? किस दिन यात्रा करेंगे?",
+   "english": "Yes, going to Jaipur? Which day will you travel?"
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "continues",
+   "start": 17.74,
+   "text": "दिल्ली से... जयपुर।",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 21.4,
+   "english": "from Delhi... to Jaipur."
+  },
+  {
+   "who": "agent",
+   "start": 17.85,
+   "end": 18.38,
+   "text": "करनी है।",
+   "english": "have to do."
+  },
+  {
+   "who": "agent",
+   "start": 22.75,
+   "end": 25.59,
+   "text": "ठीक है, दिल्ली से जयपुर किस दिन जाना है?",
+   "english": "Okay, which day do you want to go from Delhi to Jaipur?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 26.97,
+   "text": "उम्म, अभी देखता हूँ...",
+   "over_agent": false,
+   "planned_wait": 1.44,
+   "end": 30.68,
+   "pause_after": 3.5,
+   "agent_filled_pause": false,
+   "english": "Um, let me check..."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "continues",
+   "start": 34.23,
+   "text": "गुरुवार को।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 35.8,
+   "english": "On Thursday."
+  },
+  {
+   "who": "agent",
+   "start": 37.54,
+   "end": 40.68,
+   "text": "गुरुवार को 1 मिनट, जानकारी सेव कर लेता हूँ।",
+   "english": "On Thursday, 1 minute, I'll save the information."
+  },
+  {
+   "who": "agent",
+   "start": 47.1,
+   "end": 48.7,
+   "text": "जी, आप लाइन पर हैं?",
+   "english": "Yes, are you on the line?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 50.24,
+   "text": "हाँ जी।",
+   "over_agent": false,
+   "planned_wait": 0.51,
+   "end": 50.68,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 51.78,
+   "end": 60.71,
+   "text": "जी, गुरुवार के लिए बसें शाम 4 बजे, सुबह 9 बजे और सुबह 6 बजे छूटती हैं। सबसे पहली बस सुबह 6 बजे की है। कौनसी बुक करनी है?",
+   "english": "Yes, for Thursday the buses leave at 4 PM, 9 AM, and 6 AM. The earliest bus is at 6 AM. Which one to book?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 61.22,
+   "text": "छह तो...",
+   "over_agent": false,
+   "planned_wait": 0.51,
+   "end": 62.44,
+   "pause_after": 2.0,
+   "agent_filled_pause": true,
+   "english": "Six is..."
+  },
+  {
+   "who": "agent",
+   "start": 62.21,
+   "end": 64.65,
+   "text": "ठीक है, सुबह 6 बजे की बस अभी बुक।",
+   "english": "Okay, book the 6 AM bus now."
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "continues",
+   "start": 64.5,
+   "text": "छह बहुत जल्दी है, उसके बाद वाली?",
+   "over_agent": true,
+   "planned_wait": null,
+   "end": 68.33,
+   "english": "six is too early, what about the next one?"
+  },
+  {
+   "who": "agent",
+   "start": 64.65,
+   "end": 65.93,
+   "text": "कुकिंग सेव कर रहा हूँ।",
+   "english": "Saving cooking."
+  },
+  {
+   "who": "agent",
+   "start": 69.05,
+   "end": 72.73,
+   "text": "ठीक है, सुबह 9 बजे वाली बस। अभी इसे सेव कर लेता हूँ।",
+   "english": "Okay, the 9 AM bus. I'll save it now."
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 74.12,
+   "text": "हाँ, नौ ठीक है।",
+   "over_agent": false,
+   "planned_wait": 1.43,
+   "end": 75.43,
+   "english": "Yes, nine is good."
+  },
+  {
+   "who": "agent",
+   "start": 76.33,
+   "end": 81.82,
+   "text": "जी, सुबह 9 बजे वाली भी ठीक नहीं है। उसके बाद दोपहर 2 बजे की बस है, वो बुक कर दूँ?",
+   "english": "Yes, the 9 AM one isn't okay either. After that there's a 2 PM bus, should I book that?"
+  },
+  {
+   "who": "caller",
+   "key": "no",
+   "how": "spare",
+   "start": 82.96,
+   "text": "नहीं, नहीं।",
+   "over_agent": false,
+   "planned_wait": 1.03,
+   "end": 83.95,
+   "english": "No, no."
+  },
+  {
+   "who": "agent",
+   "start": 84.64,
+   "end": 89.24,
+   "text": "जी, दोपहर 2 बजे वाली भी ठीक नहीं है, तो फिर सुबह 6 बजे वाली बुक कर दूँ?",
+   "english": "Yes, the 2 PM one isn't okay either, so then should I book the 6 AM one?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 90.07,
+   "text": "छह बहुत जल्दी है, उसके बाद वाली?",
+   "over_agent": false,
+   "planned_wait": 1.03,
+   "end": 93.88,
+   "english": "six is too early, what about the next one?"
+  },
+  {
+   "who": "agent",
+   "start": 94.62,
+   "end": 99.75,
+   "text": "ठीक है, सुबह 6 बजे वाली ठीक नहीं है। उसके बाद सुबह 9 बजे वाली बस है, वो बुक कर दूँ?",
+   "english": "Okay, the 6 AM one isn't okay. After that there's a 9 AM bus, should I book that?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 100.34,
+   "text": "हाँ जी।",
+   "over_agent": false,
+   "planned_wait": 0.78,
+   "end": 100.79,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 101.51,
+   "end": 105.55,
+   "text": "ठीक है, सुबह 9 बजे वाली बस बुक कर रहा हूँ। अभी सेव कर लेता हूँ।",
+   "english": "Okay, I'm booking the 9 AM bus. I'll save it now."
+  }
+ ],
+ "saves": [
+  {
+   "t": 15.98,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur"
+   }
+  },
+  {
+   "t": 37.4,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "गुरुवार"
+   }
+  },
+  {
+   "t": 62.14,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "गुरुवार",
+    "departure_time": "06:00"
+   }
+  },
+  {
+   "t": 69.44,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "गुरुवार",
+    "departure_time": "09:00"
+   }
+  },
+  {
+   "t": 76.85,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "गुरुवार",
+    "departure_time": "14:00"
+   }
+  },
+  {
+   "t": 85.08,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "गुरुवार",
+    "departure_time": "06:00"
+   }
+  },
+  {
+   "t": 95.05,
+   "saved": {
+    "from_city": "Delhi",
+    "to_city": "Jaipur",
+    "day": "गुरुवार",
+    "departure_time": "09:00"
+   }
+  }
+ ],
+ "final": {
+  "from_city": "Delhi",
+  "to_city": "Jaipur",
+  "day": "गुरुवार",
+  "departure_time": "09:00"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.02032,
+  "rupees": 1.888,
+  "parts": {
+   "ears": 0.258,
+   "listener": 0.029,
+   "voice": 1.548,
+   "thinker": 0.052
+  },
+  "used": {
+   "ears": 31.6,
+   "listener": 7266,
+   "token_in": 23103,
+   "token_cached": 20512,
+   "token_out": 856,
+   "voice": 774
+  }
+ },
+ "right": {
+  "from": "Delhi",
+  "to": "Jaipur",
+  "day": "Thursday",
+  "time": "09:00"
+ },
+ "rules": [
+  "Waits when the caller pauses to think, and does not fill in the answer.",
+  "Is patient with a caller who stammers."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 11.6,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 26.97,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 41.1,
+   "what": "caller picks",
+   "pick": "wait",
+   "by": "picker"
+  },
+  {
+   "t": 50.24,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 61.22,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 74.12,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 82.96,
+   "what": "caller picks",
+   "pick": "no",
+   "by": "picker"
+  },
+  {
+   "t": 90.07,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 100.34,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 106.13,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 1.35,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hyan.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.165,
+     "answer": 0.697,
+     "ignore": 0.138
+    }
+   },
+   {
+    "t": 2.91,
+    "took": 0.063,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hyan. Hello. Ekti.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.255,
+     "answer": 0.528,
+     "ignore": 0.217
+    }
+   },
+   {
+    "t": 4.69,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hyan. Hello. Ekti. Thik. Ticket chahiye thi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.262,
+     "answer": 0.621,
+     "ignore": 0.117
+    }
+   },
+   {
+    "t": 12.39,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "नमस्ते। दिल्ली से जयपुर की बस का टिकट चाहिए। किस दिन सफर करना है?",
+     "person_said": "Mu.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.708,
+     "answer": 0.134,
+     "ignore": 0.158
+    }
+   },
+   {
+    "t": 12.78,
+    "took": 0.061,
+    "state": {
+     "agent_last_said": "नमस्ते। दिल्ली से जयपुर की बस का टिकट चाहिए। किस दिन सफर करना है?",
+     "person_said": "Mu.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.752,
+     "answer": 0.132,
+     "ignore": 0.116
+    }
+   },
+   {
+    "t": 13.9,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "नमस्ते। दिल्ली से जयपुर की बस का टिकट चाहिए। किस दिन सफर करना है?",
+     "person_said": "Mu. Mujhe ja.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.266,
+     "answer": 0.676,
+     "ignore": 0.059
+    }
+   },
+   {
+    "t": 15.05,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "नमस्ते। दिल्ली से जयपुर की बस का टिकट चाहिए। किस दिन सफर करना है?",
+     "person_said": "Mu. Mujhe ja. Jaana hai.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.421,
+     "answer": 0.447,
+     "ignore": 0.132
+    }
+   },
+   {
+    "t": 18.52,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "जी, जयपुर जाना है। किस दिन यात्रा करनी है?",
+     "person_said": "Dekh.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.467,
+     "answer": 0.188,
+     "ignore": 0.344
+    }
+   },
+   {
+    "t": 18.93,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "जी, जयपुर जाना है। किस दिन यात्रा करनी है?",
+     "person_said": "Dekh.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.616,
+     "answer": 0.196,
+     "ignore": 0.188
+    }
+   },
+   {
+    "t": 20.11,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "जी, जयपुर जाना है। किस दिन यात्रा करनी है?",
+     "person_said": "Dekh. Delhi se.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.267,
+     "answer": 0.545,
+     "ignore": 0.188
+    }
+   },
+   {
+    "t": 20.77,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "जी, जयपुर जाना है। किस दिन यात्रा करनी है?",
+     "person_said": "Dekh. Delhi se. Job.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.241,
+     "answer": 0.57,
+     "ignore": 0.189
+    }
+   },
+   {
+    "t": 22.04,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "जी, जयपुर जाना है। किस दिन यात्रा करनी है?",
+     "person_said": "Dekh. Delhi se. Job. Jaipur.",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.357,
+     "answer": 0.557,
+     "ignore": 0.086
+    }
+   },
+   {
+    "t": 27.66,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.707,
+     "answer": 0.113,
+     "ignore": 0.18
+    }
+   },
+   {
+    "t": 28.06,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.777,
+     "answer": 0.091,
+     "ignore": 0.132
+    }
+   },
+   {
+    "t": 28.88,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.744,
+     "answer": 0.1,
+     "ignore": 0.156
+    }
+   },
+   {
+    "t": 29.33,
+    "took": 0.063,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.685,
+     "answer": 0.117,
+     "ignore": 0.198
+    }
+   },
+   {
+    "t": 31.22,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon.",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.905,
+     "answer": 0.032,
+     "ignore": 0.063
+    }
+   },
+   {
+    "t": 31.51,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon.",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.904,
+     "answer": 0.036,
+     "ignore": 0.06
+    }
+   },
+   {
+    "t": 32.31,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon.",
+     "pause_seconds": 1.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.903,
+     "answer": 0.031,
+     "ignore": 0.067
+    }
+   },
+   {
+    "t": 33.3,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon.",
+     "pause_seconds": 2.6
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.932,
+     "answer": 0.027,
+     "ignore": 0.041
+    }
+   },
+   {
+    "t": 36.01,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon. Go Guruvar ko.",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.652,
+     "answer": 0.242,
+     "ignore": 0.106
+    }
+   },
+   {
+    "t": 37.26,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon. Go Guruvar ko.",
+     "pause_seconds": 1.7
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.503,
+     "answer": 0.338,
+     "ignore": 0.159
+    }
+   },
+   {
+    "t": 37.33,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "ठीक है, दिल्ली से जयपुर। किस दिन जाना है?",
+     "person_said": "Pu. Hmm. Abhi de dekhta hoon. Go Guruvar ko.",
+     "pause_seconds": 1.8
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.415,
+     "answer": 0.439,
+     "ignore": 0.146
+    }
+   },
+   {
+    "t": 51.09,
+    "took": 0.552,
+    "state": {
+     "agent_last_said": "जी, आप लाइन पर हैं?",
+     "person_said": "Haan ji.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.199,
+     "answer": 0.704,
+     "ignore": 0.097
+    }
+   },
+   {
+    "t": 61.92,
+    "took": 0.078,
+    "state": {
+     "agent_last_said": "जी, गुरुवार के लिए बसें शाम चार बजे, सुबह नौ बजे और सुबह छह बजे छूटती हैं। सबसे पहली बस सुबह छह बजे की है। कौन सी बुक करनी है?",
+     "person_said": "6.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.031,
+     "answer": 0.946,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 62.86,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "ठीक है, सुबह छह बजे की बस। अभी बुकिंग सेव कर रहा हूँ।",
+     "person_said": "So."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.095,
+     "carry_on": 0.905
+    }
+   },
+   {
+    "t": 62.89,
+    "took": 0.069,
+    "state": {
+     "agent_is_saying": "ठीक है, सुबह छह बजे की बस। अभी बुकिंग सेव कर रहा हूँ।",
+     "person_said": "To."
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.361,
+     "carry_on": 0.639
+    }
+   },
+   {
+    "t": 65.91,
+    "took": 0.065,
+    "state": {
+     "agent_is_saying": "ठीक है, सुबह छह बजे की बस। अभी बुकिंग सेव कर रहा हूँ।",
+     "person_said": "Cha"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.09,
+     "carry_on": 0.91
+    }
+   },
+   {
+    "t": 66.5,
+    "took": 0.075,
+    "state": {
+     "agent_last_said": "ठीक है, सुबह छह बजे की बस। अभी बुकिंग सेव कर रहा हूँ।",
+     "person_said": "Chhe bo bahut.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.061,
+     "answer": 0.884,
+     "ignore": 0.056
+    }
+   },
+   {
+    "t": 67.35,
+    "took": 0.086,
+    "state": {
+     "agent_last_said": "ठीक है, सुबह छह बजे की बस। अभी बुकिंग सेव कर रहा हूँ।",
+     "person_said": "Chhe bo bahut. Jaldi ja.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.042,
+     "answer": 0.896,
+     "ignore": 0.061
+    }
+   },
+   {
+    "t": 68.65,
+    "took": 0.162,
+    "state": {
+     "agent_last_said": "ठीक है, सुबह छह बजे की बस। अभी बुकिंग सेव कर रहा हूँ।",
+     "person_said": "Chhe bo bahut. Jaldi ja. Uske baad wali.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.062,
+     "answer": 0.895,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 76.06,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "ठीक है, सुबह नौ बजे वाली बस। अभी इसे सेव कर लेता हूँ।",
+     "person_said": "Ha. Not okay.",
+     "pause_seconds": 0.7
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.069,
+     "answer": 0.888,
+     "ignore": 0.043
+    }
+   },
+   {
+    "t": 84.38,
+    "took": 0.091,
+    "state": {
+     "agent_last_said": "जी, सुबह नौ बजे वाली भी ठीक नहीं है। उसके बाद दोपहर दो बजे की बस है। वो बुक कर दूँ?",
+     "person_said": "Nahi. Nahi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.279,
+     "answer": 0.661,
+     "ignore": 0.06
+    }
+   },
+   {
+    "t": 92.06,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "जी, दोपहर दो बजे वाली भी ठीक नहीं है। तो फिर सुबह छह बजे वाली बुक कर दूँ?",
+     "person_said": "Chhe bo bahut.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.047,
+     "answer": 0.931,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 92.94,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "जी, दोपहर दो बजे वाली भी ठीक नहीं है। तो फिर सुबह छह बजे वाली बुक कर दूँ?",
+     "person_said": "Chhe bo bahut. Jaldi ja.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.035,
+     "answer": 0.921,
+     "ignore": 0.044
+    }
+   },
+   {
+    "t": 94.25,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "जी, दोपहर दो बजे वाली भी ठीक नहीं है। तो फिर सुबह छह बजे वाली बुक कर दूँ?",
+     "person_said": "Chhe bo bahut. Jaldi ja. Uske baad wali.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.025,
+     "answer": 0.948,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 101.24,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "ठीक है, सुबह छह बजे वाली ठीक नहीं है। उसके बाद सुबह नौ बजे वाली बस है। वो बुक कर दूँ?",
+     "person_said": "Haan ji.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.027,
+     "answer": 0.947,
+     "ignore": 0.025
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     4.69,
+     0.09
+    ],
+    [
+     12.39,
+     0.11
+    ],
+    [
+     13.9,
+     0.11
+    ],
+    [
+     15.05,
+     0.19
+    ],
+    [
+     18.53,
+     0.1
+    ],
+    [
+     22.04,
+     0.48
+    ],
+    [
+     27.67,
+     0.09
+    ],
+    [
+     28.88,
+     0.16
+    ],
+    [
+     31.22,
+     0.17
+    ],
+    [
+     36.01,
+     0.2
+    ],
+    [
+     46.85,
+     0.1
+    ],
+    [
+     51.09,
+     0.17
+    ],
+    [
+     61.92,
+     0.1
+    ],
+    [
+     67.35,
+     0.2
+    ],
+    [
+     68.65,
+     0.18
+    ],
+    [
+     76.06,
+     0.11
+    ],
+    [
+     84.38,
+     0.12
+    ],
+    [
+     92.94,
+     0.17
+    ],
+    [
+     94.26,
+     0.18
+    ],
+    [
+     101.24,
+     0.1
+    ]
+   ],
+   "voice": [
+    [
+     4.81,
+     0.2
+    ],
+    [
+     4.82,
+     0.34
+    ],
+    [
+     4.79,
+     1.29
+    ],
+    [
+     15.26,
+     0.18
+    ],
+    [
+     15.26,
+     0.26
+    ],
+    [
+     22.53,
+     0.22
+    ],
+    [
+     22.54,
+     0.24
+    ],
+    [
+     37.4,
+     0.14
+    ],
+    [
+     37.4,
+     0.24
+    ],
+    [
+     46.96,
+     0.14
+    ],
+    [
+     51.64,
+     0.14
+    ],
+    [
+     51.64,
+     0.26
+    ],
+    [
+     51.64,
+     0.35
+    ],
+    [
+     62.05,
+     0.16
+    ],
+    [
+     62.07,
+     0.16
+    ],
+    [
+     68.85,
+     0.2
+    ],
+    [
+     68.87,
+     0.29
+    ],
+    [
+     76.19,
+     0.14
+    ],
+    [
+     76.21,
+     0.23
+    ],
+    [
+     76.22,
+     0.27
+    ],
+    [
+     84.52,
+     0.12
+    ],
+    [
+     84.54,
+     0.18
+    ],
+    [
+     94.45,
+     0.17
+    ],
+    [
+     94.47,
+     0.23
+    ],
+    [
+     94.48,
+     0.36
+    ],
+    [
+     101.36,
+     0.15
+    ],
+    [
+     101.37,
+     0.22
+    ]
+   ],
+   "ears": [
+    [
+     1.21,
+     0.14
+    ],
+    [
+     1.89,
+     0.22
+    ],
+    [
+     2.78,
+     0.14
+    ],
+    [
+     3.33,
+     0.16
+    ],
+    [
+     4.53,
+     0.16
+    ],
+    [
+     12.25,
+     0.14
+    ],
+    [
+     13.73,
+     0.17
+    ],
+    [
+     14.92,
+     0.13
+    ],
+    [
+     18.37,
+     0.16
+    ],
+    [
+     19.97,
+     0.14
+    ],
+    [
+     20.61,
+     0.16
+    ],
+    [
+     21.61,
+     0.43
+    ],
+    [
+     27.53,
+     0.13
+    ],
+    [
+     28.77,
+     0.11
+    ],
+    [
+     30.97,
+     0.24
+    ],
+    [
+     35.85,
+     0.15
+    ],
+    [
+     50.94,
+     0.15
+    ],
+    [
+     61.81,
+     0.12
+    ],
+    [
+     62.72,
+     0.16
+    ],
+    [
+     66.38,
+     0.12
+    ],
+    [
+     67.21,
+     0.13
+    ],
+    [
+     68.54,
+     0.11
+    ],
+    [
+     74.61,
+     0.13
+    ],
+    [
+     75.6,
+     0.45
+    ],
+    [
+     83.61,
+     0.14
+    ],
+    [
+     84.24,
+     0.14
+    ],
+    [
+     91.94,
+     0.13
+    ],
+    [
+     92.81,
+     0.13
+    ],
+    [
+     94.1,
+     0.15
+    ],
+    [
+     101.09,
+     0.15
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

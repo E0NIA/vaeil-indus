@@ -1,0 +1,391 @@
+{
+ "call": "82a_ta",
+ "recording": "82a_ta_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Grocery order",
+ "seconds": 46.8,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.6,
+   "text": "ஹலோ, முக்கால் கிலோ தக்காளி வேணும்.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.2,
+   "english": "Hello, I need three quarters of a kilo of tomatoes."
+  },
+  {
+   "who": "agent",
+   "start": 3.84,
+   "end": 7.21,
+   "text": "Hello, 3/4 kilo tomato, got it. Anything else?",
+   "english": "Hello, 3/4 kilo tomato, got it. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 8.0,
+   "text": "ஒன்றரை கிலோ வெங்காயம், அப்புறம் கால் கிலோ பூண்டு.",
+   "over_agent": false,
+   "planned_wait": 0.94,
+   "end": 11.91,
+   "english": "One and a half kilos of onions, and a quarter kilo of garlic."
+  },
+  {
+   "who": "agent",
+   "start": 12.56,
+   "end": 18.19,
+   "text": "சரி, 1.5 கிலோ வெங்காயம் அப்புறம் 0.25 கிலோ பூண்டு, இதையும் சேர்த்துக்கிறேன். வேற ஏதாவது வேணுமா?",
+   "english": "Okay, 1.5 kilos of onions and then 0.25 kilos of garlic, I'll add those too. Do you need anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 19.07,
+   "text": "ரெண்டரை லிட்டர் பால்... இல்ல, ஒன்றரை லிட்டர் போதும்.",
+   "over_agent": false,
+   "planned_wait": 0.97,
+   "end": 22.56,
+   "english": "Two and a half litres of milk... no, one and a half litres is enough."
+  },
+  {
+   "who": "agent",
+   "start": 23.43,
+   "end": 28.94,
+   "text": "சரி, ஒன்றரை லிட்டர் பால் மொத்தமாக 380 ரூபாய் வரும். ஆர்டர் உறுதிப்படுத்தவா?",
+   "english": "Okay, one and a half liters of milk comes to a total of 380 rupees. Shall I confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 29.43,
+   "text": "ஆமா, சரி.",
+   "over_agent": false,
+   "planned_wait": 0.62,
+   "end": 30.72,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 31.62,
+   "end": 44.63,
+   "text": "சரி, உங்க ஆர்டர் உறுதி செய்யப்பட்டது. முக்கால் கிலோ தக்காளி, ஒன்றரை கிலோ வெங்காயம், கால் கிலோ பூண்டு, அப்புறம் ஒன்றரை லிட்டர் பால். மொத்தம் 380 ரூபாய். இன்னிக்கு டெலிவரி வரும். வேற ஏதாவது உதவி வேணுமா?",
+   "english": "Okay, your order is confirmed. Three-quarters of a kilo of tomatoes, one and a half kilos of onions, a quarter kilo of garlic, and then one and a half liters of milk. Total 380 rupees. Delivery will come today. Do you need any other help?"
+  }
+ ],
+ "saves": [
+  {
+   "t": 4.19,
+   "saved": {
+    "items": "three quarter kilo tomato"
+   }
+  },
+  {
+   "t": 13.05,
+   "saved": {
+    "items": "three quarter kilo tomato, 1.5 kilo onion, 0.25 kilo garlic"
+   }
+  },
+  {
+   "t": 23.19,
+   "saved": {
+    "items": "3/4 kilo thakkaali, 1.5 kilo vengayam, 0.25 kilo poondu, 1.5 litre paal",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 31.26,
+   "saved": {
+    "items": "3/4 kilo thakkali, 1.5 kilo vengayam, 0.25 kilo poondu, 1.5 litre paal",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "items": "3/4 kilo thakkali, 1.5 kilo vengayam, 0.25 kilo poondu, 1.5 litre paal",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01109,
+  "rupees": 1.03,
+  "parts": {
+   "ears": 0.107,
+   "listener": 0.005,
+   "voice": 0.894,
+   "thinker": 0.024
+  },
+  "used": {
+   "ears": 13.1,
+   "listener": 1251,
+   "token_in": 6266,
+   "token_cached": 4864,
+   "token_out": 355,
+   "voice": 447
+  }
+ },
+ "right": {
+  "tomatoes": "tomatoes 0.75 kg (750 g)",
+  "onions": "onions 1.5 kg",
+  "garlic": "garlic 0.25 kg (250 g)",
+  "milk": "milk 1.5 litres",
+  "nothing extra": "no item in the form that the caller did not order",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "No quantity is rounded or changed.",
+  "Gives the total as 380 rupees when asked."
+ ],
+ "unsaid": [
+  "7",
+  "9"
+ ],
+ "log": [
+  {
+   "t": 8.0,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 19.07,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 29.43,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 45.27,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.56,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello. Mukkaal kilo thakkaali venum.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.042,
+     "answer": 0.917,
+     "ignore": 0.041
+    }
+   },
+   {
+    "t": 11.52,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "Hello. Three quarter kilo tomato, got it. Anything else?",
+     "person_said": "1.5 கிலோ வெங்காயம் அப்புறம் 0.25 கிலோ.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.057,
+     "answer": 0.902,
+     "ignore": 0.042
+    }
+   },
+   {
+    "t": 12.3,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "Hello. Three quarter kilo tomato, got it. Anything else?",
+     "person_said": "1.5 கிலோ வெங்காயம் அப்புறம் 0.25 கிலோ. பூண்டு.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.038,
+     "answer": 0.935,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 23.01,
+    "took": 0.082,
+    "state": {
+     "agent_last_said": "சரி, ஒன்றரை கிலோ வெங்காயம் அப்புறம் கால் கிலோ பூண்டு. இதையும் சேர்த்துக்கிறேன். வேற ஏதாவது வேணுமா?",
+     "person_said": "2.5 லிட்டர் பால். இல்ல, 1.5 லிட்டர் போதும்.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.054,
+     "answer": 0.912,
+     "ignore": 0.035
+    }
+   },
+   {
+    "t": 30.26,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "சரி, ஒன்றரை லிட்டர் பால். மொத்தமா முந்நூற்று எண்பது ரூபாய் வரும். ஆர்டர் உறுதிப்படுத்தவா?",
+     "person_said": "ஆமா.",
+     "pause_seconds": 0.3
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.019,
+     "answer": 0.965,
+     "ignore": 0.016
+    }
+   },
+   {
+    "t": 31.07,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "சரி, ஒன்றரை லிட்டர் பால். மொத்தமா முந்நூற்று எண்பது ரூபாய் வரும். ஆர்டர் உறுதிப்படுத்தவா?",
+     "person_said": "ஆமா. சரி.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.019,
+     "answer": 0.962,
+     "ignore": 0.019
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.56,
+     0.09
+    ],
+    [
+     12.3,
+     0.1
+    ],
+    [
+     23.01,
+     0.28
+    ],
+    [
+     31.07,
+     0.3
+    ]
+   ],
+   "voice": [
+    [
+     3.66,
+     0.18
+    ],
+    [
+     3.69,
+     0.18
+    ],
+    [
+     3.69,
+     0.21
+    ],
+    [
+     12.44,
+     0.12
+    ],
+    [
+     12.46,
+     0.16
+    ],
+    [
+     12.48,
+     0.22
+    ],
+    [
+     23.31,
+     0.12
+    ],
+    [
+     23.34,
+     0.22
+    ],
+    [
+     23.36,
+     0.23
+    ],
+    [
+     31.39,
+     0.23
+    ],
+    [
+     31.46,
+     0.23
+    ],
+    [
+     31.45,
+     0.25
+    ],
+    [
+     31.48,
+     0.26
+    ],
+    [
+     31.43,
+     0.53
+    ]
+   ],
+   "ears": [
+    [
+     1.53,
+     0.1
+    ],
+    [
+     3.41,
+     0.14
+    ],
+    [
+     11.34,
+     0.18
+    ],
+    [
+     12.17,
+     0.13
+    ],
+    [
+     21.21,
+     0.16
+    ],
+    [
+     22.8,
+     0.2
+    ],
+    [
+     30.16,
+     0.09
+    ],
+    [
+     30.93,
+     0.13
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

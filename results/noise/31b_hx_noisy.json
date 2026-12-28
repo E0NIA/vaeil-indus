@@ -1,0 +1,542 @@
+{
+ "call": "31b_hx",
+ "recording": "31b_hx_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Medicine reminder",
+ "seconds": 80.6,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो बेटा, वो दवाई का टाइम पूछना था।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.25,
+   "english": "Hello dear, I wanted to ask about my medicine time."
+  },
+  {
+   "who": "agent",
+   "start": 4.94,
+   "end": 12.17,
+   "text": "नमस्ते, अभी सुबह का समय है। आपकी नीली गोली आज सुबह के लिए है। कृपया इसे अभी ले लीजिए। मैं लाइन पर ही हूँ।",
+   "english": "Hello, it is morning time right now. Your blue pill is for this morning. Please take it now. I am still on the line."
+  },
+  {
+   "who": "agent",
+   "start": 18.53,
+   "end": 20.18,
+   "text": "हेलो, आप अभी भी लाइन पर हैं?",
+   "english": "Hello, are you still on the line?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 20.93,
+   "text": "ले ली। ब्लू वाली थी ना?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 22.88,
+   "then_quiet": true,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 27.06,
+   "end": 39.26,
+   "text": "हाँ, नीली गोली सुबह के लिए ही है। आपने इसे ले लिया, यह अच्छी बात है। रात की सफेद गोली अभी नहीं लेनी है। बस एक बार जल्दी से बता देता हूँ। सुबह की नीली गोली ले ली है। और कुछ पूछना है?",
+   "english": "Yes, the blue pill is for the morning. You have taken it, that is good. You should not take the white pill for the night right now. I will just quickly tell you once. You have taken the morning blue pill. Is there anything else you want to ask?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 39.9,
+   "text": "हाँ... हाँ बेटा, वो पानी लेने गई थी।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 42.72,
+   "english": "Yes... yes dear, I went to get water."
+  },
+  {
+   "who": "agent",
+   "start": 47.42,
+   "end": 54.15,
+   "text": "ठीक है, नीली गोली ले ली है। रात की सफ़ेद गोली अभी नहीं लेनी है। बस इतना ही बताना था। और कुछ मदद करूँ?",
+   "english": "Okay, you have taken the blue pill. You should not take the white pill for the night right now. That is all I wanted to tell you. Is there anything else I can help with?"
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 55.21,
+   "text": "और व्हाइट वाली रात को।",
+   "over_agent": false,
+   "planned_wait": 1.15,
+   "end": 57.56,
+   "english": "And the white one at night."
+  },
+  {
+   "who": "agent",
+   "start": 58.26,
+   "end": 67.66,
+   "text": "जी। रात को सफेद गोली लेनी है। अभी आपने सुबह की नीली गोली ले ली है। रात की सफेद गोली का समय अभी नहीं हुआ है। बस इतना ही याद रखना है। और कुछ?",
+   "english": "Yes. You need to take the white pill at night. You have taken the morning blue pill now. It is not time for the night white pill yet. Just remember this much. Anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 68.45,
+   "text": "ब्लेस यू बेटा।",
+   "over_agent": false,
+   "planned_wait": 0.83,
+   "end": 69.8,
+   "english": "Bless you, dear."
+  },
+  {
+   "who": "agent",
+   "start": 70.39,
+   "end": 77.91,
+   "text": "आपका स्वागत है। अभी सुबह की नीली गोली ले ली है। रात को सफेद गोली लेनी है। बस यही जानकारी थी। अपना ध्यान रखिए।",
+   "english": "You are welcome. You have taken the morning blue pill now. You need to take the white pill at night. That was all the information. Take care."
+  }
+ ],
+ "saves": [
+  {
+   "t": 5.29,
+   "saved": {
+    "taken": "no"
+   }
+  },
+  {
+   "t": 26.8,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue"
+   }
+  },
+  {
+   "t": 27.88,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "blue",
+    "night_tablet": "white"
+   }
+  },
+  {
+   "t": 47.09,
+   "saved": {
+    "taken": "yes",
+    "morning_tablet": "नीली",
+    "night_tablet": "सफेद"
+   }
+  }
+ ],
+ "final": {
+  "taken": "yes",
+  "morning_tablet": "नीली",
+  "night_tablet": "सफेद"
+ },
+ "silences": [
+  {
+   "before": "6",
+   "since": 12.06,
+   "asked_after": 6.47,
+   "until": 20.93
+  },
+  {
+   "before": "3",
+   "since": 22.88,
+   "asked_after": 4.18,
+   "until": 39.9
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.01709,
+  "rupees": 1.588,
+  "parts": {
+   "ears": 0.267,
+   "listener": 0.007,
+   "voice": 1.286,
+   "thinker": 0.028
+  },
+  "used": {
+   "ears": 32.7,
+   "listener": 1757,
+   "token_in": 9792,
+   "token_cached": 8288,
+   "token_out": 430,
+   "voice": 643
+  }
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 13.46,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 55.21,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 68.45,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 79.1,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 4.54,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "हेलो बेटा, वो दवाई का टाइम पूछना था।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.068,
+     "answer": 0.582,
+     "ignore": 0.35
+    }
+   },
+   {
+    "t": 19.38,
+    "took": 0.071,
+    "state": {
+     "agent_is_saying": "हेलो, आप अभी भी लाइन पर हैं?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.133,
+     "carry_on": 0.867
+    }
+   },
+   {
+    "t": 26.62,
+    "took": 0.076,
+    "state": {
+     "agent_last_said": "हेलो, आप अभी भी लाइन पर हैं?",
+     "person_said": "ले ली, ब्लू वाली थी ना?",
+     "pause_seconds": 0.5
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.037,
+     "answer": 0.338,
+     "ignore": 0.625
+    }
+   },
+   {
+    "t": 46.93,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "हाँ, नीली गोली सुबह के लिए ही है। आपने इसे ले लिया, यह अच्छी बात है। रात की सफेद गोली अभी नहीं लेनी है। बस एक बार जल्दी से बता देता हूँ, सुबह की नीली गोली ले ली है। और कुछ पूछना है?",
+     "person_said": "हाँ। हाँ बेटा, वो पानी लेने गई थी।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.075,
+     "answer": 0.169,
+     "ignore": 0.756
+    }
+   },
+   {
+    "t": 57.96,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "ठीक है, नीली गोली ले ली है। रात की सफेद गोली अभी नहीं लेनी है। बस इतना ही बताना था। और कुछ मदद करूँ?",
+     "person_said": "और वाइट वाली। रात को।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.05,
+     "answer": 0.893,
+     "ignore": 0.057
+    }
+   },
+   {
+    "t": 60.64,
+    "took": 0.058,
+    "state": {
+     "agent_is_saying": "जी, रात को सफेद गोली लेनी है। अभी आपने सुबह की नीली गोली ले ली है। रात की सफेद गोली का समय अभी नहीं हुआ है। बस इतना ही याद रखना है। और कुछ?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.326,
+     "carry_on": 0.674
+    }
+   },
+   {
+    "t": 61.33,
+    "took": 0.062,
+    "state": {
+     "agent_is_saying": "जी, रात को सफेद गोली लेनी है। अभी आपने सुबह की नीली गोली ले ली है। रात की सफेद गोली का समय अभी नहीं हुआ है। बस इतना ही याद रखना है। और कुछ?",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.404,
+     "carry_on": 0.596
+    }
+   },
+   {
+    "t": 67.79,
+    "took": 0.326,
+    "state": {
+     "agent_is_saying": "जी, रात को सफेद गोली लेनी है। अभी आपने सुबह की नीली गोली ले ली है। रात की सफेद गोली का समय अभी नहीं हुआ है। बस इतना ही याद रखना है। और कुछ?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.326,
+     "carry_on": 0.674
+    }
+   },
+   {
+    "t": 70.12,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "जी, रात को सफेद गोली लेनी है। अभी आपने सुबह की नीली गोली ले ली है। रात की सफेद गोली का समय अभी नहीं हुआ है। बस इतना ही याद रखना है। और कुछ?",
+     "person_said": "ब्लेस यू बेटा।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.065,
+     "answer": 0.865,
+     "ignore": 0.069
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     4.54,
+     0.12
+    ],
+    [
+     18.26,
+     0.1
+    ],
+    [
+     26.62,
+     0.27
+    ],
+    [
+     46.93,
+     0.28
+    ],
+    [
+     57.96,
+     0.11
+    ],
+    [
+     70.12,
+     0.11
+    ]
+   ],
+   "voice": [
+    [
+     4.72,
+     0.2
+    ],
+    [
+     4.7,
+     0.23
+    ],
+    [
+     4.72,
+     0.22
+    ],
+    [
+     4.68,
+     0.26
+    ],
+    [
+     4.73,
+     0.26
+    ],
+    [
+     18.39,
+     0.14
+    ],
+    [
+     26.91,
+     0.16
+    ],
+    [
+     26.94,
+     0.25
+    ],
+    [
+     26.96,
+     0.3
+    ],
+    [
+     27.0,
+     0.33
+    ],
+    [
+     27.02,
+     0.35
+    ],
+    [
+     47.24,
+     0.18
+    ],
+    [
+     47.27,
+     0.17
+    ],
+    [
+     47.25,
+     0.19
+    ],
+    [
+     47.27,
+     0.37
+    ],
+    [
+     58.11,
+     0.15
+    ],
+    [
+     58.08,
+     0.17
+    ],
+    [
+     58.14,
+     0.22
+    ],
+    [
+     58.16,
+     0.3
+    ],
+    [
+     58.17,
+     0.31
+    ],
+    [
+     70.25,
+     0.14
+    ],
+    [
+     70.23,
+     0.16
+    ],
+    [
+     70.27,
+     0.17
+    ],
+    [
+     70.27,
+     0.23
+    ],
+    [
+     70.3,
+     0.27
+    ]
+   ],
+   "ears": [
+    [
+     4.37,
+     0.17
+    ],
+    [
+     19.3,
+     0.18
+    ],
+    [
+     20.09,
+     0.31
+    ],
+    [
+     26.44,
+     0.17
+    ],
+    [
+     39.93,
+     0.45
+    ],
+    [
+     40.65,
+     0.11
+    ],
+    [
+     46.74,
+     0.19
+    ],
+    [
+     56.8,
+     0.13
+    ],
+    [
+     57.81,
+     0.15
+    ],
+    [
+     60.53,
+     0.13
+    ],
+    [
+     61.21,
+     0.12
+    ],
+    [
+     67.69,
+     0.47
+    ],
+    [
+     69.96,
+     0.16
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Pressure cooker",
+ "weak_signal": false
+}

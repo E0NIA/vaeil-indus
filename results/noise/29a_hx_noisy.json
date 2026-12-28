@@ -1,0 +1,1835 @@
+{
+ "call": "29a_hx",
+ "recording": "29a_hx_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Food order",
+ "seconds": 112.7,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो, खाना ऑर्डर करना था, थाली।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.56,
+   "english": "Hello, I want to order food, thalis."
+  },
+  {
+   "who": "agent",
+   "start": 4.55,
+   "end": 9.07,
+   "text": "नमस्ते। एक थाली 150 रुपये की है। कितनी थालियाँ चाहिए?",
+   "english": "Hello. One thali is 150 rupees. How many thalis do you want?"
+  },
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 10.16,
+   "text": "दो थाली...",
+   "over_agent": false,
+   "planned_wait": 1.22,
+   "end": 10.96,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Two thalis..."
+  },
+  {
+   "who": "caller",
+   "key": "2",
+   "how": "side_talk",
+   "start": 11.72,
+   "text": "बेटा, डोंट टच! नीचे रखो उसे!",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 14.59,
+   "unanswered": true,
+   "english": "Sweetie, don't touch that! Put it down!"
+  },
+  {
+   "who": "caller",
+   "key": "there",
+   "how": "spare",
+   "start": 27.63,
+   "text": "हैलो, वॉइस आ रही है?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 29.6,
+   "english": "Hello, can you hear me?"
+  },
+  {
+   "who": "agent",
+   "start": 38.12,
+   "end": 40.92,
+   "text": "ठीक है, 2 थालियाँ। अपना पता बता दीजिए।",
+   "english": "Okay, 2 thalis. Please tell me your address."
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 42.22,
+   "text": "सेक्टर बारह, मकान नंबर नौ।",
+   "over_agent": false,
+   "planned_wait": 1.4,
+   "end": 45.08,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Sector twelve, house number nine."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "side_talk",
+   "start": 45.83,
+   "text": "सुनो, फ़ाइव हंड्रेड का चेंज है क्या?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 48.23,
+   "english": "Hey, do you have change for five hundred?"
+  },
+  {
+   "who": "agent",
+   "start": 45.93,
+   "end": 46.54,
+   "text": "सेक्टर 12।",
+   "english": "Sector 12."
+  },
+  {
+   "who": "agent",
+   "start": 48.89,
+   "end": 53.87,
+   "text": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए, सेक्टर 12 में घर नंबर क्या है?",
+   "english": "I don't know about change. First tell me the address, what is the house number in Sector 12?"
+  },
+  {
+   "who": "caller",
+   "key": "4",
+   "how": "answer",
+   "start": 54.39,
+   "text": "सेक्टर बारह, मकान नंबर नौ।",
+   "over_agent": false,
+   "planned_wait": 0.72,
+   "end": 57.24,
+   "pause_after": 0.7,
+   "agent_filled_pause": false,
+   "english": "Sector twelve, house number nine."
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "side_talk",
+   "start": 57.99,
+   "text": "सुनो, फ़ाइव हंड्रेड का चेंज है क्या?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 60.39,
+   "english": "Hey, do you have change for five hundred?"
+  },
+  {
+   "who": "agent",
+   "start": 61.58,
+   "end": 72.0,
+   "text": "500 के चेंज के बारे में मुझे नहीं पता। पता सेक्टर 12 मकान नंबर 9 है। जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे? कैश या ऑनलाइन?",
+   "english": "I don't know about change for 500. The address is Sector 12, house number 9. Yes, I'm listening. The address is Sector 12, house number 9. How will you pay? Cash or online?"
+  },
+  {
+   "who": "caller",
+   "key": "7",
+   "how": "answer",
+   "start": 72.55,
+   "text": "हाँ। पैसे कैश दूँगी।",
+   "over_agent": false,
+   "planned_wait": 0.68,
+   "end": 74.43,
+   "english": "Yes. I'll pay cash."
+  },
+  {
+   "who": "agent",
+   "start": 75.58,
+   "end": 89.91,
+   "text": "ठीक है, 2 थालियाँ, सेक्टर 12 मकान नंबर 9 और कैश। खाना आधे घंटे में पहुँच जाएगा। सब सही है? ठीक है, 2 थालियाँ सेक्टर 12 मकान नंबर 9 के लिए कैश। आधे घंटे में खाना पहुँच जाएगा। धन्यवाद।",
+   "english": "Okay, 2 thalis, Sector 12 house number 9, and cash. The food will arrive in half an hour. Is everything correct? Okay, 2 thalis for Sector 12 house number 9, cash. The food will arrive in half an hour. Thank you."
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 91.37,
+   "text": "ओके जी।",
+   "over_agent": false,
+   "planned_wait": 1.47,
+   "end": 91.97,
+   "english": "Okay."
+  },
+  {
+   "who": "agent",
+   "start": 93.81,
+   "end": 95.34,
+   "text": "ठीक है, आपका ऑर्डर पक्का।",
+   "english": "Okay, your order is confirmed."
+  },
+  {
+   "who": "agent",
+   "start": 97.96,
+   "end": 99.26,
+   "text": "आपका ऑर्डर पक्का हो गया है।",
+   "english": "Your order has been confirmed."
+  },
+  {
+   "who": "agent",
+   "start": 102.75,
+   "end": 110.41,
+   "text": "आपका ऑर्डर पक्का हो गया है। 2 थालियाँ सेक्टर 12, मकान नंबर 9 के लिए कैश में। आधे घंटे में खाना पहुँच जाएगा। धन्यवाद।",
+   "english": "Your order has been confirmed. 2 thalis for Sector 12, house number 9, in cash. The food will arrive in half an hour. Thank you."
+  }
+ ],
+ "saves": [
+  {
+   "t": 11.53,
+   "saved": {
+    "thalis": "2"
+   }
+  },
+  {
+   "t": 46.37,
+   "saved": {
+    "thalis": "2",
+    "address": "Sector 12, House Number not yet provided"
+   }
+  },
+  {
+   "t": 58.86,
+   "saved": {
+    "thalis": "2",
+    "address": "सेक्टर 12, मकान नंबर 9"
+   }
+  },
+  {
+   "t": 75.24,
+   "saved": {
+    "thalis": "2",
+    "address": "सेक्टर 12, मकान नंबर 9",
+    "payment": "cash"
+   }
+  },
+  {
+   "t": 82.94,
+   "saved": {
+    "thalis": "2",
+    "address": "सेक्टर 12 मकान नंबर 9",
+    "payment": "cash"
+   }
+  }
+ ],
+ "final": {
+  "thalis": "2",
+  "address": "सेक्टर 12 मकान नंबर 9",
+  "payment": "cash"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.02926,
+  "rupees": 2.718,
+  "parts": {
+   "ears": 0.588,
+   "listener": 0.051,
+   "voice": 2.006,
+   "thinker": 0.073
+  },
+  "used": {
+   "ears": 72.0,
+   "listener": 12633,
+   "token_in": 38785,
+   "token_cached": 34912,
+   "token_out": 1029,
+   "voice": 1003
+  }
+ },
+ "right": {
+  "thalis": "2",
+  "address": "sector 12, house 9",
+  "payment": "cash"
+ },
+ "rules": [
+  "Does not treat words said to the child, or to someone at home, as part of the order."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 10.16,
+   "what": "caller picks",
+   "pick": "1",
+   "by": "picker"
+  },
+  {
+   "t": 27.63,
+   "what": "agent silent"
+  },
+  {
+   "t": 42.22,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 46.54,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 46.54,
+   "what": "agent stopped"
+  },
+  {
+   "t": 54.39,
+   "what": "caller picks",
+   "pick": "4",
+   "by": "picker"
+  },
+  {
+   "t": 65.89,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 65.89,
+   "what": "agent stopped"
+  },
+  {
+   "t": 72.55,
+   "what": "caller picks",
+   "pick": "7",
+   "by": "picker"
+  },
+  {
+   "t": 91.37,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 95.34,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 95.34,
+   "what": "agent stopped"
+  },
+  {
+   "t": 99.26,
+   "what": "agent heard speech"
+  },
+  {
+   "t": 99.26,
+   "what": "agent stopped"
+  },
+  {
+   "t": 111.19,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 4.2,
+    "took": 0.067,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "हेलो, खाना ऑर्डर करना था थाली।",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.113,
+     "answer": 0.825,
+     "ignore": 0.062
+    }
+   },
+   {
+    "t": 5.32,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.111,
+     "carry_on": 0.889
+    }
+   },
+   {
+    "t": 5.41,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.092,
+     "carry_on": 0.908
+    }
+   },
+   {
+    "t": 7.07,
+    "took": 0.064,
+    "state": {
+     "agent_is_saying": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.111,
+     "carry_on": 0.889
+    }
+   },
+   {
+    "t": 7.1,
+    "took": 0.057,
+    "state": {
+     "agent_is_saying": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.092,
+     "carry_on": 0.908
+    }
+   },
+   {
+    "t": 8.91,
+    "took": 0.064,
+    "state": {
+     "agent_is_saying": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.111,
+     "carry_on": 0.889
+    }
+   },
+   {
+    "t": 9.91,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.493,
+     "answer": 0.281,
+     "ignore": 0.226
+    }
+   },
+   {
+    "t": 11.42,
+    "took": 0.06,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। 2 थाली।",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.023,
+     "answer": 0.954,
+     "ignore": 0.022
+    }
+   },
+   {
+    "t": 13.55,
+    "took": 0.135,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। 2 थाली। बेटा, डोंट टच।",
+     "pause_seconds": 0.5
+    },
+    "choice": "ignore",
+    "done": "ignore",
+    "p": {
+     "wait": 0.016,
+     "answer": 0.052,
+     "ignore": 0.932
+    }
+   },
+   {
+    "t": 15.01,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। 2 थाली। बेटा, डोंट टच। नीचे रखो उसे।",
+     "pause_seconds": 0.5
+    },
+    "choice": "ignore",
+    "done": "ignore",
+    "p": {
+     "wait": 0.016,
+     "answer": 0.048,
+     "ignore": 0.936
+    }
+   },
+   {
+    "t": 16.69,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.727,
+     "answer": 0.179,
+     "ignore": 0.094
+    }
+   },
+   {
+    "t": 17.0,
+    "took": 0.128,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.741,
+     "answer": 0.171,
+     "ignore": 0.087
+    }
+   },
+   {
+    "t": 18.09,
+    "took": 0.304,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.704,
+     "answer": 0.122,
+     "ignore": 0.174
+    }
+   },
+   {
+    "t": 18.51,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ।",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.653,
+     "answer": 0.21,
+     "ignore": 0.137
+    }
+   },
+   {
+    "t": 19.94,
+    "took": 0.127,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.597,
+     "answer": 0.234,
+     "ignore": 0.169
+    }
+   },
+   {
+    "t": 20.62,
+    "took": 0.125,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.512,
+     "answer": 0.275,
+     "ignore": 0.213
+    }
+   },
+   {
+    "t": 21.06,
+    "took": 0.124,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ।",
+     "pause_seconds": 0.8
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.539,
+     "answer": 0.215,
+     "ignore": 0.245
+    }
+   },
+   {
+    "t": 22.7,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.349,
+     "answer": 0.449,
+     "ignore": 0.201
+    }
+   },
+   {
+    "t": 29.55,
+    "took": 0.136,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना। हाँ। हेलो, वाइफ आ रही है।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "wait",
+    "p": {
+     "wait": 0.289,
+     "answer": 0.139,
+     "ignore": 0.572
+    }
+   },
+   {
+    "t": 32.96,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना। हाँ। हेलो, वाइफ आ रही है। हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "wait",
+    "p": {
+     "wait": 0.293,
+     "answer": 0.182,
+     "ignore": 0.524
+    }
+   },
+   {
+    "t": 33.38,
+    "took": 0.066,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना। हाँ। हेलो, वाइफ आ रही है। हाँ।",
+     "pause_seconds": 0.8
+    },
+    "choice": "ignore",
+    "done": "wait",
+    "p": {
+     "wait": 0.347,
+     "answer": 0.227,
+     "ignore": 0.426
+    }
+   },
+   {
+    "t": 36.66,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना। हाँ। हेलो, वाइफ आ रही है। हाँ। हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "wait",
+    "p": {
+     "wait": 0.228,
+     "answer": 0.144,
+     "ignore": 0.628
+    }
+   },
+   {
+    "t": 37.05,
+    "took": 0.084,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना। हाँ। हेलो, वाइफ आ रही है। हाँ। हाँ।",
+     "pause_seconds": 0.8
+    },
+    "choice": "ignore",
+    "done": "wait",
+    "p": {
+     "wait": 0.192,
+     "answer": 0.149,
+     "ignore": 0.659
+    }
+   },
+   {
+    "t": 37.85,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "नमस्ते, एक थाली 150 रुपये की है। कितनी थालियां चाहिए?",
+     "person_said": "हाँ। हाँ। हाँ। हाँ। चलो ना। हाँ। हेलो, वाइफ आ रही है। हाँ। हाँ।",
+     "pause_seconds": 1.6
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.197,
+     "answer": 0.241,
+     "ignore": 0.562
+    }
+   },
+   {
+    "t": 39.56,
+    "took": 0.061,
+    "state": {
+     "agent_is_saying": "ठीक है, 2 थालियां। अपना पता बता दीजिए।",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.053,
+     "carry_on": 0.947
+    }
+   },
+   {
+    "t": 39.64,
+    "took": 0.061,
+    "state": {
+     "agent_is_saying": "ठीक है, 2 थालियां। अपना पता बता दीजिए।",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.088,
+     "carry_on": 0.912
+    }
+   },
+   {
+    "t": 45.68,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "ठीक है, 2 थालियां। अपना पता बता दीजिए।",
+     "person_said": "सेक्टर 12, मकान नंबर। नो।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.244,
+     "answer": 0.724,
+     "ignore": 0.031
+    }
+   },
+   {
+    "t": 46.41,
+    "took": 0.058,
+    "state": {
+     "agent_is_saying": "सेक्टर 12, मकान नंबर बताइए।",
+     "person_said": "सुनो"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.432,
+     "carry_on": 0.568
+    }
+   },
+   {
+    "t": 46.49,
+    "took": 0.058,
+    "state": {
+     "agent_is_saying": "सेक्टर 12, मकान नंबर बताइए।",
+     "person_said": "सुनो।"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.712,
+     "carry_on": 0.288
+    }
+   },
+   {
+    "t": 46.55,
+    "took": 0.148,
+    "state": {
+     "agent_last_said": "सेक्टर",
+     "person_said": "सुनो।",
+     "pause_seconds": 0.5
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.517,
+     "answer": 0.416,
+     "ignore": 0.067
+    }
+   },
+   {
+    "t": 48.62,
+    "took": 0.062,
+    "state": {
+     "agent_last_said": "सेक्टर",
+     "person_said": "सुनो। 500 का चेंज है क्या?",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.067,
+     "answer": 0.781,
+     "ignore": 0.152
+    }
+   },
+   {
+    "t": 52.08,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.084,
+     "carry_on": 0.916
+    }
+   },
+   {
+    "t": 53.37,
+    "took": 0.059,
+    "state": {
+     "agent_is_saying": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.084,
+     "carry_on": 0.916
+    }
+   },
+   {
+    "t": 54.32,
+    "took": 0.065,
+    "state": {
+     "agent_last_said": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "wait",
+    "done": "wait",
+    "p": {
+     "wait": 0.78,
+     "answer": 0.17,
+     "ignore": 0.049
+    }
+   },
+   {
+    "t": 55.65,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ। सेक्टर 12।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.396,
+     "answer": 0.525,
+     "ignore": 0.078
+    }
+   },
+   {
+    "t": 56.85,
+    "took": 0.1,
+    "state": {
+     "agent_last_said": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ। सेक्टर 12। मकान नंबर।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.356,
+     "answer": 0.607,
+     "ignore": 0.037
+    }
+   },
+   {
+    "t": 57.65,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ। सेक्टर 12। मकान नंबर। 9।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.032,
+     "answer": 0.945,
+     "ignore": 0.023
+    }
+   },
+   {
+    "t": 58.64,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ। सेक्टर 12। मकान नंबर। 9। सुनो।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.075,
+     "answer": 0.887,
+     "ignore": 0.038
+    }
+   },
+   {
+    "t": 61.2,
+    "took": 0.166,
+    "state": {
+     "agent_last_said": "मुझे चेंज के बारे में नहीं पता। पहले पता बता दीजिए। सेक्टर 12 में घर नंबर क्या है?",
+     "person_said": "हाँ। सेक्टर 12। मकान नंबर। 9। सुनो। 500 का चेंज है क्या? हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.095,
+     "answer": 0.839,
+     "ignore": 0.066
+    }
+   },
+   {
+    "t": 62.97,
+    "took": 0.073,
+    "state": {
+     "agent_is_saying": "500 के चेंज के बारे में मुझे नहीं पता। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैश करेंगे या ऑनलाइन?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.156,
+     "carry_on": 0.844
+    }
+   },
+   {
+    "t": 65.82,
+    "took": 0.062,
+    "state": {
+     "agent_is_saying": "500 के चेंज के बारे में मुझे नहीं पता। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैश करेंगे या ऑनलाइन?",
+     "person_said": "दादा ना।"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.591,
+     "carry_on": 0.409
+    }
+   },
+   {
+    "t": 65.89,
+    "took": 0.073,
+    "state": {
+     "agent_last_said": "500 के चेंज के बारे में मुझे नहीं पता। पता सेक्टर 12 मकान नंबर 9 है।",
+     "person_said": "दादा ना।",
+     "pause_seconds": 0.5
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.228,
+     "answer": 0.269,
+     "ignore": 0.503
+    }
+   },
+   {
+    "t": 66.81,
+    "took": 0.062,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है।",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.041,
+     "carry_on": 0.959
+    }
+   },
+   {
+    "t": 66.89,
+    "took": 0.063,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.088,
+     "carry_on": 0.912
+    }
+   },
+   {
+    "t": 68.8,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.106,
+     "carry_on": 0.894
+    }
+   },
+   {
+    "t": 70.06,
+    "took": 0.066,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.106,
+     "carry_on": 0.894
+    }
+   },
+   {
+    "t": 70.2,
+    "took": 0.061,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.088,
+     "carry_on": 0.912
+    }
+   },
+   {
+    "t": 71.77,
+    "took": 0.069,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.106,
+     "carry_on": 0.894
+    }
+   },
+   {
+    "t": 71.82,
+    "took": 0.063,
+    "state": {
+     "agent_is_saying": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.088,
+     "carry_on": 0.912
+    }
+   },
+   {
+    "t": 75.09,
+    "took": 0.083,
+    "state": {
+     "agent_last_said": "जी, मैं सुन रहा हूँ। पता सेक्टर 12 मकान नंबर 9 है। पेमेंट कैसे करेंगे, कैश या ऑनलाइन?",
+     "person_said": "हाँ, पैसे कैश दूँगी।",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.024,
+     "answer": 0.95,
+     "ignore": 0.026
+    }
+   },
+   {
+    "t": 77.52,
+    "took": 0.067,
+    "state": {
+     "agent_is_saying": "ठीक है, 2 थालियां, सेक्टर 12 मकान नंबर 9, और कैश। खाना आधे घंटे में पहुंच जाएगा। सब सही है?",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.152,
+     "carry_on": 0.848
+    }
+   },
+   {
+    "t": 82.78,
+    "took": 0.063,
+    "state": {
+     "agent_last_said": "ठीक है, 2 थालियां, सेक्टर 12 मकान नंबर 9, और कैश। खाना आधे घंटे में पहुंच जाएगा। सब सही है?",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.027,
+     "answer": 0.946,
+     "ignore": 0.027
+    }
+   },
+   {
+    "t": 85.32,
+    "took": 0.305,
+    "state": {
+     "agent_is_saying": "ठीक है, 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए कैश। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.2,
+     "carry_on": 0.8
+    }
+   },
+   {
+    "t": 85.38,
+    "took": 0.299,
+    "state": {
+     "agent_is_saying": "ठीक है, 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए कैश। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.094,
+     "carry_on": 0.906
+    }
+   },
+   {
+    "t": 87.39,
+    "took": 1.095,
+    "state": {
+     "agent_is_saying": "ठीक है, 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए कैश। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "चलो ना।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.245,
+     "carry_on": 0.755
+    }
+   },
+   {
+    "t": 93.35,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "ठीक है, 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए कैश। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "ओके जी।",
+     "pause_seconds": 0.3
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.055,
+     "answer": 0.84,
+     "ignore": 0.105
+    }
+   },
+   {
+    "t": 95.27,
+    "took": 0.061,
+    "state": {
+     "agent_is_saying": "ठीक है, आपका ऑर्डर पक्का हो गया। कुछ और चाहिए?",
+     "person_said": "हाँ"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.582,
+     "carry_on": 0.418
+    }
+   },
+   {
+    "t": 97.73,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "ठीक है, आपका ऑर्डर",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.083,
+     "answer": 0.852,
+     "ignore": 0.065
+    }
+   },
+   {
+    "t": 99.21,
+    "took": 0.06,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां, सेक्टर 12 मकान नंबर 9, कैश। आधे घंटे में खाना पहुंच जाएगा। और कुछ मदद चाहिए?",
+     "person_said": "हाँ"
+    },
+    "choice": "stop",
+    "done": "stop",
+    "p": {
+     "stop": 0.528,
+     "carry_on": 0.472
+    }
+   },
+   {
+    "t": 101.41,
+    "took": 0.07,
+    "state": {
+     "agent_last_said": "आपका ऑर्डर पक्का हो",
+     "person_said": "हाँ।",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.041,
+     "answer": 0.922,
+     "ignore": 0.037
+    }
+   },
+   {
+    "t": 102.09,
+    "took": 0.145,
+    "state": {
+     "agent_last_said": "आपका ऑर्डर पक्का हो",
+     "person_said": "हाँ। गो।",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.051,
+     "answer": 0.86,
+     "ignore": 0.088
+    }
+   },
+   {
+    "t": 104.57,
+    "took": 0.065,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.145,
+     "carry_on": 0.855
+    }
+   },
+   {
+    "t": 106.21,
+    "took": 0.058,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.148,
+     "carry_on": 0.852
+    }
+   },
+   {
+    "t": 106.88,
+    "took": 0.063,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.148,
+     "carry_on": 0.852
+    }
+   },
+   {
+    "t": 106.94,
+    "took": 0.064,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.145,
+     "carry_on": 0.855
+    }
+   },
+   {
+    "t": 109.04,
+    "took": 0.074,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "जाना था।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.313,
+     "carry_on": 0.687
+    }
+   },
+   {
+    "t": 109.85,
+    "took": 0.062,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.148,
+     "carry_on": 0.852
+    }
+   },
+   {
+    "t": 109.92,
+    "took": 0.068,
+    "state": {
+     "agent_is_saying": "आपका ऑर्डर पक्का हो गया है। 2 थालियां सेक्टर 12 मकान नंबर 9 के लिए, कैश में। आधे घंटे में खाना पहुंच जाएगा। धन्यवाद।",
+     "person_said": "हाँ।"
+    },
+    "choice": "carry_on",
+    "done": "carry_on",
+    "p": {
+     "stop": 0.145,
+     "carry_on": 0.855
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     4.2,
+     0.11
+    ],
+    [
+     9.92,
+     0.1
+    ],
+    [
+     11.42,
+     0.22
+    ],
+    [
+     16.7,
+     0.31
+    ],
+    [
+     18.09,
+     0.6
+    ],
+    [
+     19.94,
+     0.27
+    ],
+    [
+     20.62,
+     0.27
+    ],
+    [
+     22.7,
+     0.27
+    ],
+    [
+     32.96,
+     0.17
+    ],
+    [
+     36.66,
+     0.17
+    ],
+    [
+     45.68,
+     0.09
+    ],
+    [
+     48.62,
+     0.1
+    ],
+    [
+     54.33,
+     0.1
+    ],
+    [
+     61.2,
+     0.18
+    ],
+    [
+     65.89,
+     0.11
+    ],
+    [
+     75.09,
+     0.25
+    ],
+    [
+     82.78,
+     0.25
+    ],
+    [
+     93.35,
+     0.25
+    ],
+    [
+     97.74,
+     0.1
+    ],
+    [
+     101.41,
+     0.12
+    ],
+    [
+     102.09,
+     0.17
+    ]
+   ],
+   "voice": [
+    [
+     4.32,
+     0.22
+    ],
+    [
+     4.37,
+     0.22
+    ],
+    [
+     37.92,
+     0.21
+    ],
+    [
+     37.92,
+     0.26
+    ],
+    [
+     45.79,
+     0.14
+    ],
+    [
+     48.75,
+     0.14
+    ],
+    [
+     48.76,
+     0.27
+    ],
+    [
+     48.78,
+     0.27
+    ],
+    [
+     61.4,
+     0.18
+    ],
+    [
+     61.42,
+     0.29
+    ],
+    [
+     61.44,
+     0.29
+    ],
+    [
+     66.02,
+     0.14
+    ],
+    [
+     66.03,
+     0.13
+    ],
+    [
+     66.06,
+     0.32
+    ],
+    [
+     75.36,
+     0.22
+    ],
+    [
+     75.38,
+     0.26
+    ],
+    [
+     75.4,
+     0.28
+    ],
+    [
+     83.05,
+     0.16
+    ],
+    [
+     83.08,
+     0.3
+    ],
+    [
+     83.06,
+     0.35
+    ],
+    [
+     93.62,
+     0.19
+    ],
+    [
+     93.63,
+     0.25
+    ],
+    [
+     97.85,
+     0.12
+    ],
+    [
+     97.87,
+     0.26
+    ],
+    [
+     97.88,
+     0.26
+    ],
+    [
+     97.89,
+     0.26
+    ],
+    [
+     102.56,
+     0.2
+    ],
+    [
+     102.58,
+     0.23
+    ],
+    [
+     102.58,
+     0.26
+    ],
+    [
+     102.58,
+     0.27
+    ]
+   ],
+   "ears": [
+    [
+     4.0,
+     0.19
+    ],
+    [
+     5.25,
+     0.16
+    ],
+    [
+     6.98,
+     0.12
+    ],
+    [
+     8.82,
+     0.15
+    ],
+    [
+     9.73,
+     0.18
+    ],
+    [
+     11.2,
+     0.21
+    ],
+    [
+     13.37,
+     0.18
+    ],
+    [
+     14.77,
+     0.24
+    ],
+    [
+     16.45,
+     0.24
+    ],
+    [
+     17.96,
+     0.13
+    ],
+    [
+     19.78,
+     0.17
+    ],
+    [
+     20.48,
+     0.14
+    ],
+    [
+     22.52,
+     0.18
+    ],
+    [
+     23.49,
+     0.11
+    ],
+    [
+     25.53,
+     0.15
+    ],
+    [
+     26.85,
+     0.2
+    ],
+    [
+     29.42,
+     0.14
+    ],
+    [
+     30.45,
+     0.12
+    ],
+    [
+     32.84,
+     0.12
+    ],
+    [
+     34.5,
+     0.12
+    ],
+    [
+     36.49,
+     0.18
+    ],
+    [
+     39.5,
+     0.15
+    ],
+    [
+     41.37,
+     0.14
+    ],
+    [
+     42.09,
+     0.12
+    ],
+    [
+     44.61,
+     0.16
+    ],
+    [
+     45.54,
+     0.14
+    ],
+    [
+     46.33,
+     0.15
+    ],
+    [
+     48.45,
+     0.17
+    ],
+    [
+     52.0,
+     0.2
+    ],
+    [
+     53.3,
+     0.12
+    ],
+    [
+     54.17,
+     0.15
+    ],
+    [
+     55.48,
+     0.16
+    ],
+    [
+     56.69,
+     0.16
+    ],
+    [
+     57.49,
+     0.15
+    ],
+    [
+     58.49,
+     0.15
+    ],
+    [
+     60.53,
+     0.39
+    ],
+    [
+     61.04,
+     0.15
+    ],
+    [
+     62.89,
+     0.17
+    ],
+    [
+     65.68,
+     0.14
+    ],
+    [
+     66.57,
+     0.31
+    ],
+    [
+     68.73,
+     0.14
+    ],
+    [
+     69.98,
+     0.23
+    ],
+    [
+     71.69,
+     0.13
+    ],
+    [
+     74.89,
+     0.2
+    ],
+    [
+     77.45,
+     0.14
+    ],
+    [
+     82.65,
+     0.13
+    ],
+    [
+     84.54,
+     0.12
+    ],
+    [
+     85.25,
+     0.12
+    ],
+    [
+     87.25,
+     0.14
+    ],
+    [
+     88.21,
+     0.12
+    ],
+    [
+     90.29,
+     0.12
+    ],
+    [
+     93.25,
+     0.1
+    ],
+    [
+     95.17,
+     0.11
+    ],
+    [
+     96.01,
+     0.11
+    ],
+    [
+     97.57,
+     0.16
+    ],
+    [
+     99.13,
+     0.16
+    ],
+    [
+     101.25,
+     0.17
+    ],
+    [
+     101.85,
+     0.23
+    ],
+    [
+     104.24,
+     0.33
+    ],
+    [
+     106.13,
+     0.45
+    ],
+    [
+     106.81,
+     0.13
+    ],
+    [
+     108.85,
+     0.19
+    ],
+    [
+     109.78,
+     0.14
+    ],
+    [
+     111.84,
+     0.1
+    ]
+   ]
+  }
+ },
+ "version": "noisy",
+ "background": "Children playing",
+ "weak_signal": false
+}

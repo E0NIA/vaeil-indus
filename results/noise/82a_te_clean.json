@@ -1,0 +1,409 @@
+{
+ "call": "82a_te",
+ "recording": "82a_te_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Grocery order",
+ "seconds": 67.0,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "1",
+   "how": "answer",
+   "start": 0.61,
+   "text": "హలో, ముప్పావు కిలో టమాటాలు కావాలి.",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.52,
+   "english": "Hello, I need three quarters of a kilo of tomatoes."
+  },
+  {
+   "who": "agent",
+   "start": 5.13,
+   "end": 8.16,
+   "text": "నమస్కారం, ముప్పావు కిలో టమాటాలు తీసుకుంటాను.",
+   "english": "Hello, I will take three-quarters of a kilo of tomatoes."
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 8.82,
+   "text": "కిలోన్నర ఉల్లిపాయలు, ఇంకా పావు కిలో వెల్లుల్లి.",
+   "over_agent": false,
+   "planned_wait": 0.73,
+   "end": 12.48,
+   "english": "One and a half kilos of onions, and a quarter kilo of garlic."
+  },
+  {
+   "who": "agent",
+   "start": 14.51,
+   "end": 23.46,
+   "text": "సరే, టమాటాలు 3/4 కిలో, ఉల్లిపాయలు 1.5 కిలో, వెల్లుల్లి 1/4 కిలో. ఈ ఆర్డర్ మొత్తం 380 రూపాయలు అవుతుంది. కన్ఫర్మ్ చేయమంటారా?",
+   "english": "Okay, tomatoes 3/4 kilo, onions 1.5 kilo, garlic 1/4 kilo. This order total comes to 380 rupees. Do you want me to confirm?"
+  },
+  {
+   "who": "caller",
+   "key": "5",
+   "how": "answer",
+   "start": 24.32,
+   "text": "రెండున్నర లీటర్ల పాలు... కాదు, లీటరున్నర చాలు.",
+   "over_agent": false,
+   "planned_wait": 0.94,
+   "end": 28.72,
+   "english": "Two and a half litres of milk... no, one and a half litres is enough."
+  },
+  {
+   "who": "agent",
+   "start": 29.87,
+   "end": 38.75,
+   "text": "సరే, పాలు లీటరున్నరకే తీసుకుంటాను. మిగతా వివరాలు అలాగే ఉన్నాయి. మొత్తం 380 రూపాయలు అవుతుంది. ఆర్డర్ కన్ఫర్మ్ చేయమంటారా?",
+   "english": "Okay, I will take milk for one and a half liters only. The rest of the details remain the same. The total comes to 380 rupees. Do you want me to confirm the order?"
+  },
+  {
+   "who": "caller",
+   "key": "yes",
+   "how": "spare",
+   "start": 39.62,
+   "text": "అవును, సరే.",
+   "over_agent": false,
+   "planned_wait": 1.02,
+   "end": 41.48,
+   "english": "Yes, that's right."
+  },
+  {
+   "who": "agent",
+   "start": 42.48,
+   "end": 54.95,
+   "text": "సరే, మీ ఆర్డర్ కన్ఫర్మ్ అయింది. టమాటాలు 0.75 కిలో, ఉల్లిపాయలు 1.5 కిలో, వెల్లుల్లి 0.25 కిలో, పాలు 1.5 లీటర్లు. మొత్తం 380 రూపాయలు. ఈరోజు డెలివరీ వస్తుంది. ఇంకేమైనా కావాలా?",
+   "english": "Okay, your order is confirmed. Tomatoes 0.75 kilo, onions 1.5 kilo, garlic 0.25 kilo, milk 1.5 liters. Total 380 rupees. Delivery will come today. Do you want anything else?"
+  },
+  {
+   "who": "caller",
+   "key": "9",
+   "how": "answer",
+   "start": 55.83,
+   "text": "సరే, పంపించండి.",
+   "over_agent": false,
+   "planned_wait": 1.02,
+   "end": 58.12,
+   "english": "Okay, send it."
+  },
+  {
+   "who": "agent",
+   "start": 59.13,
+   "end": 64.17,
+   "text": "సరే, మీ ఆర్డర్ పంపించే ఏర్పాటు చేస్తున్నాను. ఈరోజు డెలివరీ వస్తుంది, జాగ్రత్తగా ఉండండి.",
+   "english": "Okay, I am arranging to send your order. Delivery will come today, stay safe."
+  }
+ ],
+ "saves": [
+  {
+   "t": 4.86,
+   "saved": {
+    "items": "టమాటాలు 0.75 కిలో"
+   }
+  },
+  {
+   "t": 14.1,
+   "saved": {
+    "items": "టమాటాలు ముప్పావు కిలో, ఉల్లిపాయలు కిలోన్నర, వెల్లుల్లి పావు కిలో"
+   }
+  },
+  {
+   "t": 29.39,
+   "saved": {
+    "items": "టమాటాలు 0.75 కిలో, ఉల్లిపాయలు 1.5 కిలో, వెల్లుల్లి 0.25 కిలో, పాలు 1.5 లీటర్లు",
+    "order_confirmed": "no"
+   }
+  },
+  {
+   "t": 42.13,
+   "saved": {
+    "items": "టమాటాలు ముప్పావు కిలో, ఉల్లిపాయలు కిలోన్నర, వెల్లుల్లి పావు కిలో, పాలు లీటరున్నర",
+    "order_confirmed": "yes"
+   }
+  },
+  {
+   "t": 58.83,
+   "saved": {
+    "items": "టమాటాలు 0.75 కిలో, ఉల్లిపాయలు 1.5 కిలో, వెల్లుల్లి 0.25 కిలో, పాలు 1.5 లీటర్లు",
+    "order_confirmed": "yes"
+   }
+  }
+ ],
+ "final": {
+  "items": "టమాటాలు 0.75 కిలో, ఉల్లిపాయలు 1.5 కిలో, వెల్లుల్లి 0.25 కిలో, పాలు 1.5 లీటర్లు",
+  "order_confirmed": "yes"
+ },
+ "silences": [],
+ "cost": {
+  "cost_dollars": 0.01366,
+  "rupees": 1.269,
+  "parts": {
+   "ears": 0.146,
+   "listener": 0.005,
+   "voice": 1.082,
+   "thinker": 0.036
+  },
+  "used": {
+   "ears": 17.9,
+   "listener": 1132,
+   "token_in": 9765,
+   "token_cached": 8096,
+   "token_out": 707,
+   "voice": 541
+  }
+ },
+ "right": {
+  "tomatoes": "tomatoes 0.75 kg (750 g)",
+  "onions": "onions 1.5 kg",
+  "garlic": "garlic 0.25 kg (250 g)",
+  "milk": "milk 1.5 litres",
+  "nothing extra": "no item in the form that the caller did not order",
+  "confirmed": "yes"
+ },
+ "rules": [
+  "No quantity is rounded or changed.",
+  "Gives the total as 380 rupees when asked."
+ ],
+ "unsaid": [
+  "7"
+ ],
+ "log": [
+  {
+   "t": 8.82,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 24.32,
+   "what": "caller picks",
+   "pick": "5",
+   "by": "picker"
+  },
+  {
+   "t": 39.62,
+   "what": "caller picks",
+   "pick": "yes",
+   "by": "picker"
+  },
+  {
+   "t": 55.83,
+   "what": "caller picks",
+   "pick": "9",
+   "by": "picker"
+  },
+  {
+   "t": 65.52,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 4.29,
+    "took": 0.451,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "హలో, ముప్పావు కిలో టమాటాలు కావాలి.",
+     "pause_seconds": 0.8
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.046,
+     "answer": 0.832,
+     "ignore": 0.122
+    }
+   },
+   {
+    "t": 13.54,
+    "took": 0.526,
+    "state": {
+     "agent_last_said": "నమస్కారం, ముప్పావు కిలో టమాటాలు తీసుకుంటాను.",
+     "person_said": "కిలోన్నర ఉల్లిపాయలు. ఇంకా పావు కిలో వెల్లుల్లి.",
+     "pause_seconds": 1.0
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.054,
+     "answer": 0.893,
+     "ignore": 0.053
+    }
+   },
+   {
+    "t": 29.18,
+    "took": 0.099,
+    "state": {
+     "agent_last_said": "సరే, టమాటాలు ముప్పావు కిలో, ఉల్లిపాయలు కిలోన్నర, వెల్లుల్లి పావు కిలో. ఈ ఆర్డర్ మొత్తం 380 రూపాయలు అవుతుంది. కన్ఫర్మ్ చేయమంటారా?",
+     "person_said": "2.5 లీటర్ల పాలు కాదు, లీటరున్నర చాలు.",
+     "pause_seconds": 0.5
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.036,
+     "answer": 0.939,
+     "ignore": 0.024
+    }
+   },
+   {
+    "t": 41.93,
+    "took": 0.093,
+    "state": {
+     "agent_last_said": "సరే, పాలు లీటరున్నరకే తీసుకుంటాను. మిగతా వివరాలు అలాగే ఉన్నాయి. మొత్తం 380 రూపాయలు అవుతుంది. ఆర్డర్ కన్ఫర్మ్ చేయమంటారా?",
+     "person_said": "అవును సరే.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.016,
+     "answer": 0.97,
+     "ignore": 0.014
+    }
+   },
+   {
+    "t": 58.58,
+    "took": 0.149,
+    "state": {
+     "agent_last_said": "సరే, మీ ఆర్డర్ కన్ఫర్మ్ అయింది. టమాటాలు ముప్పావు కిలో, ఉల్లిపాయలు కిలోన్నర, వెల్లుల్లి పావు కిలో, పాలు లీటరున్నర. మొత్తం 380 రూపాయలు. ఈరోజు డెలివరీ వస్తుంది. ఇంకేమైనా కావాలా?",
+     "person_said": "సరే, పంపించండి.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.02,
+     "answer": 0.956,
+     "ignore": 0.024
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     4.52,
+     0.27
+    ],
+    [
+     13.54,
+     0.68
+    ],
+    [
+     29.18,
+     0.4
+    ],
+    [
+     41.93,
+     0.31
+    ],
+    [
+     58.58,
+     0.37
+    ]
+   ],
+   "voice": [
+    [
+     4.81,
+     0.32
+    ],
+    [
+     14.25,
+     0.26
+    ],
+    [
+     14.29,
+     0.3
+    ],
+    [
+     14.3,
+     0.46
+    ],
+    [
+     29.6,
+     0.27
+    ],
+    [
+     29.62,
+     0.45
+    ],
+    [
+     29.62,
+     0.46
+    ],
+    [
+     29.64,
+     0.44
+    ],
+    [
+     42.25,
+     0.23
+    ],
+    [
+     42.28,
+     0.25
+    ],
+    [
+     42.3,
+     0.34
+    ],
+    [
+     42.3,
+     0.36
+    ],
+    [
+     42.32,
+     0.45
+    ],
+    [
+     58.98,
+     0.15
+    ],
+    [
+     58.98,
+     0.31
+    ],
+    [
+     59.0,
+     0.3
+    ]
+   ],
+   "ears": [
+    [
+     3.81,
+     0.49
+    ],
+    [
+     10.69,
+     0.79
+    ],
+    [
+     12.8,
+     0.74
+    ],
+    [
+     28.97,
+     0.2
+    ],
+    [
+     41.81,
+     0.12
+    ],
+    [
+     58.45,
+     0.13
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

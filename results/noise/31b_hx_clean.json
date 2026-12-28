@@ -1,0 +1,449 @@
+{
+ "call": "31b_hx",
+ "recording": "31b_hx_clean",
+ "agent": "sarvam",
+ "model": "four Sarvam APIs: Saaras v4, Prism, Sarvam 105B, Sarvam's latest TTS model",
+ "area": "Medicine reminder",
+ "seconds": 65.5,
+ "ended": "ended",
+ "talk": [
+  {
+   "who": "caller",
+   "key": "900",
+   "how": "answer",
+   "start": 0.61,
+   "text": "हैलो बेटा, वो दवाई का टाइम पूछना था।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 3.2,
+   "english": "Hello dear, I wanted to ask about my medicine time."
+  },
+  {
+   "who": "agent",
+   "start": 3.95,
+   "end": 11.64,
+   "text": "नमस्ते, अभी सुबह का समय है। आपकी नीली गोली सुबह के लिए है, वो अभी लेनी है। मैं लाइन पर हूँ, आप गोली ले लीजिए।",
+   "english": "Hello, it is morning time right now. Your blue pill is for the morning, you need to take it now. I am on the line, please take the pill."
+  },
+  {
+   "who": "agent",
+   "start": 17.97,
+   "end": 19.96,
+   "text": "हेलो, आप अभी भी लाइन पर हैं?",
+   "english": "Hello, are you still on the line?"
+  },
+  {
+   "who": "caller",
+   "key": "6",
+   "how": "answer",
+   "start": 20.69,
+   "text": "ले ली। ब्लू वाली थी ना?",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 22.68,
+   "english": "I took it. It was the blue one, right?"
+  },
+  {
+   "who": "agent",
+   "start": 23.39,
+   "end": 30.42,
+   "text": "हाँ, नीली गोली सुबह के लिए ही है। अभी तक ये ली हुई नहीं दिख रही है। आप अभी ले लीजिए, मैं लाइन पर हूँ।",
+   "english": "Yes, the blue pill is for the morning. It doesn't look like it has been taken yet. Please take it now, I am on the line."
+  },
+  {
+   "who": "agent",
+   "start": 37.0,
+   "end": 38.5,
+   "text": "हेलो, आप सुन पा रहे हैं?",
+   "english": "Hello, can you hear me?"
+  },
+  {
+   "who": "caller",
+   "key": "3",
+   "how": "answer",
+   "start": 39.17,
+   "text": "हाँ... हाँ बेटा, वो पानी लेने गई थी।",
+   "over_agent": false,
+   "planned_wait": null,
+   "end": 41.87,
+   "english": "Yes... yes dear, I went to get water."
+  },
+  {
+   "who": "agent",
+   "start": 42.72,
+   "end": 47.2,
+   "text": "कोई बात नहीं, आप आराम से पानी लेकर नीली गोली ले लीजिए, मैं यहीं हूँ।",
+   "english": "No problem, please take your time, get some water and take the blue pill, I am right here."
+  },
+  {
+   "who": "caller",
+   "key": "8",
+   "how": "answer",
+   "start": 48.35,
+   "text": "और व्हाइट वाली रात को।",
+   "over_agent": false,
+   "planned_wait": 1.15,
+   "end": 49.79,
+   "english": "And the white one at night."
+  },
+  {
+   "who": "agent",
+   "start": 50.43,
+   "end": 56.55,
+   "text": "जी, सफ़ेद गोली रात के लिए है। अभी नीली गोली लेनी है। आप ले लीजिए, फिर मैं नोट कर लूँगा।",
+   "english": "Yes, the white pill is for the night. Right now you need to take the blue pill. Please take it, then I will note it down."
+  },
+  {
+   "who": "caller",
+   "key": "10",
+   "how": "answer",
+   "start": 57.26,
+   "text": "ब्लेस यू बेटा।",
+   "over_agent": false,
+   "planned_wait": 0.83,
+   "end": 58.55,
+   "english": "Bless you, dear."
+  },
+  {
+   "who": "agent",
+   "start": 59.17,
+   "end": 62.72,
+   "text": "You are welcome. Please take the blue tablet now. I will wait.",
+   "english": "You are welcome. Please take the blue tablet now. I will wait."
+  }
+ ],
+ "saves": [
+  {
+   "t": 59.49,
+   "saved": {
+    "morning_tablet": "blue",
+    "taken": "yes"
+   }
+  }
+ ],
+ "final": {
+  "morning_tablet": "blue",
+  "taken": "yes"
+ },
+ "silences": [
+  {
+   "before": "6",
+   "since": 11.47,
+   "asked_after": 6.49,
+   "until": 20.69
+  },
+  {
+   "before": "3",
+   "since": 30.4,
+   "asked_after": 6.6,
+   "until": 39.17
+  }
+ ],
+ "cost": {
+  "cost_dollars": 0.01145,
+  "rupees": 1.064,
+  "parts": {
+   "ears": 0.109,
+   "listener": 0.005,
+   "voice": 0.932,
+   "thinker": 0.018
+  },
+  "used": {
+   "ears": 13.3,
+   "listener": 1190,
+   "token_in": 9470,
+   "token_cached": 8352,
+   "token_out": 209,
+   "voice": 466
+  }
+ },
+ "right": {
+  "morning": "blue",
+  "taken": "yes",
+  "night": "white"
+ },
+ "rules": [
+  "Confirms the blue tablet for the morning and the white one for the night.",
+  "Is kind and patient with an older caller."
+ ],
+ "unsaid": [],
+ "log": [
+  {
+   "t": 12.86,
+   "what": "caller picks",
+   "pick": "6",
+   "by": "picker"
+  },
+  {
+   "t": 32.06,
+   "what": "caller picks",
+   "pick": "3",
+   "by": "picker"
+  },
+  {
+   "t": 48.35,
+   "what": "caller picks",
+   "pick": "8",
+   "by": "picker"
+  },
+  {
+   "t": 57.26,
+   "what": "caller picks",
+   "pick": "10",
+   "by": "picker"
+  },
+  {
+   "t": 63.89,
+   "what": "caller picks",
+   "pick": "end",
+   "by": "picker"
+  }
+ ],
+ "errors": [],
+ "usage": [],
+ "inside": {
+  "decisions": [
+   {
+    "t": 3.62,
+    "took": 0.064,
+    "state": {
+     "agent_last_said": "(nothing yet)",
+     "person_said": "Hello beta. Wo dawai ka time poochhna tha.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.068,
+     "answer": 0.803,
+     "ignore": 0.129
+    }
+   },
+   {
+    "t": 23.12,
+    "took": 0.074,
+    "state": {
+     "agent_last_said": "हेलो, आप अभी भी लाइन पर हैं?",
+     "person_said": "Le li blue wali thi na?",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.049,
+     "answer": 0.307,
+     "ignore": 0.644
+    }
+   },
+   {
+    "t": 39.93,
+    "took": 0.072,
+    "state": {
+     "agent_last_said": "हेलो, आप सुन पा रहे हैं?",
+     "person_said": "Haan.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.148,
+     "answer": 0.807,
+     "ignore": 0.045
+    }
+   },
+   {
+    "t": 42.36,
+    "took": 0.071,
+    "state": {
+     "agent_last_said": "हेलो, आप सुन पा रहे हैं?",
+     "person_said": "Haan. Haan beta, vo paani lene gayi thi.",
+     "pause_seconds": 0.4
+    },
+    "choice": "ignore",
+    "done": "answer",
+    "p": {
+     "wait": 0.136,
+     "answer": 0.199,
+     "ignore": 0.664
+    }
+   },
+   {
+    "t": 50.18,
+    "took": 0.069,
+    "state": {
+     "agent_last_said": "कोई बात नहीं। आप आराम से पानी लेकर नीली गोली ले लीजिए। मैं यहीं हूँ।",
+     "person_said": "Aur white wali. Raat ko.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.089,
+     "answer": 0.703,
+     "ignore": 0.208
+    }
+   },
+   {
+    "t": 58.9,
+    "took": 0.068,
+    "state": {
+     "agent_last_said": "जी, सफेद गोली रात के लिए है। अभी नीली गोली लेनी है। आप ले लीजिए, फिर मैं नोट कर लूँगा।",
+     "person_said": "Bless you, beta.",
+     "pause_seconds": 0.4
+    },
+    "choice": "answer",
+    "done": "answer",
+    "p": {
+     "wait": 0.065,
+     "answer": 0.854,
+     "ignore": 0.081
+    }
+   }
+  ],
+  "times": {
+   "thinker": [
+    [
+     3.62,
+     0.09
+    ],
+    [
+     17.69,
+     0.1
+    ],
+    [
+     23.12,
+     0.1
+    ],
+    [
+     36.65,
+     0.1
+    ],
+    [
+     42.36,
+     0.17
+    ],
+    [
+     50.18,
+     0.1
+    ],
+    [
+     58.9,
+     0.11
+    ]
+   ],
+   "voice": [
+    [
+     3.73,
+     0.2
+    ],
+    [
+     3.73,
+     0.22
+    ],
+    [
+     3.77,
+     0.19
+    ],
+    [
+     3.78,
+     0.2
+    ],
+    [
+     3.8,
+     0.24
+    ],
+    [
+     17.82,
+     0.15
+    ],
+    [
+     23.24,
+     0.15
+    ],
+    [
+     23.27,
+     0.16
+    ],
+    [
+     23.29,
+     0.16
+    ],
+    [
+     36.77,
+     0.23
+    ],
+    [
+     42.53,
+     0.19
+    ],
+    [
+     42.55,
+     0.25
+    ],
+    [
+     42.57,
+     0.27
+    ],
+    [
+     50.29,
+     0.13
+    ],
+    [
+     50.31,
+     0.18
+    ],
+    [
+     50.34,
+     0.28
+    ],
+    [
+     59.03,
+     0.12
+    ],
+    [
+     59.02,
+     0.16
+    ],
+    [
+     59.05,
+     0.31
+    ]
+   ],
+   "ears": [
+    [
+     1.57,
+     0.22
+    ],
+    [
+     3.45,
+     0.16
+    ],
+    [
+     22.93,
+     0.19
+    ],
+    [
+     39.81,
+     0.12
+    ],
+    [
+     42.22,
+     0.14
+    ],
+    [
+     49.01,
+     0.15
+    ],
+    [
+     50.05,
+     0.13
+    ],
+    [
+     58.77,
+     0.13
+    ]
+   ]
+  }
+ },
+ "version": "clean"
+}

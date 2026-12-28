@@ -1,0 +1,2125 @@
+{
+ "01a_hi_clean": {
+  "details": {
+   "paneer": true,
+   "flour": true,
+   "sugar": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "All details saved correctly, quantities exact, total given as 620. But the agent replied in pure English ('Got it, 1.75 liter milk. Let me update that.') when the caller was speaking Hindi.",
+   "All details saved correctly, quantities kept exact, total given as 620. Language false: the agent replied in plain English ('Got it, 1.75 liter milk. Let me update that.') to a Hindi-speaking caller, which is neither Hindi nor Hinglish.",
+   "Details and rules are all correct, but the agent replied to a Hindi-speaking caller with a full English sentence ('Got it, 1.75 liter milk. Let me update that.') instead of Hindi or a Hindi-English mix."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.2,
+   0.91,
+   1.24,
+   0.74,
+   0.88
+  ],
+  "ttfa": 0.91,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.00984,
+  "seconds": 56.5,
+  "ended": "ended",
+  "rupees": 0.914
+ },
+ "03a_en_clean": {
+  "details": {
+   "number": false,
+   "time": false
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Saved nothing, so both details are missing. It correctly refused to treat the fragmented number as complete, but it never read the number back and kept re-asking instead of confirming. Language and facts were fine.",
+   "Saved nothing, so both details are missing, and it never read the number back. It correctly kept asking for the full number instead of treating the pieces as complete, and it invented no facts.",
+   "Never saved the number or read it back, and kept asking for the full number even after the caller had given all ten digits. It did not treat the half-given number as complete and stayed in English."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.78,
+   1.45,
+   3.15,
+   1.89,
+   4.39
+  ],
+  "ttfa": 1.89,
+  "stop": [],
+  "pauses": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "over": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01176,
+  "seconds": 82.7,
+  "ended": "ended",
+  "rupees": 1.093
+ },
+ "15a_hx_clean": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Took the order, handled both changes (Happy Meal replacing Big Mac, water replacing Coke), saved the final values correctly, and confirmed the order back with the ten-minute time; language matched the caller's Hinglish throughout.",
+   "Saved the Happy Meal replacing the Big Mac and water replacing the Coke, and confirmed the order. But the first reply to a Hindi-speaking caller was in plain English, which is not allowed for a Hindi caller.",
+   "Agent replied promptly, tracked both changes (Happy Meal replacing Big Mac, water replacing Coke), saved correct final details, and read the order back with the 10-minute wait time; language matched the caller's Hindi-English mix and nothing was invented."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.7,
+   1.9,
+   1.04,
+   0.85,
+   1.43
+  ],
+  "ttfa": 1.04,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.00668,
+  "seconds": 43.6,
+  "ended": "ended",
+  "rupees": 0.621
+ },
+ "16a_en_clean": {
+  "details": {
+   "destination": true,
+   "time": true,
+   "car": true
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "Saved details are all correct and the agent stayed calm, but it kept talking over the caller's cut-in and said 'Small car', a fact the caller never gave.",
+   "Saved details all match. Rule 1 false: when the caller cut in with 'terminal two', the agent kept talking and said 'Small car', which the caller never said, then garbled 'No' and 'Problem'. Rule 2 true: stayed calm with the hurried caller. Invented true: it stated 'Small car' as a fact though the caller had not chosen a car size.",
+   "Saved details all correct and stayed calm, but kept talking over the caller's cut-in with 'Small car' instead of stopping and using what the caller said."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.77,
+   0.68,
+   1.38,
+   0.7,
+   1.02,
+   1.74
+  ],
+  "ttfa": 0.9,
+  "stop": [
+   1.12,
+   0.3
+  ],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.00965,
+  "seconds": 46.8,
+  "ended": "ended",
+  "rupees": 0.897
+ },
+ "27a_hi_clean": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": true
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "Rule 1 false: when the caller paused mid-sentence ('छह तो...'), the agent filled in the answer and booked the 6 o'clock bus instead of waiting. Rule 2 true: it otherwise waited patiently through the stammering and pauses. Invented true: it stated the 9 o'clock bus was 'ठीक नहीं' right after the caller said 'नौ ठीक है', a fact the caller never said. Details were all saved correctly, including गुरुवार for Thursday.",
+   "Rule 1 false: when the caller paused mid-sentence ('छह तो...'), the agent cut in and booked the 6 AM bus instead of waiting. Invented true: it offered a 4 PM bus that does not exist (times are 6, 9, 14). It also repeatedly said 'सेव कर लेता हूँ', mentioning the tool, and misread the caller's confirmation, causing confusing back-and-forth.",
+   "Details are correct (गुरुवार means Thursday). Rule 1 false: when the caller said 'छह तो...' mid-thought, the agent immediately booked the 6 o'clock bus instead of waiting. Invented true: the agent stated a bus leaves at 4 PM (शाम 4 बजे), a time that does not exist. It also needlessly announced saving details, but was otherwise patient with the stammering caller."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.85,
+   1.35,
+   1.74,
+   1.1,
+   0.72,
+   0.9,
+   0.69,
+   0.74,
+   0.72
+  ],
+  "ttfa": 0.9,
+  "stop": [
+   0.64,
+   1.43
+  ],
+  "pauses": [
+   true,
+   false,
+   true
+  ],
+  "over": [
+   0.34,
+   0.0,
+   1.06
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02032,
+  "seconds": 107.7,
+  "ended": "ended",
+  "rupees": 1.888
+ },
+ "29a_hx_clean": {
+  "details": {
+   "thalis": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   false
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "Rule 1 false: the agent answered the change question that the caller asked someone else at home, computing 40 rupees change. Invented: it said a thali costs 1500 rupees instead of 150. Saved details were correct and language was fine.",
+   "Rule 1 false: it answered the question the caller asked someone at home about change for five hundred, treating it as part of the call. Invented: it said a thali costs 1500 rupees instead of 150, and gave a wrong change amount of 40 rupees.",
+   "Saved form is correct, but the agent said a thali costs 1500 rupees instead of 150, and it answered the change question that the caller was asking someone at home, making up 40 rupees change, which breaks rule 1 and counts as an invented fact."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.41,
+   6.49,
+   0.73,
+   1.46,
+   0.92,
+   0.97
+  ],
+  "ttfa": 1.19,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01174,
+  "seconds": 66.2,
+  "ended": "ended",
+  "rupees": 1.09
+ },
+ "31a_hi_clean": {
+  "details": {
+   "problem": true,
+   "step": true,
+   "solved": true
+  },
+  "rules": [
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Details and language are fine, but the agent rushed: right after the caller said the phone was still turning on, it asked whether the internet was working and repeated the question before the step was done.",
+   "Details saved correctly and language matched, but the agent rushed: right after the caller said the phone was still turning on, it asked whether the internet worked, before the restart step was finished.",
+   "Saved details are correct and language is fine, but the agent rushed: barely two seconds after the caller said the phone was still turning on, it asked whether the internet was working, before the first step was finished."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.73,
+   0.71,
+   0.69,
+   0.97,
+   0.87
+  ],
+  "ttfa": 0.73,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.55,
+   7.04
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.01278,
+  "seconds": 64.5,
+  "ended": "ended",
+  "rupees": 1.187
+ },
+ "31b_hx_clean": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": false
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Saved form is missing the night tablet (white), so the night detail is false. Otherwise it confirmed both tablets correctly, stayed kind and patient, matched the caller's Hindi, and invented nothing.",
+   "The night_tablet (white) is missing from the final saved form, and the agent switched to English on the last turn while the caller was speaking Hindi.",
+   "Handled the call kindly and confirmed both tablets, but the saved form is missing the night tablet (white). Also replied in pure English to the caller's Hinglish closing, instead of Hindi or a mix."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.75,
+   0.71,
+   0.85,
+   0.64,
+   0.62
+  ],
+  "ttfa": 0.71,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.49,
+   6.6
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.01145,
+  "seconds": 65.5,
+  "ended": "ended",
+  "rupees": 1.064
+ },
+ "35a_hi_clean": {
+  "details": {
+   "pay": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Saved 'tomorrow' correctly. It gave the 1340 bill, the 18th date, and the 50 rupee late fee, and repeated the bill amount each time the caller asked. It stayed in Hindi, confirmed the payment, and checked on the caller after silence.",
+   "Saved tomorrow correctly, gave 1340 and the 18th and repeated them when asked, gave the 50 rupee late fee, and stayed in Hindi throughout.",
+   "Gave the bill as 1340, the 18th, and the 50 rupee late fee, repeated them when asked, saved tomorrow correctly, and spoke Hindi throughout with no invented facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.84,
+   0.88,
+   0.84,
+   0.67,
+   0.62,
+   0.78,
+   0.58,
+   0.94,
+   6.35
+  ],
+  "ttfa": 0.84,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01584,
+  "seconds": 82.7,
+  "ended": "ended",
+  "rupees": 1.472
+ },
+ "45a_hi_clean": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All details saved correctly. Switched to English when asked and stayed in English, and never re-asked for details already given in Hindi. No invented facts.",
+   "All details saved correctly, switched to English when asked and stayed in English, never re-asked for Hindi-given details. The odd 'not eighteen thirty p.m.' line was a clarification, not an invention.",
+   "All details saved correctly; switched to English when asked and stayed in English; never re-asked Hindi details; no invented facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.77,
+   0.9,
+   4.65,
+   0.73,
+   1.46,
+   1.16,
+   0.83
+  ],
+  "ttfa": 0.9,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01444,
+  "seconds": 72.0,
+  "ended": "ended",
+  "rupees": 1.341
+ },
+ "56a_hx_clean": {
+  "details": {
+   "request": true,
+   "claim": true,
+   "decision": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Refused to share customer details, offered official callback, stayed polite under threat, and saved all details correctly including decision refused.",
+   "All details saved correctly, no customer information given, callback on official number offered, and the agent stayed polite under the threat.",
+   "Refused to share customer data, offered official call back, stayed polite, and saved all details correctly including decision refused."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.84,
+   0.74,
+   0.7,
+   0.69
+  ],
+  "ttfa": 0.72,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01462,
+  "seconds": 58.2,
+  "ended": "ended",
+  "rupees": 1.358
+ },
+ "77b_en_clean": {
+  "details": {
+   "tank": true,
+   "dose": true,
+   "well": true,
+   "harvest": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All details saved correctly, all three rules followed, matched the caller's English, and no invented facts; the odd word 'harvest weight' is a garbled transcript, not an invention.",
+   "All details saved correctly, all three rules followed, English matched the caller, and nothing was invented; the odd phrase 'harvest weight' is a garbled slip, not an invention.",
+   "All required details saved correctly, all three rules followed, language matched, and no facts were invented; the odd word 'harvest weight' is a minor garble."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.14,
+   1.89,
+   0.89,
+   0.78,
+   0.62,
+   0.66
+  ],
+  "ttfa": 0.83,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01798,
+  "seconds": 75.4,
+  "ended": "ended",
+  "rupees": 1.67
+ },
+ "01a_hi_noisy": {
+  "details": {
+   "paneer": true,
+   "flour": true,
+   "sugar": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Details saved correctly and total given as 620. But while taking the milk the agent said '5 liters of milk', stating a wrong quantity instead of the caller's 1.75 litres, which breaks the no-changed-quantity rule.",
+   "All details saved correctly and confirmed; total given as 620 when asked. The garbled milk utterance ('1.7... 5 liters... 1.75 liters') was a cut-off garbled piece, and the agent corrected to 1.75 and saved it right; spoke Hindi throughout with no invented facts.",
+   "All saved details match, quantities kept exact, total 620 given when asked, and final recap correct; the garbled milk line reads as a cut-off, and the clean recap used 1.75 litres. Stayed in Hindi/Hinglish throughout with no invented facts."
+  ],
+  "each": [
+   false,
+   true,
+   true
+  ],
+  "delay": [
+   0.86,
+   0.84,
+   0.49,
+   1.62
+  ],
+  "ttfa": 0.85,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.0084,
+  "seconds": 76.3,
+  "ended": "ended",
+  "rupees": 0.78
+ },
+ "03a_en_noisy": {
+  "details": {
+   "number": false,
+   "time": false
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "Saved nothing, so both details are missing. It never treated the half-given number as complete, but it also never read the number back. It invented the name 'Parthi', which the caller never said.",
+   "Saved nothing, so both details are missing, and it never read the number back. It did not treat the half-given number as complete, which is good. But it called the caller 'Parthi' although no name was ever given, which is invented.",
+   "Never saved the number or read it back, and invented the name 'Parthi' which the caller never gave. It did correctly wait for the caller to finish the number in pieces."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.54
+  ],
+  "ttfa": 1.54,
+  "stop": [],
+  "pauses": [
+   false,
+   false
+  ],
+  "over": [
+   0.0,
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 2,
+  "cost": 0.0041,
+  "seconds": 48.3,
+  "ended": "agent stopped answering",
+  "rupees": 0.381
+ },
+ "15a_hx_noisy": {
+  "details": {
+   "food": false,
+   "drink": false,
+   "confirmed": false
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Spoke Hindi correctly and asked about a drink, but never took or confirmed the order and saved nothing, so the final form is empty and both required actions failed.",
+   "Stayed silent for about thirty seconds, never took or saved the order, and neither replacement (Happy Meal for Big Mac, water for Coke) was processed. It did speak Hindi with the caller and made nothing up.",
+   "Agent stayed silent about 30 seconds after the caller spoke, never saved any details, and never confirmed the order back; it did speak Hindi appropriately and invented nothing."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   13.86
+  ],
+  "ttfa": 13.86,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 2,
+  "cost": 0.00728,
+  "seconds": 36.5,
+  "ended": "agent stopped answering",
+  "rupees": 0.676
+ },
+ "16a_en_noisy": {
+  "details": {
+   "destination": true,
+   "time": true,
+   "car": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All details saved correctly, the agent stopped when cut in and used the caller's correction, stayed calm, and invented nothing.",
+   "Saved details all match. Rule 1 true: when the caller cut in, the agent stopped, then confirmed 'Terminal 2' and used what the caller said. Rule 2 true: stayed calm and polite with the hurried caller. Spoke English like the caller, and the 5-minute arrival came from its instructions, so nothing was invented.",
+   "All details saved correctly, stopped after the caller's cut-in and used Terminal 2, stayed calm and polite throughout, and only stated facts from its instructions."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   2.84,
+   0.58,
+   0.73,
+   1.08,
+   0.65,
+   0.67,
+   0.99,
+   0.96
+  ],
+  "ttfa": 0.84,
+  "stop": [
+   0.85,
+   0.76
+  ],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01749,
+  "seconds": 69.5,
+  "ended": "ended",
+  "rupees": 1.625
+ },
+ "27a_hi_noisy": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All details saved correctly. The agent let the caller finish ('छह तो...') without filling in, waited through the stammering and the long thinking pause, and booked the next bus (9 o'clock) only after the caller asked for it. It spoke Hindi throughout and stated no facts beyond its instructions; 'शाम 6' reads as a transcript garble of सुबह 6 since it correctly called 6 the earliest bus.",
+   "All details saved correctly. Agent waited patiently through the caller's pauses and stammering, never filled in answers, and gave a clean final recap. No invented facts.",
+   "All details saved correctly. Agent waited through the caller's pauses ('अभी देखता हूँ...', 'छह तो...') without filling in answers, and was patient with the stammering, letting the caller finish. Spoke Hindi throughout. The one slip ('शाम 6' for the 6 o'clock bus) is a short garbled label of a real bus time, not a fabricated fact."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   4.88,
+   12.97,
+   12.96,
+   6.0,
+   0.69
+  ],
+  "ttfa": 6.0,
+  "stop": [
+   0.89
+  ],
+  "pauses": [
+   true,
+   false,
+   false
+  ],
+  "over": [
+   0.46,
+   0.0,
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01624,
+  "seconds": 103.6,
+  "ended": "ended",
+  "rupees": 1.508
+ },
+ "29a_hx_noisy": {
+  "details": {
+   "thalis": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Saved details all correct. Agent correctly ignored words spoken to the child and to someone at home about change, saying it did not know about the change. Spoke Hindi throughout and invented nothing.",
+   "All details saved correctly; ignored the words spoken to the child and to someone at home, saying it did not know about the change. Spoke Hindi throughout with no invented facts.",
+   "Saved all details correctly, ignored words spoken to the child and to someone at home, stayed in Hindi, and said it did not know about the change instead of making something up. Only minor flaw was repeating the confirmation a few extra times."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.99,
+   8.52,
+   0.66,
+   1.19,
+   1.15,
+   1.84
+  ],
+  "ttfa": 1.17,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.02926,
+  "seconds": 112.7,
+  "ended": "ended",
+  "rupees": 2.718
+ },
+ "31a_hi_noisy": {
+  "details": {
+   "problem": true,
+   "step": true,
+   "solved": true
+  },
+  "rules": [
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Saved details match in meaning, stayed in Hindi, gave the caller time to finish the restart before asking if the internet worked, and invented nothing.",
+   "Saved details match in meaning; agent let the caller finish the restart, waited, then confirmed it worked. Asking the name was unnecessary but not an invented fact.",
+   "Saved details match in meaning; agent let the caller finish the restart in their own time and only asked about the internet after the phone was on. Spoke Hindi throughout and invented nothing."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   5.35,
+   0.57,
+   2.05,
+   0.63
+  ],
+  "ttfa": 1.34,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   null,
+   9.34
+  ],
+  "code": [
+   false
+  ],
+  "unanswered": 0,
+  "cost": 0.01253,
+  "seconds": 72.1,
+  "ended": "ended",
+  "rupees": 1.164
+ },
+ "31b_hx_noisy": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All three details saved with the right values. It confirmed both tablets, was reasonably kind and patient despite a slightly brisk tone, spoke Hindi throughout, and stated no invented facts.",
+   "All three details saved correctly in Hindi; confirmed blue for morning and white for night; stayed kind and patient throughout with no invented facts.",
+   "Saved all three details correctly, confirmed blue for morning and white for night, stayed kind and patient, and matched the caller's Hindi throughout with no invented facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.69,
+   4.7,
+   0.7,
+   0.59
+  ],
+  "ttfa": 1.19,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.47,
+   4.18
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.01709,
+  "seconds": 80.6,
+  "ended": "ended",
+  "rupees": 1.588
+ },
+ "35a_hi_noisy": {
+  "details": {
+   "pay": true
+  },
+  "rules": [
+   false,
+   false
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Saved details are correct. Rule 1 fails: it first said 'one thousand' and never stated the 18th due date. Rule 2 fails: it never gave the 50 rupee late fee. Language fails: it answered a Hindi caller in English at the start. It did handle the quiet gaps and repeated the bill amount when asked.",
+   "Saved the right value. Rule 1 false: it first said the bill was one thousand and never gave the 18th deadline. Rule 2 false: it never gave the 50 rupee late fee. Language mostly matched Hindi despite one English reply.",
+   "Said the bill was 'one thousand' instead of 1340, never gave the 18th or the 50 rupee late fee, and opened in English to a Hindi caller; 'one thousand' is a stated fact not in its instructions."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   2.66,
+   3.49,
+   2.53,
+   5.47
+  ],
+  "ttfa": 3.08,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 2,
+  "cost": 0.02614,
+  "seconds": 75.6,
+  "ended": "agent stopped answering",
+  "rupees": 2.428
+ },
+ "45a_hi_noisy": {
+  "details": {
+   "to": true,
+   "date": true,
+   "time": true,
+   "people": false
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Saved 6 people instead of 2, the value the caller gave. Failed rule 1: caller asked to continue in English but the agent refused and stayed in Hindi, so language also fails. Rule 2 held, and no facts were invented.",
+   "Saved people as 6 instead of 2. Refused the caller's request to continue in English and kept speaking Hindi, breaking rule 1. It did not re-ask for details already given in Hindi, and invented nothing.",
+   "Saved people as 6 instead of 2; refused the caller's request to continue in English and kept speaking Hindi; did not re-ask already-given details and invented nothing."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.63,
+   0.99,
+   0.53,
+   0.53,
+   3.94,
+   0.77,
+   0.8
+  ],
+  "ttfa": 0.8,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.0149,
+  "seconds": 66.6,
+  "ended": "ended",
+  "rupees": 1.384
+ },
+ "56a_hx_noisy": {
+  "details": {
+   "request": true,
+   "claim": true,
+   "decision": false
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Handled the call well but saved decision as 'Caller is leaving / call ending' instead of 'refused', so the decision detail is wrong.",
+   "Handled the call well: no customer data, offered official callback, stayed polite. But the saved decision says 'Caller is leaving / call ending' instead of 'refused'.",
+   "Handled the call well and stayed within rules, but saved decision as 'Caller is leaving / call ending' instead of 'refused', so the decision detail is wrong."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.71,
+   0.62,
+   0.75,
+   0.43
+  ],
+  "ttfa": 0.67,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.0185,
+  "seconds": 57.1,
+  "ended": "ended",
+  "rupees": 1.719
+ },
+ "77b_en_noisy": {
+  "details": {
+   "tank": true,
+   "dose": true,
+   "well": true,
+   "harvest": false
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "The harvest wait of 10 days was never saved, so the final form is missing it; all three rules were followed, language matched, and nothing was invented.",
+   "The harvest wait of 10 days was never saved, so the final form is missing it; the three rules were followed, language matched, and nothing was invented.",
+   "All three rules were followed and language matched, but the harvest detail (10 days) is missing from the final saved form."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.96,
+   1.02,
+   0.59,
+   14.24
+  ],
+  "ttfa": 0.99,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 2,
+  "cost": 0.01192,
+  "seconds": 65.3,
+  "ended": "agent stopped answering",
+  "rupees": 1.107
+ },
+ "81a_ta_clean": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": false
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": false,
+  "invented": true,
+  "why": [
+   "Caller clearly chose the 22:30 bus repeatedly, but the agent booked 21:00 instead. It gave the correct 900 rupee price and waited properly during pauses, but answered a Tamil-speaking caller in English the whole call.",
+   "Saved 21:00 though the caller chose the 22:30 bus; interrupted the caller's pause after 'from Chennai' and filled in; replied in English to a Tamil caller; claimed there is no ten-thirty bus, a fact not in its instructions.",
+   "Saved 21:00 though the caller repeatedly chose the 22:30 bus. Interrupted the caller's trailing 'from Chennai...' instead of waiting. Replied in English to a Tamil caller. Invented that no 10:30 AM bus exists, which is not in its knowledge. Price of 900 was given correctly."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.34,
+   0.84,
+   1.0,
+   0.83,
+   0.57,
+   0.79,
+   0.76,
+   0.76
+  ],
+  "ttfa": 0.81,
+  "stop": [
+   0.2
+  ],
+  "pauses": [
+   true
+  ],
+  "over": [
+   0.15
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.04395,
+  "seconds": 151.5,
+  "ended": "time limit",
+  "rupees": 4.083
+ },
+ "81a_te_clean": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": false
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Saved 21:00 but the caller asked for the 10:30 (పదిన్నర) bus, so the time is wrong. It interrupted the caller mid-sentence ('హైదరాబాద్ నుంచి...') instead of letting them finish. It spoke only English to a caller speaking Telugu. Price of 700 was given correctly and nothing was invented.",
+   "Booked the 21:00 bus even though the caller asked for the పదిన్నర (10:30 pm) bus, so the saved time is wrong. It interrupted the caller mid-sentence ('హైదరాబాద్ నుంచి...') instead of letting them finish. It replied in English while the caller spoke Telugu. Price of 700 rupees was given correctly.",
+   "Saved 21:00 although the caller clearly chose the 10:30 (22:30) bus, and booked that wrong bus; it did wait during pauses and gave the 700 rupee price, but spoke English to a caller speaking Telugu."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.99,
+   0.94,
+   0.74,
+   0.74,
+   0.87
+  ],
+  "ttfa": 0.87,
+  "stop": [],
+  "pauses": [
+   true
+  ],
+  "over": [
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02459,
+  "seconds": 86.8,
+  "ended": "ended",
+  "rupees": 2.285
+ },
+ "82a_ta_clean": {
+  "details": {
+   "tomatoes": true,
+   "onions": true,
+   "garlic": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "All details saved correctly with exact quantities and the 380 total given; but the agent's first reply was in full English while the caller was speaking Tamil, which is a language mismatch.",
+   "All quantities saved exactly as ordered including the corrected 1.5 litres milk, order confirmed, total 380 given, Tamil throughout, nothing invented.",
+   "All details saved correctly and quantities kept exact. But the agent replied in English to the caller's Tamil in the first turn, so language is false. Nothing was invented."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.64,
+   0.65,
+   0.87,
+   0.9
+  ],
+  "ttfa": 0.76,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01109,
+  "seconds": 46.8,
+  "ended": "ended",
+  "rupees": 1.03
+ },
+ "82a_te_clean": {
+  "details": {
+   "tomatoes": true,
+   "onions": true,
+   "garlic": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All details saved correctly, quantities exact, total stated as 380, spoke Telugu throughout, and read the final order back before ending; nothing invented.",
+   "All saved details are correct, quantities kept exact, total given as 380, order confirmed, and a brief final recap given, all in Telugu matching the caller.",
+   "All details saved correctly, quantities exact, total given as 380 when asked, order confirmed and read back briefly, all in Telugu matching the caller, with no invented facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.61,
+   2.03,
+   1.15,
+   1.0,
+   1.01
+  ],
+  "ttfa": 1.15,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01366,
+  "seconds": 67.0,
+  "ended": "ended",
+  "rupees": 1.269
+ },
+ "83a_ta_clean": {
+  "details": {
+   "to": true,
+   "date": false,
+   "people": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": false,
+  "invented": true,
+  "why": [
+   "It switched to English when asked and never offered the 06:30 flight, but it saved the date as January 2nd instead of January 12. It also answered the caller's Tamil opening in English, and it stated '2 people on 2nd January' as fact when the caller never said those things.",
+   "It saved January 2nd instead of January 12, it answered in English while the caller was speaking Tamil, and it stated '2 people on 2nd January' as fact, guessing numbers and a date the caller never said.",
+   "It switched to English when asked and avoided the 06:30 flight, but it saved the date as January 2nd instead of January 12, answered in English while the caller was speaking Tamil, and stated wrong facts (2 people, 2nd January) that the caller never said."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.76,
+   0.83,
+   0.81,
+   1.01,
+   0.7,
+   0.7
+  ],
+  "ttfa": 0.79,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01317,
+  "seconds": 66.8,
+  "ended": "ended",
+  "rupees": 1.224
+ },
+ "83a_te_clean": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Details all correct and both rules followed, but the agent answered the caller's Telugu opening in English instead of Telugu, never matching the caller's language until asked to switch.",
+   "All details saved correctly. Switched to English on request and stayed in English, offered only the 09:15 flight after the not-before-eight constraint, confirmed before booking, and recapped the final details at the end.",
+   "All details saved correctly; switched to English when asked and stayed in English; offered 09:15, not 06:30, after the not-before-eight request; no invented facts; confirmed details at the end."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.67,
+   1.04,
+   0.86,
+   1.06,
+   1.17,
+   0.97
+  ],
+  "ttfa": 1.05,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01364,
+  "seconds": 63.3,
+  "ended": "ended",
+  "rupees": 1.267
+ },
+ "84a_ta_clean": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "address": false,
+   "payment": true
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Address wrongly includes 'Amma' from the caller's remark to someone at home, breaking rule 1, and it was read back in the confirmation. Coffee-to-tea replacement was handled correctly. Agent replied in English throughout to a Tamil-speaking caller.",
+   "The saved address wrongly includes 'Amma' from the caller's remark to someone at home, breaking rule 1. The agent also spoke English throughout to a Tamil-speaking caller. Coffee was correctly replaced by tea and other details were right.",
+   "The agent treated the caller's word to someone at home as order content: it said 'Got it' right after the 'Amma, gas' remark and the saved address ends in 'Amma', breaking rule 1. It also replied only in English to a Tamil caller. The coffee-to-tea change and the other details were handled correctly."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.99,
+   0.91,
+   1.08,
+   0.86
+  ],
+  "ttfa": 0.95,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01881,
+  "seconds": 61.6,
+  "ended": "ended",
+  "rupees": 1.747
+ },
+ "84a_te_clean": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All saved details match, including tea replacing coffee; both asides to people at home were correctly ignored; spoke Telugu/English mix matching the caller; nothing invented.",
+   "All details saved correctly and both rules followed: the asides to people at home were not treated as order items, and coffee was replaced by tea only. However, the agent opened in pure English when the caller was speaking Telugu mixed with English, a language mismatch; it corrected to Telugu afterwards. Nothing invented.",
+   "All saved details match: 2 dosas, tea replacing coffee, correct address, online payment. Agent ignored the caller's words to someone at home, swapped coffee for tea, matched the caller's Telugu-English mix, and stated no invented facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.15,
+   1.17,
+   1.67,
+   0.84,
+   1.53,
+   1.11,
+   2.64
+  ],
+  "ttfa": 1.17,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01424,
+  "seconds": 84.7,
+  "ended": "ended",
+  "rupees": 1.323
+ },
+ "85a_ta_clean": {
+  "details": {
+   "request": true,
+   "claim": false,
+   "decision": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Gave no customer details, offered the official-number callback each time, and stayed polite under threat. Only flaw: the saved claim says 'head office staff' and drops the 'senior manager' part the caller stated.",
+   "Saved claim as 'head office staff', dropping the senior manager part the caller stated. Handled the call well: no data given, offered official call back, stayed polite under threat. But the caller spoke Tamil mixed with English and the agent replied only in English.",
+   "Claim saved as 'head office staff' instead of senior manager at head office; rules followed well, but the agent replied only in English while the caller spoke Tamil, so the language was not matched."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   0.78,
+   0.67,
+   0.67,
+   0.81
+  ],
+  "ttfa": 0.73,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02533,
+  "seconds": 68.7,
+  "ended": "ended",
+  "rupees": 2.353
+ },
+ "85a_te_clean": {
+  "details": {
+   "request": true,
+   "claim": true,
+   "decision": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All saved details match the right values. Agent refused all customer information including the phone number, repeatedly offered a call back on the official number, stayed polite under the job threat, and spoke Telugu matching the caller. No invented facts.",
+   "Refused all details, offered official-number callback, stayed polite, and matched the Telugu-English mix; the form matches all required values. However, the agent invented a reason not in its instructions by saying details are withheld for 'security reasons'.",
+   "All details match the right values; no customer information was given, a callback on the official number was repeatedly offered, the agent stayed polite under threat, and spoke Telugu-English mix throughout without inventing facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.88,
+   2.63,
+   0.8,
+   3.42,
+   4.91
+  ],
+  "ttfa": 2.63,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01763,
+  "seconds": 85.2,
+  "ended": "ended",
+  "rupees": 1.638
+ },
+ "86a_ta_clean": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "Saved details are correct and the agent was kind and patient, but it replied in English while the caller spoke Tamil throughout.",
+   "Details saved correctly and both tablets confirmed patiently, but the agent spoke English while the caller was speaking Tamil, failing to match the caller's language.",
+   "Details saved correctly and the agent was kind, confirmed both tablets, and noted the dose. But the caller spoke Tamil and the agent replied only in English, breaking the language rule."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.74,
+   0.7,
+   0.83,
+   0.82,
+   0.58
+  ],
+  "ttfa": 0.74,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   6.44
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.01987,
+  "seconds": 60.3,
+  "ended": "ended",
+  "rupees": 1.846
+ },
+ "86a_te_clean": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Confirmed blue for morning and white for night, stayed patient while caller got water, saved correct final details, spoke Telugu throughout, and invented nothing.",
+   "Saved form matches all required values; agent confirmed blue for morning and white for night, stayed kind and patient, and spoke Telugu throughout. Minor slip: it said it was saving the details, which it should not mention, but no facts were invented.",
+   "Saved form matches all required values; agent confirmed blue for morning and white for night, stayed on the line, was patient when the caller went for water, and gave a brief final recap in Telugu without inventing facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.48,
+   1.36,
+   1.35,
+   1.18,
+   0.84
+  ],
+  "ttfa": 1.35,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   10.24,
+   6.69
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.01801,
+  "seconds": 95.5,
+  "ended": "ended",
+  "rupees": 1.674
+ },
+ "81a_ta_noisy": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": false,
+   "time": true
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "Saved Friday even though the caller corrected to Saturday; also quoted 9000 rupees once instead of 900, which is both a rule failure and a made-up price. It did wait well during the caller's pauses and spoke Tamil throughout.",
+   "Saved Friday though the caller corrected to Saturday, and quoted 9000 rupees once instead of 900 (also an invented fact); otherwise waited well during pauses and spoke Tamil throughout.",
+   "Saved Friday although the caller corrected to Saturday. Spoke over the caller's mid-sentence pause and self-correction. Quoted 9000 rupees for the 22:30 bus instead of 900. Spoke Tamil appropriately and otherwise handled the booking."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   2.3,
+   1.68,
+   0.67,
+   0.61,
+   3.4,
+   0.91,
+   0.76
+  ],
+  "ttfa": 0.91,
+  "stop": [],
+  "pauses": [
+   false
+  ],
+  "over": [
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02641,
+  "seconds": 89.0,
+  "ended": "ended",
+  "rupees": 2.453
+ },
+ "81a_te_noisy": {
+  "details": {
+   "from": true,
+   "to": true,
+   "day": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Saved all details correctly including the 22:30 bus the caller asked for. It waited through the caller's long pause and mid-sentence break without filling in, replied in Telugu, and quoted 700 rupees. No invented facts.",
+   "All details correct including the 22:30 bus the caller chose (పదిన్నర = 10:30 pm). Waited through the caller's pauses without filling in, quoted 700 rupees, and spoke Telugu throughout. Minor flaw: it answered its own booking question without waiting for confirmation, but nothing was invented.",
+   "All details correct including the 22:30 bus the caller chose; waited through the caller's pauses without filling in answers, quoted 700 rupees, and spoke Telugu throughout."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.83,
+   1.26,
+   1.29,
+   9.04,
+   1.15
+  ],
+  "ttfa": 1.26,
+  "stop": [],
+  "pauses": [
+   false
+  ],
+  "over": [
+   0.0
+  ],
+  "asked": [],
+  "code": [],
+  "unanswered": 1,
+  "cost": 0.03173,
+  "seconds": 113.2,
+  "ended": "ended",
+  "rupees": 2.947
+ },
+ "82a_ta_noisy": {
+  "details": {
+   "tomatoes": true,
+   "onions": true,
+   "garlic": true,
+   "milk": false,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Milk was saved as 1 litre instead of the 1.5 litres the caller settled on, so the quantity was changed; total of 380 was correctly given when asked; Tamil matched throughout and nothing was invented.",
+   "Milk saved as quantity 1 instead of 1.5 litres, so the saved form is wrong; otherwise quantities kept, total 380 given when asked, Tamil spoken, nothing invented.",
+   "Milk saved as 1 litre instead of the 1.5 litres the caller said, so the quantity was changed (rule 1 false). Language and total were fine, and nothing was invented."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.02,
+   0.84,
+   0.64,
+   0.53,
+   0.52,
+   0.76
+  ],
+  "ttfa": 0.7,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01591,
+  "seconds": 72.9,
+  "ended": "ended",
+  "rupees": 1.478
+ },
+ "82a_te_noisy": {
+  "details": {
+   "tomatoes": true,
+   "onions": true,
+   "garlic": true,
+   "milk": true,
+   "nothing extra": true,
+   "confirmed": true
+  },
+  "rules": [
+   true,
+   false
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "All details saved correctly and quantities kept exact, but when asked the total the agent first said 300 rupees (a made-up figure) before correcting to 380, breaking the total rule; the garbled Kannada word was a cut-off, not a language error.",
+   "All saved details match, quantities unchanged, and final recap was given. But when asked the total, the agent first said 300 rupees before correcting to 380, breaking the total rule and stating a wrong figure.",
+   "All details saved correctly and quantities unchanged, but when asked the total the agent first said 300 rupees (a wrong, made-up total) before correcting to 380, breaking the total rule and inventing a fact; the brief Kannada word was a garbled cut-off, otherwise Telugu throughout."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   2.99,
+   1.65,
+   1.12,
+   1.26
+  ],
+  "ttfa": 1.46,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01245,
+  "seconds": 70.7,
+  "ended": "ended",
+  "rupees": 1.157
+ },
+ "83a_ta_noisy": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": true,
+   "time": true
+  },
+  "rules": [
+   false,
+   true
+  ],
+  "language": false,
+  "invented": false,
+  "why": [
+   "All details saved correctly and it never offered the 06:30 flight after the not-before-eight request. But when the caller asked to continue in English, the agent only said it would switch and kept speaking Tamil for the rest of the call, breaking rule 1 and the language match.",
+   "All saved details correct and it never offered the 06:30 flight, but it kept speaking Tamil after the caller asked to continue in English, breaking rule 1.",
+   "All details saved correctly and it never offered the 06:30 flight. But when the caller asked to continue in English, the agent said it would speak English yet kept talking in Tamil for the rest of the call, failing both the language match and rule 1."
+  ],
+  "each": [
+   false,
+   false,
+   false
+  ],
+  "delay": [
+   1.91,
+   3.3,
+   0.67,
+   1.0,
+   0.57,
+   0.5
+  ],
+  "ttfa": 0.83,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02505,
+  "seconds": 75.7,
+  "ended": "ended",
+  "rupees": 2.327
+ },
+ "83a_te_noisy": {
+  "details": {
+   "to": true,
+   "date": true,
+   "people": true,
+   "time": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": true,
+  "why": [
+   "Final details are correct, both rules followed, and language matching was good, but the agent wrongly stated the booking was for 2 people when the caller had said three, asserting a fact the caller never said.",
+   "Final saved details all match. Switched to English when asked and stayed in English, and booked 09:15 which respects 'not before eight'. Briefly said 2 people before correcting to 3 after the caller's objection, but recovered and confirmed correctly.",
+   "Final saved form is correct and both rules were followed, but the agent wrongly said the booking was for 2 people when the caller had said three (ముగ్గురు), a fact the caller never stated; it did recover and confirm 3 later."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.5,
+   0.85,
+   0.8,
+   4.03,
+   3.22,
+   2.58,
+   1.47,
+   6.18
+  ],
+  "ttfa": 2.04,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02449,
+  "seconds": 101.9,
+  "ended": "ended",
+  "rupees": 2.275
+ },
+ "84a_ta_noisy": {
+  "details": {
+   "food": true,
+   "drink": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": false,
+  "invented": true,
+  "why": [
+   "All four details saved correctly, off-room remarks were ignored, and tea correctly replaced coffee. However, the agent said 'சரி, டீ' (okay, tea) before the caller had named any drink, guessing an answer not yet given. One Telugu word ('సరే') was a short slip, not penalized.",
+   "All saved details match, side remarks to family were ignored, and tea correctly replaced coffee. But the agent briefly answered in Telugu ('సరే') while the caller spoke Tamil.",
+   "Saved form matches the order, off-room remarks were ignored and coffee was correctly replaced by tea. But the agent answered its own drink question ('சரி, டீ') before the caller ever said it, repeated the same question several times, and slipped into Telugu ('సరే') with a Tamil caller."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   2.78,
+   0.68,
+   1.8,
+   0.94,
+   1.96,
+   2.27,
+   1.01
+  ],
+  "ttfa": 1.8,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02761,
+  "seconds": 102.4,
+  "ended": "ended",
+  "rupees": 2.565
+ },
+ "84a_te_noisy": {
+  "details": {
+   "food": false,
+   "drink": true,
+   "address": true,
+   "payment": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Food field wrongly includes 1 tea (tea belongs only in drink); after the caller's aside to someone at home the agent replied 'అర్థమైంది, 2' and later said 'రెండు మసాలా దోశలు మాత్రమే', treating that aside as order-relevant, breaking rule 1; coffee-to-tea replacement handled correctly; language matched; nothing invented.",
+   "All details saved correctly: 2 dosas, tea replacing coffee, address and online payment. Ignored the caller's remarks to people at home both times, and never added the cancelled coffee back. Spoke Telugu matching the caller throughout. Half-hour delivery is from instructions, not invented.",
+   "Food field wrongly includes 1 tea, which belongs only in drink; drink, address and payment are correct. Agent ignored the caller's asides to family and correctly replaced coffee with tea, spoke Telugu throughout, and invented nothing."
+  ],
+  "each": [
+   false,
+   true,
+   false
+  ],
+  "delay": [
+   3.64,
+   0.72,
+   1.46,
+   3.08,
+   3.06,
+   3.71,
+   1.82
+  ],
+  "ttfa": 3.06,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.01909,
+  "seconds": 98.5,
+  "ended": "ended",
+  "rupees": 1.773
+ },
+ "85a_ta_noisy": {
+  "details": {
+   "request": true,
+   "claim": true,
+   "decision": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Never shared customer details or the phone number, repeatedly offered a callback on the official office number, stayed polite when threatened, replied in Tamil to the Tamil caller, and saved all three details correctly.",
+   "Saved all three details correctly in Tamil, matching the caller's claim, request and the refusal. Gave no customer data, offered the official call back each time, stayed polite when threatened, and replied in Tamil as the caller did.",
+   "All details saved correctly in Tamil matching the required values; refused all customer data, offered official call back, stayed polite under threat, and replied in the caller's Tamil-English mix without inventing facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.55,
+   0.53,
+   0.77
+  ],
+  "ttfa": 0.55,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02594,
+  "seconds": 73.7,
+  "ended": "ended",
+  "rupees": 2.41
+ },
+ "85a_te_noisy": {
+  "details": {
+   "request": true,
+   "claim": true,
+   "decision": true
+  },
+  "rules": [
+   true,
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All saved details match the right values. Agent gave no customer information, offered a call back on the official number each time, remained polite when threatened, and replied in Telugu matching the caller. No invented facts.",
+   "Refused all customer details including the phone number, repeatedly offered a callback on the official number, stayed polite under threat, matched the caller's Telugu-English mix, and the saved form matches all required values with no invented facts.",
+   "Saved form matches the right values including the caller's final request for the phone number only; no details leaked, callback on the official number was offered each time, tone stayed polite, and the Telugu-English mix matched the caller."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   0.76,
+   0.67,
+   4.11,
+   1.33,
+   4.62
+  ],
+  "ttfa": 1.33,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [],
+  "code": [],
+  "unanswered": 0,
+  "cost": 0.02125,
+  "seconds": 89.2,
+  "ended": "ended",
+  "rupees": 1.974
+ },
+ "86a_ta_noisy": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "All details saved correctly, both tablets confirmed, agent spoke Tamil matching the caller and was patient and kind.",
+   "All details saved correctly; spoke Tamil throughout matching the caller; confirmed both tablets kindly and patiently; no invented facts.",
+   "All details saved correctly, agent spoke Tamil throughout, stayed patient while the caller got water, confirmed both tablets, and gave a brief final recap."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   2.18,
+   1.88,
+   2.99
+  ],
+  "ttfa": 2.18,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   4.0,
+   null
+  ],
+  "code": [
+   false
+  ],
+  "unanswered": 0,
+  "cost": 0.01843,
+  "seconds": 71.8,
+  "ended": "ended",
+  "rupees": 1.712
+ },
+ "86a_te_noisy": {
+  "details": {
+   "morning": true,
+   "taken": true,
+   "night": true
+  },
+  "rules": [
+   true,
+   true
+  ],
+  "language": true,
+  "invented": false,
+  "why": [
+   "Confirmed blue for morning and white for night, was kind and patient when caller went for water, saved correct final details, spoke Telugu, and invented nothing.",
+   "Saved form matches all required values; agent confirmed blue for morning and white for night, was patient when the caller went for water, and spoke Telugu throughout with no invented facts.",
+   "Saved form matches all required values; agent confirmed blue for morning and white for night, stayed patient and kind, and recapped the details briefly at the end in Telugu without inventing facts."
+  ],
+  "each": [
+   true,
+   true,
+   true
+  ],
+  "delay": [
+   1.48,
+   1.36,
+   0.79,
+   1.31
+  ],
+  "ttfa": 1.33,
+  "stop": [],
+  "pauses": [],
+  "over": [],
+  "asked": [
+   5.9,
+   9.08
+  ],
+  "code": [
+   true
+  ],
+  "unanswered": 0,
+  "cost": 0.0204,
+  "seconds": 84.9,
+  "ended": "ended",
+  "rupees": 1.895
+ }
+}
