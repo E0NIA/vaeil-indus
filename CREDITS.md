@@ -43,9 +43,11 @@
 
 </details>
 
+**Spoken OTP calls** (`docs/audio/otp/`): the words were written for this project, CC BY 4.0. The five callers are cloned with Sarvam's voice cloning from [IndicVoices-R](https://huggingface.co/datasets/ai4bharat/indicvoices_r) by AI4Bharat, CC BY 4.0. The other side is Google's Gemini Live 1, through OpenRouter, and Google's terms apply to it.
+
 **Safety calls** (`safety/calls.json`, `results/otp/calls.json`): CC BY 4.0, written for this project. Every person, company, number and code in them is made up. The public helplines are real.
 
-**Call recordings, the demo video and results** (`docs/audio/`, `docs/demo.mp4`, `results/`): shared for research. The agent side was produced by Sarvam's services and, in the OTP test, by models on Nebius and OpenRouter. Their terms apply to it. Product names belong to their owners. This is an independent project, and Sarvam did not check these results.
+**Call recordings, the demo video and results** (`docs/audio/`, `docs/demo.mp4`, `results/`): shared for research. The agent side was produced by Sarvam's services and, in the OTP test, by models on Nebius and OpenRouter. Their terms apply to it. Product names belong to their owners. This is an independent project, and neither Sarvam nor Google checked these results.
 
 **About the voices.** The callers' voices come from real people who gave recordings to IndicVoices and FLEURS. None of them said these words. Do not try to find out who they are, and do not use these recordings to make new voices. If a voice should be taken down, open an issue.
 
