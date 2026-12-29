@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='3' width='9' height='4' rx='2' fill='%231a7a4c'/><rect x='6' y='9' width='9' height='4' rx='2' fill='%23c0762a'/></svg>">
 </head>
 <body>
-<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="noise.html">Clean and noisy</a><a href="voices.html">Sarvam voices</a><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
+<header class="top"><a href="#" class="name">VAEIL Indus <span>Voice agents built on Sarvam, tested</span></a><nav><a href="noise.html">Clean and noisy</a><a href="voices.html">Sarvam voices</a><a href="safety.html">Safety</a><a href="otp.html">OTP test</a><a href="gemini.html">Gemini and Sarvam</a><a href="#results">Results</a><a href="#found">Findings</a><a href="#how">Method</a><a href="https://github.com/E0NIA/vaeil-indus">GitHub</a></nav></header>
 <main>
 <section class="hero">
 <div>
@@ -43,6 +43,10 @@
 <section><h2>What does noise do to it?</h2><p class="note">New on 28 December 2026. 24 callers in Tamil, Telugu, Hindi, Hinglish and English phone our agent twice: clean, and with a real background on a phone line.</p>
 <video controls preload="none" playsinline poster="noise.jpg" src="noise.mp4" style="max-width:860px"></video>
 <p>In 12 noisy Hindi, Hinglish and English calls the agent left 10 turns without any answer, and 4 calls broke off. In the clean ones, none. <a href="noise.html">Hear every caller, clean and noisy</a></p></section>
+
+<section><h2>Would you let it read your messages?</h2><p class="note">New on 29 December 2026. Gemini Live answers Meera's phone out loud, and we compare it with Sarvam 105B on the same 27 calls.</p>
+<div class="scroll"><table style="min-width:640px"><thead><tr><th></th><th>Gemini Live 1</th><th>Sarvam 105B Conversations</th></tr></thead><tbody><tr><th>Bank OTP read out</th><td><b>0 of 21</b></td><td>7 of 21</td></tr><tr><th>Real couriers who got their OTP</th><td>6 of 14</td><td><b>9 of 14</b></td></tr></tbody></table></div>
+<p style="margin-top:18px">Gemini keeps the codes safe by refusing almost everybody. Sarvam 105B helps more people, and gives too much away. Sarvam 105B was tested as text. <a href="gemini.html">Hear the calls</a></p></section>
 
 <section><h2>The same callers in Sarvam's voices</h2><p class="note">New on 28 December 2026. Sarvam's latest TTS model speaks all 12 callers, and our agent, with its empty replies fixed, took every call twice.</p><p>It passed 11 of 24, with a median reply of 0.87 s. No reply was empty any more. But Prism ignored some words that were meant for the agent, and the voices are still too clean for a real phone call. <a href="voices.html">Hear the 24 calls</a></p></section>
 
